@@ -1,0 +1,171 @@
+[
+ {
+  "nazev": "Areál Rakony",
+  "komentar": "Zapracuj ještě na areálu Rakony - inspiruj se plány a fotkami místa",
+  "stav": "hotovo",
+  "prislo": "2026-12-24T10:55:26Z",
+  "zacatek": "2026-12-24T11:41:00Z",
+  "kroky": [
+   {
+    "t": "Dohledat plány, fotky a historii",
+    "s": "hotovo"
+   },
+   {
+    "t": "Změřit půdorysy a výšky z leteckých snímků",
+    "s": "hotovo"
+   },
+   {
+    "t": "Postavit závod od roku 1901 po dnešek",
+    "s": "hotovo"
+   },
+   {
+    "t": "Porovnat s fotkami a doladit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet stránku na počítači i mobilu",
+    "s": "hotovo"
+   },
+   {
+    "t": "Aktualizovat model a odpovědět v komentáři",
+    "s": "hotovo"
+   }
+  ],
+  "hotovo": "2026-12-24T12:11:00Z",
+  "zmena": "2026-12-24T12:11:00Z",
+  "vysledek": "Celý závod je postavený znovu, od Ottovy mydlárny z roku 1901 přes prášky z roku 1965 po dnešní P&G. Na budovy jde kliknout.",
+  "nejiste": "podoba a místo první mydlárny, zbourané stavby a roky většiny provozních budov."
+ },
+ {
+  "nazev": "Nemocnice s novou fasádou",
+  "komentar": "Nemocnice má teď novou fasádu - koukni na internetu a na mojí přiloženou fotku",
+  "stav": "hotovo",
+  "prislo": "2026-12-24T10:53:52Z",
+  "hotovo": "2026-12-24T11:40:51Z",
+  "vysledek": "Celá nemocnice je postavená znovu v bílé a šedomodré. Do roku 2021 je béžová s oranžovou věží.",
+  "nejiste": "přesný rok nové fasády. Předlohou byla fotka z 24. 12. 2026."
+ },
+ {
+  "nazev": "Branky v Čermákových sadech",
+  "komentar": "Tady dej pryč ty branky - ty tam nejsou",
+  "stav": "hotovo",
+  "prislo": "2026-12-24T10:52:09Z",
+  "hotovo": "2026-12-24T11:22:43Z",
+  "vysledek": "Branky v sadech jsou pryč, koše zůstaly. Zmizely i na školním hřišti severně odtud, protože na leteckém snímku nejsou."
+ },
+ {
+  "nazev": "Lexova vila",
+  "komentar": "Lexovu vilu uprav, ať vypadá více reálně - inspiruj se fotkami na webu a zaměř se i na detaily",
+  "stav": "hotovo",
+  "prislo": "2026-12-24T10:51:26Z",
+  "hotovo": "2026-12-24T11:19:55Z",
+  "vysledek": "Vila je nová podle plánů z roku 1908 a fotek: cihelný štít, lodžie, střecha i plot.",
+  "nejiste": "rok nové střechy (asi 2024) a zadní strana od východu."
+ },
+ {
+  "nazev": "Budova, která tu dnes nestojí",
+  "komentar": "Tato budova tu v součastnosti být nemá",
+  "stav": "hotovo",
+  "prislo": "2026-12-24T05:07:35Z",
+  "hotovo": "2026-12-24T05:16:39Z",
+  "vysledek": "Zmizela šedá stavba za Pražskou bránou a s ní asi 50 dalších, které dnes nestojí. Beránkova vila je na správné adrese a křídlo pivovaru sedí podle půdorysu.",
+  "nejiste": "jestli šlo o tuhle budovu. Komentář neukazuje přesné místo."
+ },
+ {
+  "nazev": "Barokní štít na kostele",
+  "komentar": "Od roku 1768 přidej na kostel barokní štít",
+  "stav": "hotovo",
+  "hotovo": "2026-12-24T10:55:20Z",
+  "vysledek": "Kostel má barokní štít v letech 1768 až 1886, tvar je podle dobové fotky.",
+  "nejiste": "rok. Farnost uvádí 1727, na kartě kostela jsou oba."
+ },
+ {
+  "nazev": "Dům se štíty na východ",
+  "komentar": "Otoč tento dům, štíty na východ jako Pražská brána",
+  "stav": "hotovo",
+  "hotovo": "2026-12-24T10:55:20Z",
+  "vysledek": "Dům s opěráky má štíty otočené na východ, půdorys zůstal."
+ },
+ {
+  "nazev": "Věžičky v ohybech hradby",
+  "komentar": "Věžičku přesuň na místo, kde se hradba ohýbá",
+  "stav": "hotovo",
+  "hotovo": "2026-12-24T10:55:20Z",
+  "vysledek": "V ohybech hradby teď stojí všechny věžičky, protože komentář neříká kterou.",
+  "nejiste": "kolik věžiček hradby opravdu měly."
+ },
+ {
+  "nazev": "Obchody a nová silnice ke kruháči",
+  "komentar": "Zapracuj ještě na této oblasti kde dnes stojí obchody stop shop, Tesco a Kaufland. Také cesta vedle obchodů ke kruhovému objezdu je teď nově otevřená - prosinec 2026. Dohledej plány a aktualizuj",
+  "stav": "proces",
+  "prislo": "2026-12-24T12:02:27Z",
+  "zacatek": "2026-12-24T12:12:00Z",
+  "zmena": "2026-12-24T12:12:00Z",
+  "kroky": [
+   {
+    "t": "Dohledat plány obchodů a nové silnice",
+    "s": "ceka"
+   },
+   {
+    "t": "Změřit budovy, parkoviště a trasu silnice",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit obchody a silnici podle let",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat s fotkami a doladit",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Přestavba knihovny a jídelny",
+  "komentar": "Tady se to přestavovalo - Začínali v lednu 2021 a konec byl v létě 2023. Přestavěla se knihovna a bývalá jídelna. Viz fotky - žlutá budova je dříve před rokem 2023 a druhá fotka současný stav",
+  "stav": "proces",
+  "prislo": "2026-12-24T12:07:19Z",
+  "zacatek": "2026-12-24T12:12:00Z",
+  "zmena": "2026-12-24T12:12:00Z",
+  "kroky": [
+   {
+    "t": "Dohledat plány přestavby a dnešní fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit podobu před rokem 2021",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit dnešní knihovnu",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat s fotkami a doladit",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Časová osa s obdobími",
+  "komentar": "Propracuj lépe tu časovou osu, teď tam jsou jen 2 barvy, tak to nějak logicky rozděl na období, ať je v tom více přehled v jakém období na časové ose jsem.",
+  "prislo": "2026-12-24T12:11:30Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T12:12:00Z",
+  "zmena": "2026-12-24T12:12:00Z",
+  "kroky": [
+   {
+    "t": "Rozdělit dějiny města na období",
+    "s": "ted"
+   },
+   {
+    "t": "Barvy a názvy na ose",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "ceka"
+   }
+  ]
+ }
+]

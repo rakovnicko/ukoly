@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><title>Úkoly na modelu Rakovníka</title>
+<meta name="claude:search" content="Přehled komentářů k 3D modelu Rakovníka a stavu jejich zpracování. Tři barevné sloupce Nový, V procesu a Hotovo, u rozdělaného úkolu postup po krocích, u hotového výsledek a co zůstalo nejisté. Nástěnka úkolů, kanban, stav prací.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath fill='%238fc1ff' d='M0 0h10v30H0z'/%3E%3Cpath fill='%23ffcf3f' d='M10 0h10v30H10z'/%3E%3Cpath fill='%2386dba4' d='M20 0h10v30H20z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12161b);--ink:light-dark(#14181d,#eef1f4);--list:light-dark(#fff,#1b2027);--tise:light-dark(#4c5560,#b3bcc6);--cara:light-dark(#d9dde2,#39414b);
+--novy:light-dark(#8fc1ff,#17406f);--proces:light-dark(#ffcf3f,#6b4e00);--hotovo:light-dark(#86dba4,#14532f);--pn:light-dark(#1b63c4,#8fc1ff);--pp:light-dark(#d99a00,#ffcf3f);--ph:light-dark(#157a42,#86dba4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,"Avenir Next","Segoe UI",Roboto,sans-serif;overflow-x:clip}
+header{padding:clamp(20px,3vw,36px) max(3vw,16px);display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between}
+h1{margin:0;font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:800;text-wrap:balance}
+header p{margin:8px 0 0;color:var(--tise);max-width:60ch}
+nav{display:flex;flex-wrap:wrap;gap:10px}
+nav>*{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:6px 18px 4px;border-radius:8px;border:2px solid var(--ink);font-family:inherit;font-size:16px;line-height:1.3;font-weight:600;text-decoration:none;cursor:pointer}
+nav button{background:var(--ink);color:var(--bg)}nav a{color:var(--ink)}nav>:hover{text-decoration:underline}nav button[aria-disabled=true]{cursor:progress;text-decoration:none}
+nav svg{width:18px;height:18px;margin-top:-2px}:focus-visible{outline:3px solid var(--pn);outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){[aria-disabled=true] svg{animation:toc .8s linear infinite}@keyframes toc{to{transform:rotate(1turn)}}}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1.5fr)}
+section{padding:0 max(1.6vw,16px) 32px}
+#novy{background:var(--novy);padding-left:max(3vw,16px)}#proces{background:var(--proces)}#hotovo{background:var(--hotovo);padding-right:max(3vw,16px)}
+h2{position:sticky;top:0;z-index:1;margin:0 0 4px;padding:18px 0 10px;background:inherit;display:flex;justify-content:space-between;align-items:baseline;font-size:28px;line-height:1.1;font-weight:800}
+section>p{margin:0 0 14px;max-width:48ch}
+article{background:var(--list);border-radius:10px;padding:16px 18px;margin-bottom:12px}
+h3{margin:0 0 6px;font-size:19px;line-height:1.25;font-weight:800;text-wrap:balance}
+q{display:block;quotes:"„" "“";color:var(--tise)}
+small{display:block;font-size:14px;color:var(--tise);margin-top:10px}
+article p{margin:10px 0 0}
+.bar{height:12px;border-radius:6px;background:var(--cara);overflow:hidden;margin-top:14px}.bar i{display:block;height:100%;background:var(--pp)}
+ol{list-style:none;margin:12px 0 0;padding:0}
+li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:5px 0;align-items:start}
+li svg{width:22px;height:22px;margin-top:1px}li.ceka{color:var(--tise)}li.ted{font-weight:600}
+.misto{border:2px dashed light-dark(#14181d80,#eef1f480);border-radius:10px;min-height:76px;margin-bottom:12px;padding:14px 18px;display:flex;align-items:center;font-weight:600}
+@media(max-width:860px){nav{width:100%}nav>*{flex:1 1 150px}main{grid-template-columns:minmax(0,1fr)}section{padding:0 max(3vw,16px) 22px}main:has(.misto) .misto{min-height:52px;padding:8px 16px}}
+</style></head><body>
+<header><div><h1>Úkoly na modelu Rakovníka</h1><p id="stav" role="status">Načítám komentáře…</p></div><nav aria-label="Akce"><button type="button" id="obnov"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 10a6.5 6.5 0 1 1-2-4.7M16.8 2v4.2h-4.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Obnovit</span></button><a href="https://claude.ai/artifact/MxxLqimRfHuVmVSawt31vG">Otevřít model</a></nav></header>
+<main>
+<section id="novy" aria-label="Nový"><h2><span>Nový</span><span></span></h2><p></p><div></div></section>
+<section id="proces" aria-label="V procesu"><h2><span>V procesu</span><span></span></h2><p></p><div></div></section>
+<section id="hotovo" aria-label="Hotovo"><h2><span>Hotovo</span><span></span></h2><p></p><div></div></section>
+</main>
+<script>{
+const DAVKA=3; // kolik nových komentářů se musí sejít, než se na nich začne pracovat
+const $=(s,r=document)=>r.querySelector(s),e=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const kdy=t=>{const d=new Date(t);return t&&!isNaN(d)?d.toLocaleString('cs-CZ',{day:'numeric',month:'numeric',hour:'numeric',minute:'2-digit'}).replace(/ (\d+:)/,' v $1'):''};
+const ik={hotovo:'<circle cx="11" cy="11" r="10" fill="var(--ph)"/><path d="M6 11.4l3.4 3.4L16 8" fill="none" stroke="var(--list)" stroke-width="2.4"/>',ted:'<circle cx="11" cy="11" r="8.8" fill="none" stroke="var(--pp)" stroke-width="2.4"/><circle cx="11" cy="11" r="5" fill="var(--pp)"/>',ceka:'<circle cx="11" cy="11" r="8.8" fill="none" stroke="var(--tise)" stroke-width="2.4"/>'};
+const slovo={hotovo:'hotovo',ted:'právě teď',ceka:'čeká'};
+const krok=k=>{const s=ik[k.s]?k.s:'ceka';return `<li class="${s}"><svg viewBox="0 0 22 22" role="img" aria-label="${slovo[s]}">${ik[s]}</svg><span>${e(k.t)}</span></li>`};
+const cas=(u,k)=>{const a=[];if(k==='hotovo'){if(u.hotovo)a.push('Hotovo '+kdy(u.hotovo));}else if(k==='proces'&&u.zacatek)a.push('Začátek '+kdy(u.zacatek));if(u.prislo)a.push((a.length?'komentář ':'Přišlo ')+kdy(u.prislo));if(u.autor)a.push(u.autor);return a.length?`<small>${e(a.join(', '))}</small>`:''};
+const list=(u,k)=>{const K=Array.isArray(u.kroky)?u.kroky:[],n=K.filter(x=>x.s==='hotovo').length;return `<article><h3>${e(u.nazev)}</h3><q>${e(u.komentar)}</q>`+
+ (k==='proces'&&K.length?`<div class="bar" role="img" aria-label="Hotovo ${n} z ${K.length} kroků"><i style="width:${100*n/K.length}%"></i></div><small>${n} z ${K.length} kroků</small><ol>${K.map(krok).join('')}</ol>`:'')+
+ (u.vysledek?`<p>${e(u.vysledek)}</p>`:'')+(u.nejiste?`<p><b>Nejisté:</b> ${e(u.nejiste)}</p>`:'')+cas(u,k)+'</article>'};
+const sklon=n=>n===1?'komentář':n<5?'komentáře':'komentářů';
+const kresli=U=>{const G={novy:[],proces:[],hotovo:[]};for(const u of U)(G[u.stav]||G.novy).push(u);
+ const po=f=>(a,b)=>String(b[f]||'').localeCompare(String(a[f]||''));G.hotovo.sort(po('hotovo'));G.proces.sort(po('zacatek'));G.novy.sort((a,b)=>po('prislo')(b,a));
+ for(const k in G){const s=$('#'+k);$('h2 span+span',s).textContent=G[k].length;$('div',s).innerHTML=G[k].map(u=>list(u,k)).join('');}
+ const z=Math.max(0,DAVKA-G.novy.length);$('#novy>div').innerHTML+=Array.from({length:z},(_,i)=>`<div class="misto">${G.novy.length+i+1}. místo je volné</div>`).join('');
+ $('#novy>p').textContent=z?`Do další dávky chybí ${z} ${sklon(z)}. Práce začne, až budou ${DAVKA}. Čerstvý komentář se tu ukáže, až ho Claude zapíše.`:'Dávka je plná, práce může začít.';
+ $('#proces>p').textContent=G.proces.length?'':'Teď se na ničem nepracuje.';$('#proces>p').hidden=!!G.proces.length;$('#hotovo>p').hidden=!!G.hotovo.length;$('#hotovo>p').textContent='Zatím nic hotového.';
+ const m=U.flatMap(u=>[u.prislo,u.zacatek,u.hotovo,u.zmena]).filter(Boolean).sort((a,b)=>new Date(a)-new Date(b)).pop();
+ $('#stav').textContent=(m?`Poslední změna ${kdy(m)}. `:'')+`Načteno v\u00a0${new Date().toLocaleTimeString('cs-CZ')}.`;};
+// V Claude se čte databáze stránky, na GitHubu soubor ukoly.json (nejdřív přes API, tam je nová verze hned, potom ze stránek).
+const vClaude=!!self.claude?.use,sit=async()=>{const t=Date.now();
+ for(const [u,h] of [['https://api.github.com/repos/rakovnicko/ukoly/contents/ukoly.json?t='+t,{Accept:'application/vnd.github.raw+json'}],['ukoly.json?t='+t,{}]])
+  try{const r=await fetch(u,{headers:h,cache:'no-store',signal:AbortSignal.timeout(8000)});if(r.ok){const d=await r.json();if(Array.isArray(d))return d;}}catch{}
+ throw 0;};
+const tl=$('#obnov');let db=null,mam=false,bezi=false;
+const chyba=()=>{$('#stav').textContent=mam?'Obnovit se nepovedlo, vidíš poslední načtený stav. Zkus to za chvíli znovu.':'Úkoly se nepodařilo načíst. Zkus Obnovit.'};
+const limit=(p,ms)=>Promise.race([p,new Promise((_,n)=>setTimeout(n,ms))]);
+const obnov=async()=>{if(bezi)return;bezi=true;tl.setAttribute('aria-disabled','true');$('span',tl).textContent='Načítám…';
+ try{let U;if(vClaude){db??=await limit(self.claude.use('db'),15000);if(!db)throw 0;const s=await limit(db.collection('ukoly').get(),10000);if(s.metadata?.fromCache)throw 0;U=s.docs.map(d=>d.data());}else U=await sit();
+  mam=true;kresli(U);}catch{chyba();}
+ bezi=false;tl.removeAttribute('aria-disabled');$('span',tl).textContent='Obnovit';};
+tl.onclick=obnov;
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)obnov();});
+(async()=>{await obnov();if(db)db.collection('ukoly').onSnapshot(s=>{mam=true;kresli(s.docs.map(d=>d.data()));},()=>{});})();
+}</script></body></html>
