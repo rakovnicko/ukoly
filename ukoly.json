@@ -199,11 +199,11 @@
     "s": "hotovo"
    }
   ],
-  "zmena": "2026-12-24T15:40:37Z",
+  "zmena": "2026-12-24T15:40:49Z",
   "zacatek": "2026-12-24T15:11:22Z",
   "vysledek": "Škola má dvůr s dlažbou, šatny, budovu B a tělocvičnu, každé od svého roku. V roce 2026 je vidět přestavba šaten. Opravený je i sousední dům čp. 221.",
-  "nejiste": "Vzhled dvou zbořených budov ze snímku z roku 1953 a podrobnosti staveniště jsou odhad.",
-  "hotovo": "2026-12-24T15:40:37Z"
+  "nejiste": "vzhled dvou zbořených budov ze snímku z roku 1953 a podrobnosti staveniště.",
+  "hotovo": "2026-12-24T15:40:49Z"
  },
  {
   "nazev": "1. základní škola, stará pošta a tělocvična",
@@ -228,11 +228,11 @@
     "s": "hotovo"
    }
   ],
-  "zmena": "2026-12-24T15:40:37Z",
+  "zmena": "2026-12-24T15:40:49Z",
   "zacatek": "2026-12-24T15:11:22Z",
   "vysledek": "Škola má terasu se schody, dvorní stranu i střešní okna. Nová je stará pošta z roku 1889, Omáčkovna, dílny a tělocvična ze září 2003.",
-  "nejiste": "Stavební plány se nenašly. Odvrácené strany, rok dílen a zadního křídla jsou odhad.",
-  "hotovo": "2026-12-24T15:40:37Z"
+  "nejiste": "odvrácené strany, rok dílen a zadního křídla. Stavební plány se nenašly.",
+  "hotovo": "2026-12-24T15:40:49Z"
  },
  {
   "nazev": "Zimní stadion",
@@ -257,10 +257,10 @@
     "s": "hotovo"
    }
   ],
-  "zmena": "2026-12-24T15:40:37Z",
+  "zmena": "2026-12-24T15:40:49Z",
   "zacatek": "2026-12-24T15:11:22Z",
   "vysledek": "Od roku 1978 je tu otevřený led, od poloviny 90. let hala s pěti světlíky, modrým vchodem a ubytovnou. Přibyla cihlová zeď u hřiště.",
-  "nejiste": "Vzhled je podle starších fotek, letošní oprava zvenku není ověřená. Tribuna a osvětlení otevřeného ledu jsou odhad.",
-  "hotovo": "2026-12-24T15:40:37Z"
+  "nejiste": "jestli letošní oprava změnila vzhled zvenku, předlohou byly starší fotky. Taky tribuna a osvětlení otevřeného ledu.",
+  "hotovo": "2026-12-24T15:40:49Z"
  }
 ]
