@@ -271,22 +271,22 @@
   "kroky": [
    {
     "t": "Zjistit, která brána je zapuštěná",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Dohledat fotky a rozměry",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Odkrýt vchod a postavit detaily",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Porovnat s fotkami a doladit",
     "s": "ceka"
    }
   ],
-  "zmena": "2026-12-24T20:06:49Z",
+  "zmena": "2026-12-24T20:24:20Z",
   "zacatek": "2026-12-24T20:06:49Z"
  },
  {
@@ -297,11 +297,11 @@
   "kroky": [
    {
     "t": "Dohledat adresu, historii a fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Změřit budovu a okolí",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Postavit domov podle let",
@@ -312,7 +312,7 @@
     "s": "ceka"
    }
   ],
-  "zmena": "2026-12-24T20:06:49Z",
+  "zmena": "2026-12-24T20:24:20Z",
   "zacatek": "2026-12-24T20:06:49Z"
  },
  {
@@ -323,22 +323,22 @@
   "kroky": [
    {
     "t": "Najít vizualizaci a podklady",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Změřit bránu z vizualizace",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit bránu",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Porovnat s vizualizací a doladit",
     "s": "ceka"
    }
   ],
-  "zmena": "2026-12-24T20:06:49Z",
+  "zmena": "2026-12-24T20:24:20Z",
   "zacatek": "2026-12-24T20:06:49Z"
  }
 ]
