@@ -179,79 +179,88 @@
  {
   "nazev": "Areál 2. základní školy",
   "komentar": "Lépe propracuj areál 2. základní školy",
-  "stav": "proces",
+  "stav": "hotovo",
   "prislo": "2026-12-24T12:13:14Z",
   "kroky": [
    {
     "t": "Dohledat historii, plány a fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Změřit budovy, hřiště a okolí",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit areál podle let",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Porovnat s fotkami a doladit",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zmena": "2026-12-24T15:11:22Z",
-  "zacatek": "2026-12-24T15:11:22Z"
+  "zmena": "2026-12-24T15:40:37Z",
+  "zacatek": "2026-12-24T15:11:22Z",
+  "vysledek": "Škola má dvůr s dlažbou, šatny, budovu B a tělocvičnu, každé od svého roku. V roce 2026 je vidět přestavba šaten. Opravený je i sousední dům čp. 221.",
+  "nejiste": "Vzhled dvou zbořených budov ze snímku z roku 1953 a podrobnosti staveniště jsou odhad.",
+  "hotovo": "2026-12-24T15:40:37Z"
  },
  {
   "nazev": "1. základní škola, stará pošta a tělocvična",
   "komentar": "Více propracuj 1. základní školu, starou poštu a tělocvičnu, která vznikla přibližně před 20 lety. Vycházej z nákresů a z fotek z webu, popřípadě ze street view.",
-  "stav": "proces",
+  "stav": "hotovo",
   "prislo": "2026-12-24T12:14:48Z",
   "kroky": [
    {
     "t": "Dohledat historii, nákresy a fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Postavit školu a starou poštu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit tělocvičnu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Porovnat s fotkami a doladit",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zmena": "2026-12-24T15:11:22Z",
-  "zacatek": "2026-12-24T15:11:22Z"
+  "zmena": "2026-12-24T15:40:37Z",
+  "zacatek": "2026-12-24T15:11:22Z",
+  "vysledek": "Škola má terasu se schody, dvorní stranu i střešní okna. Nová je stará pošta z roku 1889, Omáčkovna, dílny a tělocvična ze září 2003.",
+  "nejiste": "Stavební plány se nenašly. Odvrácené strany, rok dílen a zadního křídla jsou odhad.",
+  "hotovo": "2026-12-24T15:40:37Z"
  },
  {
   "nazev": "Zimní stadion",
   "komentar": "Zapracuj na zimním stadionu - na internetu jsou fotky a detaily místa.",
-  "stav": "proces",
+  "stav": "hotovo",
   "prislo": "2026-12-24T14:33:26Z",
   "kroky": [
    {
     "t": "Dohledat historii a fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Změřit halu a okolí",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit stadion podle let",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Porovnat s fotkami a doladit",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zmena": "2026-12-24T15:11:22Z",
-  "zacatek": "2026-12-24T15:11:22Z"
+  "zmena": "2026-12-24T15:40:37Z",
+  "zacatek": "2026-12-24T15:11:22Z",
+  "vysledek": "Od roku 1978 je tu otevřený led, od poloviny 90. let hala s pěti světlíky, modrým vchodem a ubytovnou. Přibyla cihlová zeď u hřiště.",
+  "nejiste": "Vzhled je podle starších fotek, letošní oprava zvenku není ověřená. Tribuna a osvětlení otevřeného ledu jsou odhad.",
+  "hotovo": "2026-12-24T15:40:37Z"
  }
 ]
