@@ -179,19 +179,79 @@
  {
   "nazev": "Areál 2. základní školy",
   "komentar": "Lépe propracuj areál 2. základní školy",
-  "stav": "novy",
-  "prislo": "2026-12-24T12:13:14Z"
+  "stav": "proces",
+  "prislo": "2026-12-24T12:13:14Z",
+  "kroky": [
+   {
+    "t": "Dohledat historii, plány a fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Změřit budovy, hřiště a okolí",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit areál podle let",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat s fotkami a doladit",
+    "s": "ceka"
+   }
+  ],
+  "zmena": "2026-12-24T15:11:22Z",
+  "zacatek": "2026-12-24T15:11:22Z"
  },
  {
   "nazev": "1. základní škola, stará pošta a tělocvična",
   "komentar": "Více propracuj 1. základní školu, starou poštu a tělocvičnu, která vznikla přibližně před 20 lety. Vycházej z nákresů a z fotek z webu, popřípadě ze street view.",
-  "stav": "novy",
-  "prislo": "2026-12-24T12:14:48Z"
+  "stav": "proces",
+  "prislo": "2026-12-24T12:14:48Z",
+  "kroky": [
+   {
+    "t": "Dohledat historii, nákresy a fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Postavit školu a starou poštu",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit tělocvičnu",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat s fotkami a doladit",
+    "s": "ceka"
+   }
+  ],
+  "zmena": "2026-12-24T15:11:22Z",
+  "zacatek": "2026-12-24T15:11:22Z"
  },
  {
   "nazev": "Zimní stadion",
   "komentar": "Zapracuj na zimním stadionu - na internetu jsou fotky a detaily místa.",
-  "stav": "novy",
-  "prislo": "2026-12-24T14:33:26Z"
+  "stav": "proces",
+  "prislo": "2026-12-24T14:33:26Z",
+  "kroky": [
+   {
+    "t": "Dohledat historii a fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Změřit halu a okolí",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit stadion podle let",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat s fotkami a doladit",
+    "s": "ceka"
+   }
+  ],
+  "zmena": "2026-12-24T15:11:22Z",
+  "zacatek": "2026-12-24T15:11:22Z"
  }
 ]
