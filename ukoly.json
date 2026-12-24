@@ -266,13 +266,79 @@
  {
   "nazev": "Brána: celý vchod, okna a střecha",
   "komentar": "Brána je nějak zapuštěná do povrchu - ať je vidět celý vchod. Více si dej záležet na oknech, střeše a textuře celé brány - ať je to více realistické a ať jsou vidět detaily",
-  "stav": "novy",
-  "prislo": "2026-12-24T19:51:48Z"
+  "stav": "proces",
+  "prislo": "2026-12-24T19:51:48Z",
+  "kroky": [
+   {
+    "t": "Zjistit, která brána je zapuštěná",
+    "s": "ted"
+   },
+   {
+    "t": "Dohledat fotky a rozměry",
+    "s": "ceka"
+   },
+   {
+    "t": "Odkrýt vchod a postavit detaily",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat s fotkami a doladit",
+    "s": "ceka"
+   }
+  ],
+  "zmena": "2026-12-24T20:06:49Z",
+  "zacatek": "2026-12-24T20:06:49Z"
  },
  {
   "nazev": "Domov důchodců",
   "komentar": "Tady chybí budova domova důchodců",
-  "stav": "novy",
-  "prislo": "2026-12-24T20:04:32Z"
+  "stav": "proces",
+  "prislo": "2026-12-24T20:04:32Z",
+  "kroky": [
+   {
+    "t": "Dohledat adresu, historii a fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Změřit budovu a okolí",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit domov podle let",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat s fotkami a doladit",
+    "s": "ceka"
+   }
+  ],
+  "zmena": "2026-12-24T20:06:49Z",
+  "zacatek": "2026-12-24T20:06:49Z"
+ },
+ {
+  "nazev": "Lubenská brána podle vizualizace",
+  "komentar": "Lubenská brána - posílám fotku vizualizace - zkus co nejvěrněji napodobit",
+  "stav": "proces",
+  "prislo": "2026-12-24T20:06:19Z",
+  "kroky": [
+   {
+    "t": "Najít vizualizaci a podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Změřit bránu z vizualizace",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit bránu",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat s vizualizací a doladit",
+    "s": "ceka"
+   }
+  ],
+  "zmena": "2026-12-24T20:06:49Z",
+  "zacatek": "2026-12-24T20:06:49Z"
  }
 ]
