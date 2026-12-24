@@ -100,15 +100,15 @@
   "stav": "proces",
   "prislo": "2026-12-24T12:02:27Z",
   "zacatek": "2026-12-24T12:12:00Z",
-  "zmena": "2026-12-24T12:15:41Z",
+  "zmena": "2026-12-24T12:20:54Z",
   "kroky": [
    {
     "t": "Dohledat plány obchodů a nové silnice",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Změřit budovy, parkoviště a trasu silnice",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Postavit obchody a silnici podle let",
@@ -126,15 +126,15 @@
   "stav": "proces",
   "prislo": "2026-12-24T12:07:19Z",
   "zacatek": "2026-12-24T12:12:00Z",
-  "zmena": "2026-12-24T12:15:41Z",
+  "zmena": "2026-12-24T12:20:54Z",
   "kroky": [
    {
     "t": "Dohledat plány přestavby a dnešní fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Postavit podobu před rokem 2021",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Postavit dnešní knihovnu",
@@ -152,7 +152,7 @@
   "prislo": "2026-12-24T12:11:30Z",
   "stav": "proces",
   "zacatek": "2026-12-24T12:12:00Z",
-  "zmena": "2026-12-24T12:15:41Z",
+  "zmena": "2026-12-24T12:20:54Z",
   "kroky": [
    {
     "t": "Rozdělit dějiny města na období",
