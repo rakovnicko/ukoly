@@ -266,7 +266,7 @@
  {
   "nazev": "Brána: celý vchod, okna a střecha",
   "komentar": "Brána je nějak zapuštěná do povrchu - ať je vidět celý vchod. Více si dej záležet na oknech, střeše a textuře celé brány - ať je to více realistické a ať jsou vidět detaily",
-  "stav": "proces",
+  "stav": "hotovo",
   "prislo": "2026-12-24T19:51:48Z",
   "kroky": [
    {
@@ -279,20 +279,23 @@
    },
    {
     "t": "Odkrýt vchod a postavit detaily",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Porovnat s fotkami a doladit",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zmena": "2026-12-24T20:24:20Z",
-  "zacatek": "2026-12-24T20:06:49Z"
+  "zmena": "2026-12-24T20:36:22Z",
+  "zacatek": "2026-12-24T20:06:49Z",
+  "vysledek": "Vysoká i Pražská brána mají vjezd celý nad zemí. Nové jsou okna, střechy, zdivo a nároží, u Vysoké i předbraní se střílnami, u Pražské pavlač na správné straně.",
+  "nejiste": "která brána byla myšlená, proto jsou upravené obě.",
+  "hotovo": "2026-12-24T20:36:22Z"
  },
  {
   "nazev": "Domov důchodců",
   "komentar": "Tady chybí budova domova důchodců",
-  "stav": "proces",
+  "stav": "hotovo",
   "prislo": "2026-12-24T20:04:32Z",
   "kroky": [
    {
@@ -305,20 +308,23 @@
    },
    {
     "t": "Postavit domov podle let",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Porovnat s fotkami a doladit",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zmena": "2026-12-24T20:25:40Z",
-  "zacatek": "2026-12-24T20:06:49Z"
+  "zmena": "2026-12-24T20:36:22Z",
+  "zacatek": "2026-12-24T20:06:49Z",
+  "vysledek": "Domov seniorů Na Zátiší stojí i s prosklenou věží, vchodem, lodžiemi a altány ve dvoře. Před přestavbou 2013 až 2016 je tu starý internát.",
+  "nejiste": "rok stavby internátu a jeho původní fasáda.",
+  "hotovo": "2026-12-24T20:36:22Z"
  },
  {
   "nazev": "Lubenská brána podle vizualizace",
   "komentar": "Lubenská brána - posílám fotku vizualizace - zkus co nejvěrněji napodobit",
-  "stav": "proces",
+  "stav": "hotovo",
   "prislo": "2026-12-24T20:06:19Z",
   "kroky": [
    {
@@ -331,14 +337,233 @@
    },
    {
     "t": "Postavit bránu",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Porovnat s vizualizací a doladit",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zmena": "2026-12-24T20:24:20Z",
-  "zacatek": "2026-12-24T20:06:49Z"
+  "zmena": "2026-12-24T20:36:22Z",
+  "zacatek": "2026-12-24T20:06:49Z",
+  "vysledek": "Brána je postavená podle vizualizace: opadaná omítka, kamenná nároží, vysoká střecha s vikýřem a lomený vjezd. Hradby na ni teď navazují.",
+  "nejiste": "zadní strana, vizualizace ukazuje jen přední a boční.",
+  "hotovo": "2026-12-24T20:36:22Z"
+ },
+ {
+  "nazev": "Názvy částí Rakovníka v čase",
+  "komentar": "Zapracuj na názvech oblastí Rakovníka - teď je tam vidět jen Bendovka. Názvy se mohly měnit v čase. Zkus to upravit, ale ať to moc nenarušuje vzhled míst.",
+  "prislo": "2026-12-24T20:08:53Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat názvy a odkdy platily",
+    "s": "ted"
+   },
+   {
+    "t": "Přidat je do mapy podle let",
+    "s": "ceka"
+   },
+   {
+    "t": "Doladit, ať neruší",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Zpráva o obchvatu u všech míst",
+  "komentar": "Je tady informace o obchvatu - tato informace je vidět v současnosti u všech míst - to není potřeba.",
+  "prislo": "2026-12-24T20:10:24Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Ukazovat zprávu jen tam, kam patří",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Hradba a ulička vedle brány",
+  "komentar": "Tady chybí plot (část hradeb) a ulička vedle brány. Zapracuj na více detailech",
+  "prislo": "2026-12-24T20:12:04Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Upravit v modelu",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat a doladit",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Coop a Mercedes",
+  "komentar": "Tady Coop a Mercedes - zapracuj na tomto místě, ať vypadá více podle skutečnosti",
+  "prislo": "2026-12-24T20:13:00Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Upravit v modelu",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat a doladit",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Spalova ulice",
+  "komentar": "Tady chybí balkony a více detailů Spalovy ulice.",
+  "prislo": "2026-12-24T20:13:43Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Upravit v modelu",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat a doladit",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Čermákovy sady, altán a pomník Jana Husa",
+  "komentar": "Rakovnický altán má být na trochu jiném místě v Čermákových sadech. Tady je spíš Pomník mistr Jan Hus. Lépe vypracuj Čermákovy sady.",
+  "prislo": "2026-12-24T20:15:51Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Ověřit místo altánu a pomníku",
+    "s": "ted"
+   },
+   {
+    "t": "Propracovat celé sady",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat s fotkami",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Zmizelé domky",
+  "komentar": "Tady v té oblasti v tomto období bývaly domky. Zaměř se na tuto oblast. Na internetu jsou fotky těchto domků.",
+  "prislo": "2026-12-24T20:17:45Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Zjistit, o které místo jde",
+    "s": "ted"
+   },
+   {
+    "t": "Dohledat fotky domků",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit domky podle let",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Vchod a průčelí sokolovny",
+  "komentar": "Sokolovně chybí vchod. Zapracuj ještě na přední straně sokolovny. Zaměř se i na detaily.",
+  "prislo": "2026-12-24T20:18:40Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Upravit v modelu",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat a doladit",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Kasárna a hasiči",
+  "komentar": "Vypracuj lépe oblast kasáren a Hasičů",
+  "prislo": "2026-12-24T20:23:08Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Upravit v modelu",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat a doladit",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Aquapark: přední strana a název",
+  "komentar": "Ještě lépe propracuj přední část Aquapraku. Také název Bazén a Aquapark dej pryč. Na místo toho tam je Aquaprak - podívej se na fotky.",
+  "prislo": "2026-12-24T20:25:24Z",
+  "stav": "proces",
+  "zacatek": "2026-12-24T20:36:22Z",
+  "zmena": "2026-12-24T20:36:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Upravit v modelu",
+    "s": "ceka"
+   },
+   {
+    "t": "Porovnat a doladit",
+    "s": "ceka"
+   }
+  ]
  }
 ]
