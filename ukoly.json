@@ -100,7 +100,7 @@
   "stav": "proces",
   "prislo": "2026-12-24T12:02:27Z",
   "zacatek": "2026-12-24T12:12:00Z",
-  "zmena": "2026-12-24T12:20:54Z",
+  "zmena": "2026-12-24T15:01:58Z",
   "kroky": [
    {
     "t": "Dohledat plány obchodů a nové silnice",
@@ -108,11 +108,11 @@
    },
    {
     "t": "Změřit budovy, parkoviště a trasu silnice",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Postavit obchody a silnici podle let",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Porovnat s fotkami a doladit",
@@ -126,7 +126,7 @@
   "stav": "proces",
   "prislo": "2026-12-24T12:07:19Z",
   "zacatek": "2026-12-24T12:12:00Z",
-  "zmena": "2026-12-24T12:20:54Z",
+  "zmena": "2026-12-24T15:01:58Z",
   "kroky": [
    {
     "t": "Dohledat plány přestavby a dnešní fotky",
@@ -152,7 +152,7 @@
   "prislo": "2026-12-24T12:11:30Z",
   "stav": "proces",
   "zacatek": "2026-12-24T12:12:00Z",
-  "zmena": "2026-12-24T12:20:54Z",
+  "zmena": "2026-12-24T15:01:58Z",
   "kroky": [
    {
     "t": "Rozdělit dějiny města na období",
@@ -167,5 +167,23 @@
     "s": "ted"
    }
   ]
+ },
+ {
+  "nazev": "Areál 2. základní školy",
+  "komentar": "Lépe propracuj areál 2. základní školy",
+  "stav": "novy",
+  "prislo": "2026-12-24T12:13:14Z"
+ },
+ {
+  "nazev": "1. základní škola, stará pošta a tělocvična",
+  "komentar": "Více propracuj 1. základní školu, starou poštu a tělocvičnu, která vznikla přibližně před 20 lety. Vycházej z nákresů a z fotek z webu, popřípadě ze street view.",
+  "stav": "novy",
+  "prislo": "2026-12-24T12:14:48Z"
+ },
+ {
+  "nazev": "Zimní stadion",
+  "komentar": "Zapracuj na zimním stadionu - na internetu jsou fotky a detaily místa.",
+  "stav": "novy",
+  "prislo": "2026-12-24T14:33:26Z"
  }
 ]
