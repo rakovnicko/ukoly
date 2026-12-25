@@ -1369,23 +1369,23 @@
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "hotovo"
+    "s": "ted"
    },
    {
     "t": "Vymodelovat vnitřek",
-    "s": "hotovo"
+    "s": "ceka"
    },
    {
     "t": "Vstup a modlitba",
-    "s": "hotovo"
+    "s": "ceka"
    },
    {
     "t": "Vyzkoušet",
-    "s": "hotovo"
+    "s": "ceka"
    }
   ],
   "stav": "proces",
-  "zmena": "2026-12-25T20:02:16Z",
+  "zmena": "2026-12-25T20:02:32Z",
   "zacatek": "2026-12-25T20:02:16Z"
  },
  {
@@ -1560,23 +1560,23 @@
   "kroky": [
    {
     "t": "Dohledat historii přestaveb",
-    "s": "hotovo"
+    "s": "ted"
    },
    {
     "t": "Podoby v čase",
-    "s": "hotovo"
+    "s": "ceka"
    },
    {
     "t": "Dnešní podoba",
-    "s": "hotovo"
+    "s": "ceka"
    },
    {
     "t": "Vyzkoušet",
-    "s": "hotovo"
+    "s": "ceka"
    }
   ],
   "stav": "proces",
-  "zmena": "2026-12-25T20:02:16Z",
+  "zmena": "2026-12-25T20:02:32Z",
   "zacatek": "2026-12-25T20:02:16Z"
  }
 ]
