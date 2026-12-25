@@ -816,5 +816,38 @@
   "vysledek": "22 přístřešků, vyvýšená nástupiště, označníky s čísly, zábradlí, budova s vínovou střechou, zelený ostrůvek a tři odstavené autobusy. Stojí od přestavby v roce 2006.",
   "nejiste": "Barvy autobusů jsou obecné.",
   "hotovo": "2026-12-25T07:14:33Z"
+ },
+ {
+  "nazev": "Postava, ovládání a telefon",
+  "komentar": "Zapracuj ještě na hratelnosti z prvního pohledu. Ať vidím avatara, kterého si mohu zoomovat. Ať se to hraje podobně jako World of Warcraft. Zapracuj i na hratelnosti na mobil.",
+  "prislo": "2026-12-25T07:20:00Z",
+  "stav": "hotovo",
+  "kroky": [
+   {
+    "t": "Zjistit, proč to na telefonu neběželo",
+    "s": "hotovo"
+   },
+   {
+    "t": "Postava s chůzí, během a skokem",
+    "s": "hotovo"
+   },
+   {
+    "t": "Kamera za zády a ovládání",
+    "s": "hotovo"
+   },
+   {
+    "t": "Ovládání prsty",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Při procházce vidíš svou postavu zezadu a přiblížíš si ji až do pohledu z očí. Na výběr je šest postav, oblečení se mění podle roku. Přibyla mapka, objevování 105 míst a na telefonu joystick, skok a běh. Model na telefonu bere necelou polovinu paměti.",
+  "nejiste": "Na skutečném telefonu nevyzkoušeno, jen v prohlížeči nastaveném jako telefon.",
+  "zmena": "2026-12-25T07:54:11Z",
+  "zacatek": "2026-12-25T07:54:11Z",
+  "hotovo": "2026-12-25T07:54:11Z"
  }
 ]
