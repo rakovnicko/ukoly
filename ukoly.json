@@ -1379,20 +1379,23 @@
    },
    {
     "t": "Vymodelovat vnitřek",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vstup a modlitba",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-25T20:03:00Z",
-  "zacatek": "2026-12-25T20:02:16Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T22:46:35Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "vysledek": "Do kostela se dá vejít hlavním vchodem. Uvnitř jsou malby, oltář, kazatelna a varhany a u oltáře se dá pomodlit.",
+  "nejiste": "Vnitřek je v dnešní podobě ve všech letech, malby jsou zjednodušené.",
+  "hotovo": "2026-12-25T22:46:35Z"
  },
  {
   "nazev": "Údiv nad cenou sochy",
@@ -1577,19 +1580,22 @@
    },
    {
     "t": "Podoby v čase",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Dnešní podoba",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-25T20:03:00Z",
-  "zacatek": "2026-12-25T20:02:16Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T22:46:35Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "vysledek": "Hrad je postavený znovu podle mapy a leteckého měření. Na kartě se přepíná osm podob od 13. století po dnešek, i ta před požárem v roce 1643.",
+  "nejiste": "Tvary střech a vížek před rokem 1643 jsou podle rekonstrukcí. Rok 1886 u střechy velké věže je odhad.",
+  "hotovo": "2026-12-25T22:46:35Z"
  }
 ]
