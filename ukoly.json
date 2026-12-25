@@ -1010,5 +1010,138 @@
   "zacatek": "2026-12-25T08:30:00Z",
   "zmena": "2026-12-25T09:45:34Z",
   "hotovo": "2026-12-25T09:45:34Z"
+ },
+ {
+  "nazev": "Středověký hřbitov u kostela",
+  "komentar": "V prostoru jižně mezi kostelem a hradbou býval hřbitov od roku 1400 do roku 1770. Vyplň ho malými náhrobními kameny.",
+  "prislo": "2026-12-25T08:30:48Z",
+  "kroky": [
+   {
+    "t": "Náhrobky, kříže a hroby",
+    "s": "hotovo"
+   },
+   {
+    "t": "Karta místa",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Mezi kostelem a jeho ohrazením stojí v letech 1400 až 1770 náhrobní kameny, dřevěné kříže a hroby. Místo má kartu a je v kategoriích.",
+  "nejiste": "Roky jsou z připomínky, rozmístění hrobů je odhad.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T13:40:00Z",
+  "zmena": "2026-12-25T15:57:40Z",
+  "hotovo": "2026-12-25T15:57:40Z"
+ },
+ {
+  "nazev": "Předbraní Svatojilské brány",
+  "komentar": "Svatojilská brána dostala krátce po svém vzniku ještě jednoduché předbraní jako Vysoká brána.",
+  "prislo": "2026-12-24T12:13:20Z",
+  "kroky": [
+   {
+    "t": "Zdi, brána a střílny",
+    "s": "hotovo"
+   },
+   {
+    "t": "Karta brány",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Před branou je od roku 1530 do roku 1837 jednoduché předbraní s hradbou, cimbuřím a střílnami.",
+  "nejiste": "Podoba a roky předbraní jsou odhad.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T13:40:00Z",
+  "zmena": "2026-12-25T15:57:40Z",
+  "hotovo": "2026-12-25T15:57:40Z"
+ },
+ {
+  "nazev": "Schodišťový přístavek Pražské brány",
+  "komentar": "Pražská brána měla zhruba do roku 1900 na severní straně schodišťový přístavek spojený s hradbou.",
+  "prislo": "2026-12-24T12:17:55Z",
+  "kroky": [
+   {
+    "t": "Přístavek a zbytek hradby",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zazděný vchod",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Na severní straně je do roku 1900 přístavek se schodištěm spojený s hradbou. Po jeho zboření zůstal ve zdi zazděný vchod, jak je vidět dodnes.",
+  "nejiste": "Rozměry přístavku jsou odhad.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T13:40:00Z",
+  "zmena": "2026-12-25T15:57:40Z",
+  "hotovo": "2026-12-25T15:57:40Z"
+ },
+ {
+  "nazev": "Tři místa podle videí",
+  "komentar": "Videa tří míst ze současnosti. Vypracuj tato místa lépe podle videí.",
+  "prislo": "2026-12-25T14:20:00Z",
+  "kroky": [
+   {
+    "t": "Alej a Husův kámen",
+    "s": "hotovo"
+   },
+   {
+    "t": "Park u kostela a kavárna",
+    "s": "hotovo"
+   },
+   {
+    "t": "Husovo náměstí o Vánocích",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Alej má dům čp. 28 s okenicemi, garáže, plot a louže, Husův kámen stojí v břečťanové kopuli. Kavárna je na správném domě a park má cesty s cihlovými obrubami. Na náměstí je dlouhá řada červenohnědých stánků, betlém s velbloudem a třetím králem, závěsy na radnici a tmavý mlat.",
+  "nejiste": "Rok otevření kavárny a stáří domu čp. 28 jsou odhad. Pódium a otevřené stánky ukazují advent, na videu už je zavřeno.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T13:40:00Z",
+  "zmena": "2026-12-25T15:57:40Z",
+  "hotovo": "2026-12-25T15:57:40Z"
+ },
+ {
+  "nazev": "Zvoneček na správném místě",
+  "komentar": "Tady ten zvoneček je na špatném místě.",
+  "prislo": "2026-12-25T15:19:20Z",
+  "kroky": [
+   {
+    "t": "Přesunout podle videa",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Zvoneček i světelná brána stojí na druhém konci mlatu, jak je to na videu.",
+  "nejiste": "Vzdálenost v metrech je odhad z videa a leteckého snímku.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T13:40:00Z",
+  "zmena": "2026-12-25T15:57:40Z",
+  "hotovo": "2026-12-25T15:57:40Z"
+ },
+ {
+  "nazev": "Gymnázium",
+  "komentar": "Dej si více záležet s gymplem. Podívej se na fotky na internetu.",
+  "prislo": "2026-12-25T15:29:22Z",
+  "kroky": [],
+  "stav": "novy",
+  "zmena": "2026-12-25T15:57:00Z"
  }
 ]
