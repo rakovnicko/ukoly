@@ -713,96 +713,108 @@
   "nazev": "Vánoční strom, betlém a stánky",
   "komentar": "Zimní stromeček je na špatném místě. Je na druhém konci náměstí - kousek před radnicí. Podívej se na web na fotky. a před ním je betlémek a stánky.",
   "prislo": "2026-12-24T22:30:46Z",
-  "stav": "proces",
-  "zmena": "2026-12-25T06:40:35Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-25T07:14:33Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Přesunout strom před radnici",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Betlém a stánky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2026-12-25T06:40:35Z"
+  "zacatek": "2026-12-25T06:40:35Z",
+  "vysledek": "Strom stojí před radnicí, před ním betlém a kolem patnáct stánků ve dvou řadách. Ukazuje se v zimním režimu, večer svítí.",
+  "nejiste": "Podoba betléma a přesný počet stánků jsou odhad.",
+  "hotovo": "2026-12-25T07:14:33Z"
  },
  {
   "nazev": "Socha Einsteina a růže",
   "komentar": "Zapracuj ještě více na tomto místě. Nově je zde socha Einsteina a růže. Viz foto, ale podívej se i na další fotky z místa.",
   "prislo": "2026-12-24T22:24:25Z",
-  "stav": "proces",
-  "zmena": "2026-12-25T06:40:35Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-25T07:14:33Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Socha a růže",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Okolí sochy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2026-12-25T06:40:35Z"
+  "zacatek": "2026-12-25T06:40:35Z",
+  "vysledek": "Einstein sedí na lavičce podle fotek, vedle něj stojí vysoký tulipán. Nově i vila za nimi s věžičkou a bufet s oranžovým rámem.",
+  "nejiste": "Zadní strany vily jsou odhad.",
+  "hotovo": "2026-12-25T07:14:33Z"
  },
  {
   "nazev": "Billa a obchody u ní",
   "komentar": "Billa a obchody u billy vypadají jinak.",
   "prislo": "2026-12-24T22:24:59Z",
-  "stav": "proces",
-  "zmena": "2026-12-25T06:40:35Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-25T07:14:33Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Upravit Billu a obchody",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2026-12-25T06:40:35Z"
+  "zacatek": "2026-12-25T06:40:35Z",
+  "vysledek": "Billa se žlutým vchodem a střechou na sloupech, S1 Center se skleněnou stříškou a cedulemi obchodů, vedle dům s restaurací a terasou.",
+  "nejiste": "Pořadí obchodů v S1 je složené z pohledů z let 2022 a 2026, jeden obchod nebyl vidět.",
+  "hotovo": "2026-12-25T07:14:33Z"
  },
  {
   "nazev": "Autobusové nádraží",
   "komentar": "Zapracuj ještě na autobusovém nádraží",
   "prislo": "2026-12-24T22:25:43Z",
-  "stav": "proces",
-  "zmena": "2026-12-25T06:40:35Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-25T07:14:33Z",
   "kroky": [
    {
     "t": "Dohledat fotky a plán",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Nástupiště, přístřešky a budova",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2026-12-25T06:40:35Z"
+  "zacatek": "2026-12-25T06:40:35Z",
+  "vysledek": "22 přístřešků, vyvýšená nástupiště, označníky s čísly, zábradlí, budova s vínovou střechou, zelený ostrůvek a tři odstavené autobusy. Stojí od přestavby v roce 2006.",
+  "nejiste": "Barvy autobusů jsou obecné.",
+  "hotovo": "2026-12-25T07:14:33Z"
  }
 ]
