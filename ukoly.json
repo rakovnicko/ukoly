@@ -1140,8 +1140,82 @@
   "nazev": "Gymnázium",
   "komentar": "Dej si více záležet s gymplem. Podívej se na fotky na internetu.",
   "prislo": "2026-12-25T15:29:22Z",
-  "kroky": [],
-  "stav": "novy",
-  "zmena": "2026-12-25T15:57:00Z"
+  "kroky": [
+   {
+    "t": "Fotky a plány",
+    "s": "ted"
+   },
+   {
+    "t": "Budova a okolí",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-25T17:20:01Z",
+  "zacatek": "2026-12-25T17:20:01Z"
+ },
+ {
+  "nazev": "Kaštany a průhlednější stromy",
+  "komentar": "V Čermákových sadech by měly být kaštany. Přes stromy jsou špatně vidět objekty, ať jsou podrobnější a je přes ně víc vidět.",
+  "prislo": "2026-12-25T16:20:27Z",
+  "kroky": [
+   {
+    "t": "Kaštany v Čermákových sadech",
+    "s": "ted"
+   },
+   {
+    "t": "Podrobnější koruny",
+    "s": "ceka"
+   },
+   {
+    "t": "Průhled na budovy",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-25T17:20:01Z",
+  "zacatek": "2026-12-25T17:20:01Z"
+ },
+ {
+  "nazev": "Chození po městě",
+  "komentar": "Doplň přechody a více aut, budovy mají zastavit, do Dělnického domu ať jde vejít, na kopcích se nohy boří do země a postava se má lépe hýbat i vypadat.",
+  "prislo": "2026-12-25T16:25:49Z",
+  "kroky": [
+   {
+    "t": "Přechody a auta",
+    "s": "ted"
+   },
+   {
+    "t": "Zastavování o budovy",
+    "s": "ceka"
+   },
+   {
+    "t": "Nohy na svahu",
+    "s": "ceka"
+   },
+   {
+    "t": "Vstup do Dělnického domu",
+    "s": "ceka"
+   },
+   {
+    "t": "Pohyb a vzhled postavy",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-25T17:20:01Z",
+  "zacatek": "2026-12-25T17:20:01Z"
  }
 ]
