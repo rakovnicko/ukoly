@@ -849,5 +849,166 @@
   "zmena": "2026-12-25T07:54:11Z",
   "zacatek": "2026-12-25T07:54:11Z",
   "hotovo": "2026-12-25T07:54:11Z"
+ },
+ {
+  "nazev": "Model přímo v prohlížeči",
+  "komentar": "Nefunguje - this browser isn't supported. Hoď to na github, aby to bylo spustitelné z browseru.",
+  "prislo": "2026-12-25T07:58:00Z",
+  "kroky": [
+   {
+    "t": "Připravit verzi pro GitHub",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i telefonu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Model běží bez přihlášení na https://rakovnicko.github.io/v-case/. Stáhne se asi 23 MB.",
+  "nejiste": "Na skutečném telefonu nevyzkoušeno.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T08:30:00Z",
+  "zmena": "2026-12-25T09:45:34Z",
+  "hotovo": "2026-12-25T09:45:34Z"
+ },
+ {
+  "nazev": "Připomínky i s fotkami",
+  "komentar": "Jirka bojuje s přidáváním připomínek. Jakým způsobem by mohl přidávat komentáře i s fotkami?",
+  "prislo": "2026-12-25T08:10:00Z",
+  "kroky": [
+   {
+    "t": "Tlačítko Připomínka v modelu",
+    "s": "hotovo"
+   },
+   {
+    "t": "Fotky a odeslání do vybrané aplikace",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "V modelu na GitHubu je tlačítko Připomínka: ťukneš na místo, napíšeš text, přidáš fotky a pošleš to přes Messenger nebo e-mail.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T08:30:00Z",
+  "zmena": "2026-12-25T09:45:34Z",
+  "hotovo": "2026-12-25T09:45:34Z"
+ },
+ {
+  "nazev": "Masaryk, fontána, pelikán a muzeum",
+  "komentar": "Dále zapracuj požadavky z dneška. - Masaryk, fontána. Ti pelikáni, podoba muzea",
+  "prislo": "2026-12-25T07:58:00Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky a historii",
+    "s": "hotovo"
+   },
+   {
+    "t": "Pomník a kašna",
+    "s": "hotovo"
+   },
+   {
+    "t": "Mozaika pelikána",
+    "s": "hotovo"
+   },
+   {
+    "t": "Muzeum",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Masaryk má nový pomník a stojí jen v letech, kdy v parku opravdu stál. Nová je kašna, mozaika s pelikánem u kostela i muzeum se zdí. Lubenská brána mizí až roku 1842.",
+  "nejiste": "Rozměry kašny a pomníku jsou podle fotek.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T08:30:00Z",
+  "zmena": "2026-12-25T09:45:34Z",
+  "hotovo": "2026-12-25T09:45:34Z"
+ },
+ {
+  "nazev": "Hotel Družba a okolí",
+  "komentar": "Zapracuj na podobě hotelu družba a blízkého okolí",
+  "prislo": "2026-12-25T08:17:00Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "hotovo"
+   },
+   {
+    "t": "Postavit hotel a okolí",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Hotel je postavený znovu podle fotek a staré pohlednice, i s okolím.",
+  "nejiste": "Zadní strana je odhad.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T08:30:00Z",
+  "zmena": "2026-12-25T09:45:34Z",
+  "hotovo": "2026-12-25T09:45:34Z"
+ },
+ {
+  "nazev": "Vánoční trhy a výzdoba města",
+  "komentar": "Lépe vypracuj ty trhy ze stánky. Stánky nemají být za stromem, ale všechny jsou směrem do náměstí. Betlémek je také špatně umístěný. Přidej více lidí chodících po trhu a pódium, kde se odehrávají koncerty. Zapracuj i na ostatních místech spojených s vánoci.",
+  "prislo": "2026-12-25T08:27:00Z",
+  "kroky": [
+   {
+    "t": "Projít fotky a videa z trhů",
+    "s": "hotovo"
+   },
+   {
+    "t": "Stánky, betlém, zvon a pódium",
+    "s": "hotovo"
+   },
+   {
+    "t": "Lidé na trhu",
+    "s": "hotovo"
+   },
+   {
+    "t": "Výzdoba po městě",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Na náměstí je 20 stánků směrem od stromu, betlém, zvon, světelná brána a pódium s kapelou. Lidé chodí, nakupují a poslouchají. Svítí i radnice, park, Rabasova ulice, Na Sekyře a obě brány.",
+  "nejiste": "Přesné místo pódia, pořadí stánků a co prodávají.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T08:30:00Z",
+  "zmena": "2026-12-25T09:45:34Z",
+  "hotovo": "2026-12-25T09:45:34Z"
+ },
+ {
+  "nazev": "Přirozenější chůze a reakce na okolí",
+  "komentar": "Zapracuj na avatarovi a na jeho fyzice - ať je lépe zpracovaný a při pohybu vpřed se chová přirozeně. Ať lépe reaguje na okolí.",
+  "prislo": "2026-12-25T07:58:00Z",
+  "kroky": [
+   {
+    "t": "Nová postava a kostra",
+    "s": "hotovo"
+   },
+   {
+    "t": "Chůze, běh, skok a schody",
+    "s": "hotovo"
+   },
+   {
+    "t": "Reakce na okolí",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Nohy stojí pevně na zemi, kolena a kotníky se ohýbají a postava se naklání do zatáček. Opře se o zeď, chytí se zábradlí, zamává, nechává stopy ve sněhu, brodí se vodou a plaší holuby. Lidé jí ustupují.",
+  "nejiste": "Na skutečném telefonu nevyzkoušeno.",
+  "stav": "hotovo",
+  "zacatek": "2026-12-25T08:30:00Z",
+  "zmena": "2026-12-25T09:45:34Z",
+  "hotovo": "2026-12-25T09:45:34Z"
  }
 ]
