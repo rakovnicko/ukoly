@@ -1231,23 +1231,25 @@
   "kroky": [
    {
     "t": "Najít auta stojící v silnici",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Přesunout je na parkoviště",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nové druhy aut a větší provoz",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:22:23Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Sezení na lavičkách",
@@ -1256,19 +1258,21 @@
   "kroky": [
    {
     "t": "Seznam laviček",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Sednutí a vstávání",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:23:59Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Jízda na skateboardu",
@@ -1277,19 +1281,21 @@
   "kroky": [
    {
     "t": "Skateboard a jízda",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Rampy a triky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:25:05Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Rychlejší běh se Shiftem",
@@ -1298,15 +1304,17 @@
   "kroky": [
    {
     "t": "Zapojit klávesu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:25:50Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Stromy na cestách",
@@ -1315,19 +1323,21 @@
   "kroky": [
    {
     "t": "Najít stromy na cestách",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Přesunout vedle",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:26:31Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Muzeum TGM zezadu",
@@ -1336,19 +1346,21 @@
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Upravit zadní stranu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:27:24Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Kostel zevnitř",
@@ -1357,23 +1369,24 @@
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat vnitřek",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vstup a modlitba",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:28:27Z"
+  "stav": "proces",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Údiv nad cenou sochy",
@@ -1382,19 +1395,21 @@
   "kroky": [
    {
     "t": "Ověřit cenu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Napsat hlášky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:29:29Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Předčítání u památek",
@@ -1403,19 +1418,21 @@
   "kroky": [
    {
     "t": "Napojit nahrávky z průvodce",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Tlačítko na kartě i při chůzi",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:33:21Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Záložky při procházce",
@@ -1424,19 +1441,21 @@
   "kroky": [
    {
     "t": "Nabídka při chůzi",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Přenesení na místo",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:36:18Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Podoba laviček",
@@ -1445,19 +1464,21 @@
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Upravit",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:36:59Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Okresní soud a zapuštěné vchody",
@@ -1466,23 +1487,25 @@
   "kroky": [
    {
     "t": "Změřit všechny vchody",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Srovnat s terénem",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Propracovat soud",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:38:37Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Fontány a voda",
@@ -1491,19 +1514,21 @@
   "kroky": [
    {
     "t": "Pohyb vody",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Textury",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:40:31Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Staré domy a budova ve vchodu",
@@ -1512,19 +1537,21 @@
   "kroky": [
    {
     "t": "Najít budovu ve vchodu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Propracovat staré domy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:43:46Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z",
+  "hotovo": "2026-12-25T20:02:16Z"
  },
  {
   "nazev": "Křivoklát v čase",
@@ -1533,22 +1560,23 @@
   "kroky": [
    {
     "t": "Dohledat historii přestaveb",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Podoby v čase",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Dnešní podoba",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "ceka",
-  "zmena": "2026-12-25T17:47:31Z"
+  "stav": "proces",
+  "zmena": "2026-12-25T20:02:16Z",
+  "zacatek": "2026-12-25T20:02:16Z"
  }
 ]
