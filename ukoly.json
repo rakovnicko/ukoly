@@ -1249,7 +1249,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Auta stojí jen na parkovištích, na silnici jezdí. Víc druhů aut a hustší provoz."
  },
  {
   "nazev": "Sezení na lavičkách",
@@ -1272,7 +1273,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Na každou lavičku se dá sednout, i vedle Einsteina."
  },
  {
   "nazev": "Jízda na skateboardu",
@@ -1295,7 +1297,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Ve skateparku se dá jezdit na skatu."
  },
  {
   "nazev": "Rychlejší běh se Shiftem",
@@ -1314,7 +1317,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Se Shiftem postava sprintuje."
  },
  {
   "nazev": "Stromy na cestách",
@@ -1337,7 +1341,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Stromy, které stály v cestě nebo v silnici, jsou vedle ní."
  },
  {
   "nazev": "Muzeum TGM zezadu",
@@ -1360,7 +1365,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Zadní strana muzea je přepracovaná podle fotek."
  },
  {
   "nazev": "Kostel zevnitř",
@@ -1369,11 +1375,11 @@
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat vnitřek",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Vstup a modlitba",
@@ -1385,7 +1391,7 @@
    }
   ],
   "stav": "proces",
-  "zmena": "2026-12-25T20:02:32Z",
+  "zmena": "2026-12-25T20:03:00Z",
   "zacatek": "2026-12-25T20:02:16Z"
  },
  {
@@ -1409,7 +1415,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "U Čtenáře v křesle se postava podiví nad cenou."
  },
  {
   "nazev": "Předčítání u památek",
@@ -1432,7 +1439,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "U 54 míst hraje nahrávka z průvodce."
  },
  {
   "nazev": "Záložky při procházce",
@@ -1455,7 +1463,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Záložky fungují i při procházce a přenesou tě na místo."
  },
  {
   "nazev": "Podoba laviček",
@@ -1478,7 +1487,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Lavičky jsou podle fotek a podle místa mají svůj typ."
  },
  {
   "nazev": "Okresní soud a zapuštěné vchody",
@@ -1505,7 +1515,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Soud je podle fotek, vchody hlavních budov sedí na zemi."
  },
  {
   "nazev": "Fontány a voda",
@@ -1528,7 +1539,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Voda stříká po obloucích, kape a vlní se."
  },
  {
   "nazev": "Staré domy a budova ve vchodu",
@@ -1551,7 +1563,8 @@
   "stav": "hotovo",
   "zmena": "2026-12-25T20:02:16Z",
   "zacatek": "2026-12-25T20:02:16Z",
-  "hotovo": "2026-12-25T20:02:16Z"
+  "hotovo": "2026-12-25T20:02:16Z",
+  "vysledek": "Domy před rokem 1841 mají zdi, okna a střechy podle doby. Průjezd Svatojilské brány je volný."
  },
  {
   "nazev": "Křivoklát v čase",
@@ -1560,11 +1573,11 @@
   "kroky": [
    {
     "t": "Dohledat historii přestaveb",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Podoby v čase",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Dnešní podoba",
@@ -1576,7 +1589,7 @@
    }
   ],
   "stav": "proces",
-  "zmena": "2026-12-25T20:02:32Z",
+  "zmena": "2026-12-25T20:03:00Z",
   "zacatek": "2026-12-25T20:02:16Z"
  }
 ]
