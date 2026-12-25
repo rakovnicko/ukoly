@@ -1143,20 +1143,22 @@
   "kroky": [
    {
     "t": "Fotky a plány",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Budova a okolí",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-25T17:20:01Z",
-  "zacatek": "2026-12-25T17:20:01Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T18:29:53Z",
+  "zacatek": "2026-12-25T17:20:01Z",
+  "vysledek": "Nová fasáda podle fotek, vchod s nápisem, dvůr, komíny a střešní okna. Karta ukazuje průčelí.",
+  "hotovo": "2026-12-25T18:29:53Z"
  },
  {
   "nazev": "Kaštany a průhlednější stromy",
@@ -1165,24 +1167,26 @@
   "kroky": [
    {
     "t": "Kaštany v Čermákových sadech",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Podrobnější koruny",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Průhled na budovy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-25T17:20:01Z",
-  "zacatek": "2026-12-25T17:20:01Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-25T18:29:53Z",
+  "zacatek": "2026-12-25T17:20:01Z",
+  "vysledek": "Kaštany v Čermákových sadech, stromy s větvemi a listy, je přes ně vidět. Volba Průhledné, Husté, Skryté.",
+  "hotovo": "2026-12-25T18:29:53Z"
  },
  {
   "nazev": "Chození po městě",
@@ -1191,22 +1195,50 @@
   "kroky": [
    {
     "t": "Přechody a auta",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Zastavování o budovy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nohy na svahu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vstup do Dělnického domu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Pohyb a vzhled postavy",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "stav": "hotovo",
+  "zmena": "2026-12-25T18:29:53Z",
+  "zacatek": "2026-12-25T17:20:01Z",
+  "vysledek": "140 přechodů, semafory, dvakrát víc aut, zdi zastaví, vstup do Dělnického domu, nohy na svahu, nová chůze a postava.",
+  "hotovo": "2026-12-25T18:29:53Z"
+ },
+ {
+  "nazev": "Auta a provoz",
+  "komentar": "Auta mají stát jen na parkovištích a po silnici jezdit. Větší provoz a víc druhů aut.",
+  "prislo": "2026-12-25T17:22:23Z",
+  "kroky": [
+   {
+    "t": "Najít auta stojící v silnici",
+    "s": "ceka"
+   },
+   {
+    "t": "Přesunout je na parkoviště",
+    "s": "ceka"
+   },
+   {
+    "t": "Nové druhy aut a větší provoz",
     "s": "ceka"
    },
    {
@@ -1214,8 +1246,309 @@
     "s": "ceka"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-25T17:20:01Z",
-  "zacatek": "2026-12-25T17:20:01Z"
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:22:23Z"
+ },
+ {
+  "nazev": "Sezení na lavičkách",
+  "komentar": "Na každou lavičku si půjde sednout, i k Einsteinovi.",
+  "prislo": "2026-12-25T17:23:59Z",
+  "kroky": [
+   {
+    "t": "Seznam laviček",
+    "s": "ceka"
+   },
+   {
+    "t": "Sednutí a vstávání",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:23:59Z"
+ },
+ {
+  "nazev": "Jízda na skateboardu",
+  "komentar": "Ve skateparku půjde jezdit na skateboardu.",
+  "prislo": "2026-12-25T17:25:05Z",
+  "kroky": [
+   {
+    "t": "Skateboard a jízda",
+    "s": "ceka"
+   },
+   {
+    "t": "Rampy a triky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:25:05Z"
+ },
+ {
+  "nazev": "Rychlejší běh se Shiftem",
+  "komentar": "Po stisku Shiftu běžet rychleji.",
+  "prislo": "2026-12-25T17:25:50Z",
+  "kroky": [
+   {
+    "t": "Zapojit klávesu",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:25:50Z"
+ },
+ {
+  "nazev": "Stromy na cestách",
+  "komentar": "Stromy mají být jen kolem cest, ne na nich. Opravit všude.",
+  "prislo": "2026-12-25T17:26:31Z",
+  "kroky": [
+   {
+    "t": "Najít stromy na cestách",
+    "s": "ceka"
+   },
+   {
+    "t": "Přesunout vedle",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:26:31Z"
+ },
+ {
+  "nazev": "Muzeum TGM zezadu",
+  "komentar": "Lépe vypracovat zadní stranu muzea.",
+  "prislo": "2026-12-25T17:27:24Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Upravit zadní stranu",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:27:24Z"
+ },
+ {
+  "nazev": "Kostel zevnitř",
+  "komentar": "Vejít do kostela, vymodelovat ho podle fotek a umožnit se pomodlit.",
+  "prislo": "2026-12-25T17:28:27Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat vnitřek",
+    "s": "ceka"
+   },
+   {
+    "t": "Vstup a modlitba",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:28:27Z"
+ },
+ {
+  "nazev": "Údiv nad cenou sochy",
+  "komentar": "U sochy se vtipně podivit, kolik stála.",
+  "prislo": "2026-12-25T17:29:29Z",
+  "kroky": [
+   {
+    "t": "Ověřit cenu",
+    "s": "ceka"
+   },
+   {
+    "t": "Napsat hlášky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:29:29Z"
+ },
+ {
+  "nazev": "Předčítání u památek",
+  "komentar": "U každé památky si nechat přečíst informace, jako v průvodci Rakovnicko.",
+  "prislo": "2026-12-25T17:33:21Z",
+  "kroky": [
+   {
+    "t": "Napojit nahrávky z průvodce",
+    "s": "ceka"
+   },
+   {
+    "t": "Tlačítko na kartě i při chůzi",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:33:21Z"
+ },
+ {
+  "nazev": "Záložky při procházce",
+  "komentar": "Záložky míst i při chůzi, klepnutí tě na místo přenese.",
+  "prislo": "2026-12-25T17:36:18Z",
+  "kroky": [
+   {
+    "t": "Nabídka při chůzi",
+    "s": "ceka"
+   },
+   {
+    "t": "Přenesení na místo",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:36:18Z"
+ },
+ {
+  "nazev": "Podoba laviček",
+  "komentar": "Lavičky vypadají ve skutečnosti trochu jinak.",
+  "prislo": "2026-12-25T17:36:59Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Upravit",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:36:59Z"
+ },
+ {
+  "nazev": "Okresní soud a zapuštěné vchody",
+  "komentar": "Vyhrát si se soudem a srovnat všechny vchody s terénem.",
+  "prislo": "2026-12-25T17:38:37Z",
+  "kroky": [
+   {
+    "t": "Změřit všechny vchody",
+    "s": "ceka"
+   },
+   {
+    "t": "Srovnat s terénem",
+    "s": "ceka"
+   },
+   {
+    "t": "Propracovat soud",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:38:37Z"
+ },
+ {
+  "nazev": "Fontány a voda",
+  "komentar": "Lepší pohyb vody a textury u fontán.",
+  "prislo": "2026-12-25T17:40:31Z",
+  "kroky": [
+   {
+    "t": "Pohyb vody",
+    "s": "ceka"
+   },
+   {
+    "t": "Textury",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:40:31Z"
+ },
+ {
+  "nazev": "Staré domy a budova ve vchodu",
+  "komentar": "Budova vzadu stojí ve vchodu. Staré domy jsou zatím jen krabice, chtějí lepší textury.",
+  "prislo": "2026-12-25T17:43:46Z",
+  "kroky": [
+   {
+    "t": "Najít budovu ve vchodu",
+    "s": "ceka"
+   },
+   {
+    "t": "Propracovat staré domy",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:43:46Z"
+ },
+ {
+  "nazev": "Křivoklát v čase",
+  "komentar": "Podoba kolem roku 1643, přestavby v čase a lepší dnešní podoba.",
+  "prislo": "2026-12-25T17:47:31Z",
+  "kroky": [
+   {
+    "t": "Dohledat historii přestaveb",
+    "s": "ceka"
+   },
+   {
+    "t": "Podoby v čase",
+    "s": "ceka"
+   },
+   {
+    "t": "Dnešní podoba",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "ceka",
+  "zmena": "2026-12-25T17:47:31Z"
  }
 ]
