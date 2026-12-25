@@ -651,9 +651,9 @@
   "nazev": "Velké události naživo",
   "komentar": "Zapracuj velké události - naživo: vypálení kostela v roce 1422, bitva u Rakovníka a povodeň 1872 přímo v modelu. Dohledej co nejvíce informací a podle toho zapracuj do modelu.",
   "prislo": "2026-12-24T21:00:00Z",
-  "stav": "proces",
+  "stav": "hotovo",
   "zacatek": "2026-12-24T21:00:00Z",
-  "zmena": "2026-12-24T21:39:01Z",
+  "zmena": "2026-12-25T06:40:35Z",
   "kroky": [
    {
     "t": "Dohledat, co se o událostech ví",
@@ -661,46 +661,148 @@
    },
    {
     "t": "Vypálení kostela 1422",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Bitva u Rakovníka 1620",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Povodeň 1872",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a doladit",
-    "s": "ceka"
+    "s": "hotovo"
    }
-  ]
+  ],
+  "vysledek": "Nová kategorie Události: vypálení kostela 1422, bitva u Rakovníka 1620 a povodeň 1872. Každá se přehraje sama, dá se zastavit, posouvat i projít pěšky. U titulků je vidět, co je doložené a co odhad.",
+  "nejiste": "Směr útoku a pořadí požárů 1422, počty a oblečení vojáků 1620, přesné místo zaniklého Kokrdova a kam přesně sahala voda na náměstí 1872.",
+  "hotovo": "2026-12-25T06:40:35Z"
  },
  {
   "nazev": "Procházení ulic pěšky",
   "komentar": "Umožni procházení modelem pěšky ulicemi - Tady si dej záležet, ať to působí co nejvíce věrohodně jako v kvalitních hrách.",
   "prislo": "2026-12-24T21:00:00Z",
-  "stav": "proces",
+  "stav": "hotovo",
   "zacatek": "2026-12-24T21:00:00Z",
-  "zmena": "2026-12-24T21:39:01Z",
+  "zmena": "2026-12-25T06:40:35Z",
   "kroky": [
    {
     "t": "Chůze, rozhlížení a zdi, kterými se neprojde",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Chodci, zvuky a světlo",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Ovládání na mobilu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a doladit",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Tlačítko s chodcem tě postaví do ulice v kterémkoli roce. Chodí se klávesami nebo palcem, zdmi se neprojde, po ulici chodí lidé a je slyšet okolí. Ťuknutím na dům zjistíš, co je zač.",
+  "nejiste": "Vzhled chodců a zvuky jsou dokreslené, u starších let i podoba většiny domů.",
+  "hotovo": "2026-12-25T06:40:35Z"
+ },
+ {
+  "nazev": "Vánoční strom, betlém a stánky",
+  "komentar": "Zimní stromeček je na špatném místě. Je na druhém konci náměstí - kousek před radnicí. Podívej se na web na fotky. a před ním je betlémek a stánky.",
+  "prislo": "2026-12-24T22:30:46Z",
+  "stav": "proces",
+  "zmena": "2026-12-25T06:40:35Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Přesunout strom před radnici",
+    "s": "ceka"
+   },
+   {
+    "t": "Betlém a stánky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
     "s": "ceka"
    }
-  ]
+  ],
+  "zacatek": "2026-12-25T06:40:35Z"
+ },
+ {
+  "nazev": "Socha Einsteina a růže",
+  "komentar": "Zapracuj ještě více na tomto místě. Nově je zde socha Einsteina a růže. Viz foto, ale podívej se i na další fotky z místa.",
+  "prislo": "2026-12-24T22:24:25Z",
+  "stav": "proces",
+  "zmena": "2026-12-25T06:40:35Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Socha a růže",
+    "s": "ceka"
+   },
+   {
+    "t": "Okolí sochy",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-25T06:40:35Z"
+ },
+ {
+  "nazev": "Billa a obchody u ní",
+  "komentar": "Billa a obchody u billy vypadají jinak.",
+  "prislo": "2026-12-24T22:24:59Z",
+  "stav": "proces",
+  "zmena": "2026-12-25T06:40:35Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Upravit Billu a obchody",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-25T06:40:35Z"
+ },
+ {
+  "nazev": "Autobusové nádraží",
+  "komentar": "Zapracuj ještě na autobusovém nádraží",
+  "prislo": "2026-12-24T22:25:43Z",
+  "stav": "proces",
+  "zmena": "2026-12-25T06:40:35Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky a plán",
+    "s": "ted"
+   },
+   {
+    "t": "Nástupiště, přístřešky a budova",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-25T06:40:35Z"
  }
 ]
