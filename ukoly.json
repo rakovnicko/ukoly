@@ -2352,5 +2352,34 @@
     "s": "ceka"
    }
   ]
+ },
+ {
+  "nazev": "Poškozený kůň, nadávání a namluvené hlášky",
+  "komentar": "Včera jednoho koně někdo poškodil - fotky jsou zde - https://www.facebook.com/photo/?fbid=4663705913875695&set=gm.4618177528496302&idorvanity=1779232025724214 V součastnosti vymodeluj jak je kůň poškozený a spadlý podle fotky. A umožni si zanadávat na to jak lidi rychle jezdí a další hlášky. U hlášek i namluv hlas - například i u sochy čtenáře.",
+  "prislo": "2026-12-26T08:29:22Z",
+  "stav": "novy",
+  "zmena": "2026-12-26T09:58:00Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotku",
+    "s": "ceka"
+   },
+   {
+    "t": "Spadlý kůň",
+    "s": "ceka"
+   },
+   {
+    "t": "Zanadávat si",
+    "s": "ceka"
+   },
+   {
+    "t": "Namluvit hlášky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ]
  }
 ]
