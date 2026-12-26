@@ -1605,16 +1605,19 @@
   "kroky": [
    {
     "t": "Přestavět věž",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Věž je přestavěná podle poslané fotky, předbraní zůstalo.",
+  "nejiste": "Jak brána doopravdy vypadala, nevíme. Předbraní je odhad podle Vysoké brány.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Hrad Krakovec před požárem",
@@ -1623,24 +1626,27 @@
   "kroky": [
    {
     "t": "Dohledat půdorys",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Postavit hrad",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zřícenina po požáru",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Do roku 1783 stojí celý hrad se střechami, palácem a velkou okrouhlou věží. Potom je z něj zřícenina.",
+  "nejiste": "Půdorys je podle zříceniny, střechy a dřevěná patra jsou odhad podle obrazové rekonstrukce.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Bazén s vodotryskem od roku 1997",
@@ -1649,16 +1655,18 @@
   "kroky": [
    {
     "t": "Upravit rok",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Koupaliště je v modelu od roku 1997.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Dům čp. 166 podle fotky",
@@ -1667,16 +1675,19 @@
   "kroky": [
    {
     "t": "Nová fasáda",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Dům má podobu podle poslané fotky.",
+  "nejiste": "Strany, které na fotce nejsou vidět, jsou odhad.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Nárožní dům čp. 55 v čase",
@@ -1685,20 +1696,23 @@
   "kroky": [
    {
     "t": "Podoba 1500 až 1880",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Podoba 1880 až 1920",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Dům na rohu náměstí má do roku 1880 dva štíty a tři klenuté vstupy, v letech 1880 až 1920 novou fasádu s dřevěnými výkladci. Obě podoby mají kartu a nahrávku.",
+  "nejiste": "Strany, které na předlohách nejsou vidět, jsou odhad.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Pražská brána s omítkou",
@@ -1707,16 +1721,19 @@
   "kroky": [
    {
     "t": "Omítka 1516 až 1900",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Brána je od roku 1516 zhruba do roku 1900 omítnutá, potom má dnešní kamennou podobu.",
+  "nejiste": "Rok, kdy omítka zmizela, je odhad. Přestavba proběhla v roce 1903.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Ohradní zeď muzea blíž k budově",
@@ -1725,16 +1742,18 @@
   "kroky": [
    {
     "t": "Posunout zeď",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Ohradní zeď stojí blíž k budově muzea a mezi nimi se dá projít.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Barokní a dnešní děkanství",
@@ -1743,20 +1762,23 @@
   "kroky": [
    {
     "t": "Barokní děkanství podle fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Dnešní děkanství od roku 1933",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Barokní děkanství na rohu u Pražské brány stojí v letech 1700 až 1930, dnešní děkanství od roku 1933. Obě jsou podle fotek.",
+  "nejiste": "Rok 1700 je přibližný.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Doplnit chybějící kusy hradeb",
@@ -1765,16 +1787,19 @@
   "kroky": [
    {
     "t": "Doplnit zeď",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Chybějící kusy hradeb jsou doplněné, zeď je kolem města celá.",
+  "nejiste": "Historici píšou, že se kruh hradeb nikdy úplně neuzavřel. Kde zeď chyběla, prameny neříkají.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Socha Havlíčka v letech 1933, 1943 a 1959",
@@ -1783,16 +1808,18 @@
   "kroky": [
    {
     "t": "Upravit roky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Socha se objeví v roce 1933, v roce 1943 zmizí a vrátí se v roce 1959.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Pamětní kámen Karla Rejzka",
@@ -1801,16 +1828,19 @@
   "kroky": [
    {
     "t": "Vymodelovat kámen",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Kámen s deskou stojí na svém místě od roku 2005, má kartu i nahrávku.",
+  "nejiste": "Přesný rok umístění neznáme.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Tylovo divadlo zevnitř",
@@ -1819,24 +1849,27 @@
   "kroky": [
    {
     "t": "Najít fotky sálu",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat sál",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Sezení a předčítání",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Do divadla se dá vejít, projít uličkou a sednout si do kterékoliv řady. Zhasnou světla, zvedne se opona a na jevišti hrají dva herci. Při vstupu se přehraje nahrávka o divadle, ikona zvuku vpravo nahoře ji zastaví.",
+  "nejiste": "Hlediště je podle fotek z internetu, rozměry jsou odhad. Kulisy a herci jsou vymyšlení.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Auta a chodci na mostě",
@@ -1845,16 +1878,18 @@
   "kroky": [
    {
     "t": "Opravit výšku mostu",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Auta i chodci teď jezdí a chodí po mostě, neprojíždějí skrz něj.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Škola TOS a Jirkov",
@@ -1863,20 +1898,23 @@
   "kroky": [
    {
     "t": "Najít fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat školy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Školy TOS a Na Jirkově mají vlastní podobu, kartu, nahrávku a jsou v seznamu škol. Jméno v seznamu dostala i 3. základní škola.",
+  "nejiste": "Barvy a členění oken jsou podle fotek, zadní strany jsou odhad.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Okolí Vysoké brány",
@@ -1885,20 +1923,23 @@
   "kroky": [
    {
     "t": "Silnice a chodníky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Fasády domů",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Okolí Vysoké brány je propracované podle fotek.",
+  "nejiste": "Drobnosti v pozadí jsou odhad.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Ochoz Vysoké brány",
@@ -1907,24 +1948,27 @@
   "kroky": [
    {
     "t": "Vymodelovat ochoz",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Výstup a rozhled",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Předčítání",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "U paty brány je tlačítko „Vyjít na ochoz“. Nahoře se dá obejít celá věž a rozhlížet po městě, přitom hraje nahrávka o městě z průvodce.",
+  "nejiste": "Schody uvnitř věže v modelu nejsou, nahoru tě přenese krátké setmění.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Cvičení na workoutovém hřišti",
@@ -1933,20 +1977,22 @@
   "kroky": [
    {
     "t": "Pohyby postavy",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Předčítání",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Na hřišti jde dělat dřepy, kliky, shyby a kliky na bradlech, vždy po pěti. Přitom hraje nahrávka o hřišti.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Stromořadí v Čermákových sadech",
@@ -1955,16 +2001,19 @@
   "kroky": [
    {
     "t": "Přesadit stromy",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Stromořadí v Čermákových sadech je doplněné.",
+  "nejiste": "Přesný počet a rozestupy stromů jsou odhad.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "Házení na koš",
@@ -1973,20 +2022,22 @@
   "kroky": [
    {
     "t": "Hřiště u tří škol",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Házení",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Na koš se dá házet u sokolovny, u Ekonomky, u 3. základní školy i na dalších pěti hřištích. Sílu hodu určuje ukazatel, zelené pole je jistý koš. U 3. ZŠ byl jeden koš o čtyři metry výš, teď je hřiště rovné.",
+  "hotovo": "2026-12-26T04:18:02Z"
  },
  {
   "nazev": "My Café zevnitř",
@@ -1995,23 +2046,26 @@
   "kroky": [
    {
     "t": "Najít fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat kavárnu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Káva u stolu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "stav": "proces",
-  "zmena": "2026-12-26T03:06:34Z",
-  "zacatek": "2026-12-26T03:06:34Z"
+  "stav": "hotovo",
+  "zmena": "2026-12-26T04:18:02Z",
+  "zacatek": "2026-12-26T03:06:34Z",
+  "vysledek": "Do kavárny se dá vejít. U baru si vybereš jedno ze čtyř kafí, sedneš si ke stolu a po doušcích ho vypiješ.",
+  "nejiste": "Vnitřek je podle fotek z internetu, rozměry a rozmístění stolů jsou odhad. Rok otevření 2012 taky.",
+  "hotovo": "2026-12-26T04:18:02Z"
  }
 ]
