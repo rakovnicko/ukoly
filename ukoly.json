@@ -2072,14 +2072,82 @@
   "nazev": "Výběr cviků na workoutu",
   "komentar": "U workoutu přidej možnost ještě dalších 3 cviků - přítahy, dipy na bradlech a kliky",
   "prislo": "2026-12-26T06:58:05Z",
-  "stav": "novy",
-  "zmena": "2026-12-26T08:12:49Z"
+  "stav": "proces",
+  "zmena": "2026-12-26T08:16:19Z",
+  "kroky": [
+   {
+    "t": "Výběr cviku",
+    "s": "ted"
+   },
+   {
+    "t": "Přítahy",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-26T08:16:19Z"
  },
  {
   "nazev": "Jogotéka: nápis, sál a 5 cviků jógy",
   "komentar": "Tady sídlí jógové studio - Jogotéka. Přidej na budovu z venku zelený nápis Jógotéka a jejich logo. Do studia půjde vejít a zacvičit si 5 cviků jógy. Vymodeluj sál na cvičení podle fotek, které mají na facebook stránkách Jogotéka Rakovník.",
   "prislo": "2026-12-26T08:11:47Z",
-  "stav": "novy",
-  "zmena": "2026-12-26T08:12:49Z"
+  "stav": "proces",
+  "zmena": "2026-12-26T08:16:19Z",
+  "kroky": [
+   {
+    "t": "Najít fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Nápis a logo",
+    "s": "ceka"
+   },
+   {
+    "t": "Sál",
+    "s": "ceka"
+   },
+   {
+    "t": "5 cviků jógy",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-26T08:16:19Z"
+ },
+ {
+  "nazev": "Bazén: vstup, hala a plavání",
+  "komentar": "Tady chybí vstup do Aquapraku, vymodeluj to lépe. Po vstupu do bazénu se přesunu do bazénu - vymodeluj podle fotek na internetu. Bude tam 5 drah, lidi budou plavat a já si budu moct taky zaplavat. Po bazénu bude chodit menší pán s bříškem. Bude vypadat jako na fotce",
+  "prislo": "2026-12-26T08:15:50Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T08:16:19Z",
+  "kroky": [
+   {
+    "t": "Najít fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Vstup zvenku",
+    "s": "ceka"
+   },
+   {
+    "t": "Hala s 5 drahami",
+    "s": "ceka"
+   },
+   {
+    "t": "Plavání a lidé",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-26T08:16:19Z"
  }
 ]
