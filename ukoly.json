@@ -2922,56 +2922,58 @@
   "nazev": "Zábradlí a rampa u kostela",
   "komentar": "Uprav podobu obou zábradlí podle fotografie -  obě zábradlí budou při stěně kostela, z každé strany jedno. Ve schodech bude podle fotografie zabudován sklon umožňující jízdu vozíku pro postižené.",
   "prislo": "2026-12-26T20:26:53.311Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T21:23:43Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T23:43:43Z",
   "kroky": [
    {
     "t": "Prohlédnout fotku",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Zábradlí při stěně",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Schody se sklonem pro vozík",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "U vchodu do kostela jsou schody se zábradlím, zábradlí u zdi a rampa pro vozíčkáře. Dá se po nich vyjít až ke dveřím.",
   "nejiste": "",
-  "zacatek": "2026-12-26T21:23:43Z"
+  "zacatek": "2026-12-26T21:23:43Z",
+  "hotovo": "2026-12-26T23:43:43Z"
  },
  {
   "nazev": "Socha Klementa Gottwalda",
   "komentar": "Na tomto místě vytvoř bronzovou sochu Klementa Gottwalda i s kamenným podstavcem podle staré fotografie. Socha tu stála mezi lety 1985 - 1989",
   "prislo": "2026-12-26T20:57:53.908Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T21:23:43Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T23:43:43Z",
   "kroky": [
    {
     "t": "Prohlédnout starou fotku",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Socha a podstavec",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zobrazit jen v letech 1985 až 1989",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T21:23:43Z"
+  "vysledek": "Socha Klementa Gottwalda stojí v letech 1985 až 1989 na svém místě, má kartu, nahrávku a položku v Sochách a pomnících.",
+  "nejiste": "Natočení sochy a detaily, které na fotce nejsou vidět, jsou odhad.",
+  "zacatek": "2026-12-26T21:23:43Z",
+  "hotovo": "2026-12-26T23:43:43Z"
  },
  {
   "nazev": "Stromy před kostelem",
   "komentar": "V součastnosti jsou stromy před kostelem zvláštní a NPC kolem nich zvláštně chodí. Lépe tyto stromy propracuj.",
   "prislo": "2026-12-26T18:50:35Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T21:28:48Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T23:43:43Z",
   "kroky": [
    {
     "t": "Prohlédnout stromy a chodce",
@@ -2979,91 +2981,355 @@
    },
    {
     "t": "Nové stromy",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Chodci kolem stromů",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T21:23:43Z"
+  "vysledek": "Před kostelem jsou nové stromy s trávníky a truhlíky podle fotek. Chodci chodí po cestách a stromům se vyhýbají.",
+  "nejiste": "Rok výsadby a výška stromů jsou odhad.",
+  "zacatek": "2026-12-26T21:23:43Z",
+  "hotovo": "2026-12-26T23:43:43Z"
  },
  {
   "nazev": "Hrát za ženu nebo muže",
   "komentar": "Při prvním spuštění Projít se dej na výběr, jestli chceš hrát za ženu nebo muže. Hratelnost za ženu stejně propracovaná jako u muže.",
   "prislo": "2026-12-26T21:28:48Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T21:28:48Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T23:43:43Z",
   "kroky": [
    {
     "t": "Výběr při prvním spuštění",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Pohyb a kostýmy ženy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zkouška na mobilu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Při prvním „Projít se“ si vybereš ženu nebo muže a jednu ze tří podob. Žena má vlastní postavu, chůzi, účesy, dobové oblečení, tituly i hlas. Změnit se dá kdykoli ikonou postavy nebo klávesou P.",
   "nejiste": "",
-  "zacatek": "2026-12-26T21:28:48Z"
+  "zacatek": "2026-12-26T21:28:48Z",
+  "hotovo": "2026-12-26T23:43:43Z"
  },
  {
   "nazev": "Úpravy podle recenze",
   "komentar": "Projít herní recenzi z 26. 12. a zapracovat, co je relevantní.",
   "prislo": "2026-12-26T21:28:48Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T21:28:48Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T23:43:43Z",
   "kroky": [
    {
     "t": "Projít recenzi",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Opravit roky a překryvy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zpřehlednit první minuty",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zkouška na mobilu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Rok je všude stejný, přibylo hledání míst a tlačítko Dnes, karta má nahoře cestu pěšky a na telefonu se nic nepřekrývá ani po otočení na šířku.",
   "nejiste": "",
-  "zacatek": "2026-12-26T21:28:48Z"
+  "zacatek": "2026-12-26T21:28:48Z",
+  "hotovo": "2026-12-26T23:43:43Z"
  },
  {
   "nazev": "Odběr novinek e-mailem",
   "komentar": "Dobrovolný odběr novinek přes e-mail bez registrace, s motivací k odběru.",
   "prislo": "2026-12-26T21:28:48Z",
   "stav": "proces",
-  "zmena": "2026-12-26T21:28:48Z",
+  "zmena": "2026-12-26T23:43:43Z",
   "kroky": [
    {
     "t": "Nabídka ve hře",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Potvrzení a odhlášení",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zapnout po schválení",
+    "s": "ted"
+   }
+  ],
+  "vysledek": "Nabídka, souhlas, potvrzení odkazem i odhlášení jsou připravené, ale vypnuté.",
+  "nejiste": "Zapne se, až bude schválené ukládání a posílání e-mailů.",
+  "zacatek": "2026-12-26T21:28:48Z"
+ },
+ {
+  "nazev": "Blikání domů po kliknutí",
+  "komentar": "Některé budovy když na ně kliknu, tak zvláštně problikávají, oprav to.",
+  "prislo": "2026-12-26T18:52:12Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Najít příčinu",
+    "s": "ceka"
+   },
+   {
+    "t": "Opravit",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkouška",
     "s": "ceka"
    }
   ],
   "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Pošta a spořitelna",
+  "komentar": "Lépe vypracuj budovu pošty a budovu spořitelny na náměstí, lépe vymodeluj a použij lepší strukturu a texturu.",
+  "prislo": "2026-12-26T18:57:08Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Nová pošta",
+    "s": "ceka"
+   },
+   {
+    "t": "Nová spořitelna",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Namluvené všechny hlášky",
+  "komentar": "Namluvené by měly být všechny hlášky, u sochy čtenáře i u koňů. Teď se mi přehrála pouze první.",
+  "prislo": "2026-12-26T19:02:29Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Dogenerovat hlášky",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zapojit do modelu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Namluvené jsou všechny hlášky u sochy čtenáře, u koní i jinde. Muže mluví hlas Vojta, ženu Nikol.",
   "nejiste": "",
-  "zacatek": "2026-12-26T21:28:48Z"
+  "zacatek": "2026-12-26T23:43:43Z",
+  "hotovo": "2026-12-26T23:43:43Z"
+ },
+ {
+  "nazev": "Mapa jako svět",
+  "komentar": "Když odzoomuju mapu, tak je to pořád obdélník. Ať to působí jako svět a ne jako kousek dlaždice. Klidně čím dále od centra, tím menší kvalita.",
+  "prislo": "2026-12-26T19:05:45Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Krajina za okrajem",
+    "s": "ceka"
+   },
+   {
+    "t": "Přechod a obzor",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkouška na mobilu",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Místa z průvodce podle skutečnosti",
+  "komentar": "Když už máš u něčeho popisek, tak to místo vymodeluj co nejvíce podle skutečnosti. Všechna místa v průvodci a významná místa v okolí Rakovnicka vymodeluj lépe.",
+  "prislo": "2026-12-26T19:46:58Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Projít místa a fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Místa ve městě",
+    "s": "ceka"
+   },
+   {
+    "t": "Místa v okolí",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "JYSK a okolí",
+  "komentar": "Jysk vůbec nevypadá podle skutečnosti. Zaměř se na obchod a okolí něj.",
+  "prislo": "2026-12-26T19:49:58Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Obchod",
+    "s": "ceka"
+   },
+   {
+    "t": "Okolí",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Tanec v Dělnickém domě",
+  "komentar": "V Dělnickém domě mi umožni si s někým zatančit.",
+  "prislo": "2026-12-26T19:51:09Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Vyzvání k tanci",
+    "s": "ceka"
+   },
+   {
+    "t": "Tanec v páru",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkouška",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Hrázděný dům u hradeb",
+  "komentar": "Tento dům z mapy 1841 má být podle té mapy položen o trochu severněji. Vymodeluj jeho podobu podle obrázku. Zděné přízemí a hrázděné patro. Stál tu až do roku 1869.",
+  "prislo": "2026-12-26T21:40:17Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Poloha podle mapy",
+    "s": "ceka"
+   },
+   {
+    "t": "Podoba domu",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Mayerův dům od roku 1869",
+  "komentar": "Tento Mayerův dům, který dnes slouží jako mateřská škola, tu stojí od roku 1869. Uprav jeho dobu vzniku.",
+  "prislo": "2026-12-26T21:42:51Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Opravit rok",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Předbraní Vysoké brány",
+  "komentar": "Při bourání hradeb u Vysoké brány dochází chybně i k odstranění všech kamenných prvků kolem brány. Předbraní a části hradeb jsou dochované dodnes a musí tam zůstat.",
+  "prislo": "2026-12-26T21:56:11Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Předbraní a zdi",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Krajní dům s obloukem u kostela",
+  "komentar": "Podle mapy z roku 1841 má krajní dům stranu směrem ke kostelu do mírného oblouku (číslo 192).",
+  "prislo": "2026-12-26T22:05:27Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Tvar podle mapy",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Knihovna od roku 1860",
+  "komentar": "Tento dům tu bude stát od roku 1860. Uprav tento údaj v časové ose.",
+  "prislo": "2026-12-26T22:08:39Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Opravit rok",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Fontána s plameňáky",
+  "komentar": "Na tomto místě stála v letech 1969 až 1990 nízká kamenná fontána s umělohmotnými plameňáky. Vymodeluj ji podle dostupných fotografií.",
+  "prislo": "2026-12-26T22:15:52Z",
+  "stav": "ceka",
+  "zmena": "2026-12-26T23:43:43Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat fontánu",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
