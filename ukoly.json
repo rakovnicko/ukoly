@@ -2067,5 +2067,19 @@
   "vysledek": "Do kavárny se dá vejít. U baru si vybereš jedno ze čtyř kafí, sedneš si ke stolu a po doušcích ho vypiješ.",
   "nejiste": "Vnitřek je podle fotek z internetu, rozměry a rozmístění stolů jsou odhad. Rok otevření 2012 taky.",
   "hotovo": "2026-12-26T04:18:02Z"
+ },
+ {
+  "nazev": "Výběr cviků na workoutu",
+  "komentar": "U workoutu přidej možnost ještě dalších 3 cviků - přítahy, dipy na bradlech a kliky",
+  "prislo": "2026-12-26T06:58:05Z",
+  "stav": "novy",
+  "zmena": "2026-12-26T08:12:49Z"
+ },
+ {
+  "nazev": "Jogotéka: nápis, sál a 5 cviků jógy",
+  "komentar": "Tady sídlí jógové studio - Jogotéka. Přidej na budovu z venku zelený nápis Jógotéka a jejich logo. Do studia půjde vejít a zacvičit si 5 cviků jógy. Vymodeluj sál na cvičení podle fotek, které mají na facebook stránkách Jogotéka Rakovník.",
+  "prislo": "2026-12-26T08:11:47Z",
+  "stav": "novy",
+  "zmena": "2026-12-26T08:12:49Z"
  }
 ]
