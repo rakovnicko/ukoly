@@ -2072,82 +2072,91 @@
   "nazev": "Výběr cviků na workoutu",
   "komentar": "U workoutu přidej možnost ještě dalších 3 cviků - přítahy, dipy na bradlech a kliky",
   "prislo": "2026-12-26T06:58:05Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T08:16:19Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T09:11:36Z",
   "kroky": [
    {
     "t": "Výběr cviku",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Přítahy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2026-12-26T08:16:19Z"
+  "zacatek": "2026-12-26T08:16:19Z",
+  "vysledek": "U workoutu si před cvičením vybereš z pěti cviků: dřepy, kliky, shyby, dipy na bradlech a přítahy. Cviky na sebe navazují a dají se kdykoli přepnout.",
+  "nejiste": "Přítahy jsou udělané jako vodorovné přítahy pod nízkou hrazdou.",
+  "hotovo": "2026-12-26T09:11:36Z"
  },
  {
   "nazev": "Jogotéka: nápis, sál a 5 cviků jógy",
   "komentar": "Tady sídlí jógové studio - Jogotéka. Přidej na budovu z venku zelený nápis Jógotéka a jejich logo. Do studia půjde vejít a zacvičit si 5 cviků jógy. Vymodeluj sál na cvičení podle fotek, které mají na facebook stránkách Jogotéka Rakovník.",
   "prislo": "2026-12-26T08:11:47Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T08:16:19Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T09:11:36Z",
   "kroky": [
    {
     "t": "Najít fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Nápis a logo",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Sál",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "5 cviků jógy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2026-12-26T08:16:19Z"
+  "zacatek": "2026-12-26T08:16:19Z",
+  "vysledek": "Na domě čp. 10 na Husově náměstí visí nápis Jógotéka s logem. Dovnitř se dá vejít, sál je podle fotek studia a s ostatními si zacvičíš pět pozic po pěti dechách.",
+  "nejiste": "Přesné místo nápisu, rok 2018 a rozměry sálu jsou odhad.",
+  "hotovo": "2026-12-26T09:11:36Z"
  },
  {
   "nazev": "Bazén: vstup, hala a plavání",
   "komentar": "Tady chybí vstup do Aquapraku, vymodeluj to lépe. Po vstupu do bazénu se přesunu do bazénu - vymodeluj podle fotek na internetu. Bude tam 5 drah, lidi budou plavat a já si budu moct taky zaplavat. Po bazénu bude chodit menší pán s bříškem. Bude vypadat jako na fotce",
   "prislo": "2026-12-26T08:15:50Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T08:16:19Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T09:11:36Z",
   "kroky": [
    {
     "t": "Najít fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vstup zvenku",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Hala s 5 drahami",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Plavání a lidé",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2026-12-26T08:16:19Z"
+  "zacatek": "2026-12-26T08:16:19Z",
+  "vysledek": "AquapRak má vchod se schody, rampou a terasou. Uvnitř je hala s pěti drahami, plavci, vlastním plaváním ve třech stylech a pánem s bříškem na ochozu.",
+  "nejiste": "Web bazénu uvádí šest drah, udělaných je pět podle zadání. Fotka pána u komentáře nebyla vidět, postava je obecná. Rozměry vchodu jsou odhad.",
+  "hotovo": "2026-12-26T09:11:36Z"
  }
 ]
