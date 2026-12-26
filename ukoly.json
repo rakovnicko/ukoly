@@ -2158,5 +2158,161 @@
   "vysledek": "AquapRak má vchod se schody, rampou a terasou. Uvnitř je hala s pěti drahami, plavci, vlastním plaváním ve třech stylech a pánem s bříškem na ochozu.",
   "nejiste": "Web bazénu uvádí šest drah, udělaných je pět podle zadání. Fotka pána u komentáře nebyla vidět, postava je obecná. Rozměry vchodu jsou odhad.",
   "hotovo": "2026-12-26T09:11:36Z"
+ },
+ {
+  "nazev": "Kačenky u splavu a krmení",
+  "komentar": "Tady v těch místech je splav s kačenkami. Umožni mi nakrmit kačenky salátem, mrkví, vločkami. A pečivo by se jim nemělo házet.",
+  "prislo": "2026-12-26T08:17:16Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T09:14:08Z",
+  "kroky": [
+   {
+    "t": "Najít splav",
+    "s": "ted"
+   },
+   {
+    "t": "Splav a voda",
+    "s": "ceka"
+   },
+   {
+    "t": "Kačenky",
+    "s": "ceka"
+   },
+   {
+    "t": "Krmení",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-26T09:14:08Z"
+ },
+ {
+  "nazev": "Pražská brána: střecha po roce 1900",
+  "komentar": "Vrať Pražské bráně po roce 1900 aktuální střechu. Z nějakého důvodu ji teď na aktuálním modelu nemá.",
+  "prislo": "2026-12-26T08:53:10.527Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T09:14:08Z",
+  "kroky": [
+   {
+    "t": "Najít chybu",
+    "s": "ted"
+   },
+   {
+    "t": "Vrátit střechu",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-26T09:14:08Z"
+ },
+ {
+  "nazev": "Dřevěná Zákostelská brána",
+  "komentar": "V období 1422 - 1516 v tomto místě stála původní dřevěná brána Zákostelská, která byla součástí prvního jednoduchého dřevěného opevnění města Rakovníka. Vymodeluj dřevěnou bránu podle fotografie",
+  "prislo": "2026-12-26T08:57:49.892Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T09:14:08Z",
+  "kroky": [
+   {
+    "t": "Projít podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Brána podle obrázku",
+    "s": "ceka"
+   },
+   {
+    "t": "Palisáda",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-26T09:14:08Z"
+ },
+ {
+  "nazev": "Dřevěná Věžní (Vysoká) brána",
+  "komentar": "V tomto místě stávala v letech 1422- 1516 původní dřevěná brána zvaná Věžní nebo Vysoká. Byla součástí prvního jednoduchého dřevěného opevnění města Rakovníka. Vymodeluj dřevěný model brány podle obrázku",
+  "prislo": "2026-12-26T09:01:22.975Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T09:14:08Z",
+  "kroky": [
+   {
+    "t": "Projít podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Brána podle obrázku",
+    "s": "ceka"
+   },
+   {
+    "t": "Palisáda",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-26T09:14:08Z"
+ },
+ {
+  "nazev": "Dřevěná Svatojilská brána",
+  "komentar": "Pravděpodobně v tomto místě stála v letech 1422-1520 původní dřevěná jednoduchá brána Svatojilská která byla součástí prvního dřevěného opevnění města Rakovníka. Vymodeluj její dřevěný model podle obrázku.",
+  "prislo": "2026-12-26T09:06:31.555Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T09:14:08Z",
+  "kroky": [
+   {
+    "t": "Projít podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Brána podle obrázku",
+    "s": "ceka"
+   },
+   {
+    "t": "Palisáda",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-26T09:14:08Z"
+ },
+ {
+  "nazev": "Dřevěná Lubenská brána",
+  "komentar": "Pravděpodobně v tomto místě stála v letech 1422-1520 původní jednoduchá dřevěná brána Lubenská která byla součástí tehdejšího prvního dřevěného opevnění města Rakovníka. Vymodeluj její dřevěnou podobu podle obrázku",
+  "prislo": "2026-12-26T09:09:34.899Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T09:14:08Z",
+  "kroky": [
+   {
+    "t": "Projít podklady",
+    "s": "ted"
+   },
+   {
+    "t": "Brána podle obrázku",
+    "s": "ceka"
+   },
+   {
+    "t": "Palisáda",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2026-12-26T09:14:08Z"
  }
 ]
