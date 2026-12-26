@@ -2922,12 +2922,12 @@
   "nazev": "Zábradlí a rampa u kostela",
   "komentar": "Uprav podobu obou zábradlí podle fotografie -  obě zábradlí budou při stěně kostela, z každé strany jedno. Ve schodech bude podle fotografie zabudován sklon umožňující jízdu vozíku pro postižené.",
   "prislo": "2026-12-26T20:26:53.311Z",
-  "stav": "novy",
-  "zmena": "2026-12-26T21:22:50Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T21:23:43Z",
   "kroky": [
    {
     "t": "Prohlédnout fotku",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Zábradlí při stěně",
@@ -2939,18 +2939,19 @@
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-26T21:23:43Z"
  },
  {
   "nazev": "Socha Klementa Gottwalda",
   "komentar": "Na tomto místě vytvoř bronzovou sochu Klementa Gottwalda i s kamenným podstavcem podle staré fotografie. Socha tu stála mezi lety 1985 - 1989",
   "prislo": "2026-12-26T20:57:53.908Z",
-  "stav": "novy",
-  "zmena": "2026-12-26T21:22:50Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T21:23:43Z",
   "kroky": [
    {
     "t": "Prohlédnout starou fotku",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Socha a podstavec",
@@ -2962,6 +2963,31 @@
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-26T21:23:43Z"
+ },
+ {
+  "nazev": "Stromy před kostelem",
+  "komentar": "V součastnosti jsou stromy před kostelem zvláštní a NPC kolem nich zvláštně chodí. Lépe tyto stromy propracuj.",
+  "prislo": "2026-12-26T18:50:35Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T21:23:43Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout stromy a chodce",
+    "s": "ted"
+   },
+   {
+    "t": "Nové stromy",
+    "s": "ceka"
+   },
+   {
+    "t": "Chodci kolem stromů",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": "",
+  "zacatek": "2026-12-26T21:23:43Z"
  }
 ]
