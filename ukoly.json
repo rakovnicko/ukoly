@@ -2847,72 +2847,75 @@
   "nazev": "Avatar: třes a kostýmy",
   "komentar": "Avatar když stojí, tak se zvláštně třese. Vylepši lépe jeho fyziku a propracuj jeho kostýmy.",
   "prislo": "2026-12-26T18:43:28Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T20:22:16Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T21:21:57Z",
   "kroky": [
    {
     "t": "Najít příčinu třesu",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Pohyb a stání",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Kostýmy",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T20:22:16Z"
+  "vysledek": "Postava se při stání netřese, dýchá, přenáší váhu a rozhlíží se. Má nové kostýmy pro každé období i dnešek, v zimě s pláštěm nebo šálou.",
+  "nejiste": "Střihy a barvy jsou podle běžné dobové módy, ne podle konkrétních rakovnických obrazů.",
+  "zacatek": "2026-12-26T20:22:16Z",
+  "hotovo": "2026-12-26T21:21:57Z"
  },
  {
   "nazev": "Dům čp. 17",
   "komentar": "Uprav aktuální podobu a fasádu domu podle fotografie",
   "prislo": "2026-12-26T20:18:15.803Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T20:22:16Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T21:21:57Z",
   "kroky": [
    {
     "t": "Prohlédnout fotku",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Dům podle fotky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zkontrolovat starší roky",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T20:22:16Z"
+  "vysledek": "Dům čp. 17 má podobu podle fotky: tři široká okna, kamenné přízemí se třemi oblouky, banku, šedá vrata a tmavou střechu se střešními okny.",
+  "nejiste": "Starší podoba domu před rokem 1990 je odhad.",
+  "zacatek": "2026-12-26T20:22:16Z",
+  "hotovo": "2026-12-26T21:21:57Z"
  },
  {
   "nazev": "Náměstí a okolí 1840 až 1894",
   "komentar": "1840 - 1894 by mohly být lépe propracované budovy na náměstí a v přilehlém okolí.",
   "prislo": "2026-12-26T18:49:03Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T20:22:16Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T21:21:57Z",
   "kroky": [
    {
     "t": "Najít dobové obrázky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Domy na náměstí",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Přilehlé ulice",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T20:22:16Z"
+  "vysledek": "Náměstí a přilehlé ulice mají 165 dobových domů s klenutými vraty, okenicemi, výkladci, štíty a dvorními zdmi. Radnice má starší podobu s tmavou bání.",
+  "nejiste": "Vzhled jednotlivých domů a řemesla na štítech jsou odhad. Rok, kdy radnice dostala dnešní podobu, není doložený, model používá 1948.",
+  "zacatek": "2026-12-26T20:22:16Z",
+  "hotovo": "2026-12-26T21:21:57Z"
  }
 ]
