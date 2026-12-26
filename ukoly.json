@@ -1597,5 +1597,421 @@
   "vysledek": "Hrad je postavený znovu podle mapy a leteckého měření. Na kartě se přepíná osm podob od 13. století po dnešek, i ta před požárem v roce 1643.",
   "nejiste": "Tvary střech a vížek před rokem 1643 jsou podle rekonstrukcí. Rok 1886 u střechy velké věže je odhad.",
   "hotovo": "2026-12-25T22:46:35Z"
+ },
+ {
+  "nazev": "Svatojilská brána podle fotky",
+  "komentar": "Podobu Svatojilské brány udělej podle fotky, předbraní zachovej",
+  "prislo": "2026-12-25T19:26:23.471Z",
+  "kroky": [
+   {
+    "t": "Přestavět věž",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Hrad Krakovec před požárem",
+  "komentar": "Vytvoř model hradu Krakovec před požárem podle vyobrazení na obrázku. Po požáru po roce 1780 už jen zřícenina.",
+  "prislo": "2026-12-25T19:48:03.761Z",
+  "kroky": [
+   {
+    "t": "Dohledat půdorys",
+    "s": "ted"
+   },
+   {
+    "t": "Postavit hrad",
+    "s": "ceka"
+   },
+   {
+    "t": "Zřícenina po požáru",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Bazén s vodotryskem od roku 1997",
+  "komentar": "Tento bazén s vodotryskem tu vzniká až v roce 1997.",
+  "prislo": "2026-12-25T19:50:51.338Z",
+  "kroky": [
+   {
+    "t": "Upravit rok",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Dům čp. 166 podle fotky",
+  "komentar": "Podobu tohoto domu vytvoř podle fotografie aby vypadal aktuálně",
+  "prislo": "2026-12-25T19:57:05.562Z",
+  "kroky": [
+   {
+    "t": "Nová fasáda",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Nárožní dům čp. 55 v čase",
+  "komentar": "Tento nárožní dům č.p.55 bude mít mezi roky 1880-1920 podobu podle přiložené fotografie Tento nárožní dům č.p.55 bude mít mezi roky 1500-1880 podobu podle fotografie.",
+  "prislo": "2026-12-25T20:05:05.105Z",
+  "kroky": [
+   {
+    "t": "Podoba 1500 až 1880",
+    "s": "ted"
+   },
+   {
+    "t": "Podoba 1880 až 1920",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Pražská brána s omítkou",
+  "komentar": "Pražská brána měla od vzniku v roce 1516 až zhruba do roku 1900 omítku na všech stranách. Uprav podobu brány v tomto období podle fotografie. Schodišťový přístavek tam zachovej",
+  "prislo": "2026-12-25T20:20:44.224Z",
+  "kroky": [
+   {
+    "t": "Omítka 1516 až 1900",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Ohradní zeď muzea blíž k budově",
+  "komentar": "Ohradní zeď Muzea s těmi dvěma průchody posuň o trochu blíž k budově Muzea aby vznikl průchod mezi bránou a touto zdí Muzea.",
+  "prislo": "2026-12-25T20:28:51.291Z",
+  "kroky": [
+   {
+    "t": "Posunout zeď",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Barokní a dnešní děkanství",
+  "komentar": "Posuň rok výstavby děkanství až na rok 1933 Zpracuj podobu domu z mapy 1841 ( barokní děkanství ) podle fotografie. Dobu trvání domu nastav mezi roky 1700 - 1930 kdy byl zbořen",
+  "prislo": "2026-12-25T20:46:26.848Z",
+  "kroky": [
+   {
+    "t": "Barokní děkanství podle fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Dnešní děkanství od roku 1933",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Doplnit chybějící kusy hradeb",
+  "komentar": "Tuto část hradeb doplň jako všechny ostatní Tito část hradeb doplň jako všechny ostatní",
+  "prislo": "2026-12-25T20:52:39.844Z",
+  "kroky": [
+   {
+    "t": "Doplnit zeď",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Socha Havlíčka v letech 1933, 1943 a 1959",
+  "komentar": "Uprav rok postavení sochy K.H.Borovského na 1933. Odstraněna byla 1943. Znovu postavena 1959",
+  "prislo": "2026-12-25T23:11:15.889Z",
+  "kroky": [
+   {
+    "t": "Upravit roky",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Pamětní kámen Karla Rejzka",
+  "komentar": "V těchto místech umísti pamětní kámen s deskou který připomíná známou rakovnickou osobnost Karla Rejzka. Datum umístění pomníku je nejisté, tipuji 2005",
+  "prislo": "2026-12-25T23:23:58.984Z",
+  "kroky": [
+   {
+    "t": "Vymodelovat kámen",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Tylovo divadlo zevnitř",
+  "komentar": "Umožni návštěvu Tylova divadla. Vymodeluj Tylovo divadlo podle fotek z internetu. Umožni mi si sednout do sálu. Při vstupu přehraj informace o Tylově divadle.  V pravo nahoře bude ikonka zvuku. Po kliku na ní se přehrávání zastaví.",
+  "prislo": "2026-12-26T02:30:34.101Z",
+  "kroky": [
+   {
+    "t": "Najít fotky sálu",
+    "s": "ted"
+   },
+   {
+    "t": "Vymodelovat sál",
+    "s": "ceka"
+   },
+   {
+    "t": "Sezení a předčítání",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Auta a chodci na mostě",
+  "komentar": "Nefunguje přejíždění aut po mostě - mizí v textuře. Avataři jsou také při chůzi zapuštění do mostu.",
+  "prislo": "2026-12-26T02:33:28.247Z",
+  "kroky": [
+   {
+    "t": "Opravit výšku mostu",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Škola TOS a Jirkov",
+  "komentar": "Přidej i další školy jako TOS a Jirkov. Vymodeluj školu podle fotek z internetu.",
+  "prislo": "2026-12-26T02:41:23.007Z",
+  "kroky": [
+   {
+    "t": "Najít fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Vymodelovat školy",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Okolí Vysoké brány",
+  "komentar": "Lépe zpracuj okolí vysoké brány - kolem silnic a silnice samotné. Vylepši i textury budov kolem brány.",
+  "prislo": "2026-12-26T02:49:05.913Z",
+  "kroky": [
+   {
+    "t": "Silnice a chodníky",
+    "s": "ted"
+   },
+   {
+    "t": "Fasády domů",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Ochoz Vysoké brány",
+  "komentar": "U Vysoké brány mi umožni vstoupit na ochoz brány. Vymodeluj podle fotek z internetu ochoz a umožni se rozhlédnout na město. Až budeš nahoře, tak mi umožni se rozhlížet na město z výšky a předčítej informace o městě - mám to v Rakovnickém průvodci - nahrávka je už hotová.",
+  "prislo": "2026-12-26T02:51:47.179Z",
+  "kroky": [
+   {
+    "t": "Vymodelovat ochoz",
+    "s": "ted"
+   },
+   {
+    "t": "Výstup a rozhled",
+    "s": "ceka"
+   },
+   {
+    "t": "Předčítání",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Cvičení na workoutovém hřišti",
+  "komentar": "U Workoutového hřiště mi umožni si lehce zacvičit workout a přehraj informace.",
+  "prislo": "2026-12-26T02:55:40.120Z",
+  "kroky": [
+   {
+    "t": "Pohyby postavy",
+    "s": "ted"
+   },
+   {
+    "t": "Předčítání",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Stromořadí v Čermákových sadech",
+  "komentar": "Tady v Čermákových sadech jsou stromy uprostřed - ty dej stranou - stromy jsou ve 2 řadách podél prostřední cesty. A je zde kaštanová alej.",
+  "prislo": "2026-12-26T02:56:58.286Z",
+  "kroky": [
+   {
+    "t": "Přesadit stromy",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "Házení na koš",
+  "komentar": "Tady u sokolovny na basketbalovém hřišti a na basketbalových hřištích u Ekonomky a na 3. ZŠ umožni si zaházet na koš.",
+  "prislo": "2026-12-26T02:59:13.212Z",
+  "kroky": [
+   {
+    "t": "Hřiště u tří škol",
+    "s": "ted"
+   },
+   {
+    "t": "Házení",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
+ },
+ {
+  "nazev": "My Café zevnitř",
+  "komentar": "Umožni mi zajít si na kafe do My café. Vymodeluj vnitřek kavárny podle fotek na internetu a umožni mi si sednout a vypít si kafe.",
+  "prislo": "2026-12-26T03:02:27.985Z",
+  "kroky": [
+   {
+    "t": "Najít fotky",
+    "s": "ted"
+   },
+   {
+    "t": "Vymodelovat kavárnu",
+    "s": "ceka"
+   },
+   {
+    "t": "Káva u stolu",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "stav": "proces",
+  "zmena": "2026-12-26T03:06:34Z",
+  "zacatek": "2026-12-26T03:06:34Z"
  }
 ]
