@@ -2331,5 +2331,26 @@
   "vysledek": "Dřevěná Lubenská brána stojí v letech 1422 až 1520 podle zaslaného obrázku. Dá se projít a má vlastní kartu.",
   "nejiste": "Místo je podle připomínky pravděpodobné, rozměry jsou odhad.",
   "hotovo": "2026-12-26T09:47:20Z"
+ },
+ {
+  "nazev": "Nádražní ulice u náměstí podle fotek",
+  "komentar": "Vylepši nádražní ulici na náměstí podle fotek na internetu - ať mají budovy správnou texturu.",
+  "prislo": "2026-12-26T08:18:28Z",
+  "stav": "novy",
+  "zmena": "2026-12-26T09:55:00Z",
+  "kroky": [
+   {
+    "t": "Najít fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Domy podle fotek",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ]
  }
 ]
