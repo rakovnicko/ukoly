@@ -2842,5 +2842,25 @@
   "vysledek": "Dům je pryč. Vznikl ze skvrny na mapě. Stejných omylů bylo v modelu celkem 39 a zmizely všechny.",
   "nejiste": "",
   "hotovo": "2026-12-26T20:19:53Z"
+ },
+ {
+  "nazev": "Avatar: třes a kostýmy",
+  "komentar": "Avatar když stojí, tak se zvláštně třese. Vylepši lépe jeho fyziku a propracuj jeho kostýmy.",
+  "prislo": "2026-12-26T18:43:28Z",
+  "stav": "novy",
+  "zmena": "2026-12-26T18:43:28Z",
+  "kroky": [],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Dům čp. 17",
+  "komentar": "Uprav aktuální podobu a fasádu domu podle fotografie",
+  "prislo": "2026-12-26T20:18:15.803Z",
+  "stav": "novy",
+  "zmena": "2026-12-26T20:18:15.803Z",
+  "kroky": [],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
