@@ -2559,5 +2559,184 @@
   "vysledek": "Pod otazníkem je záložka Podpořit s QR kódem, poděkováním a odkazem na www.danieljakubsky.cz. Kód je na bod přesně stejný jako na obrázku.",
   "nejiste": "Web www.danieljakubsky.cz zatím neběží, odkaz začne fungovat po jeho spuštění.",
   "hotovo": "2026-12-26T18:00:17Z"
+ },
+ {
+  "nazev": "Ruch v hospodách",
+  "komentar": "V hospodě přidej mírný ruch hospody. Lidé se baví a popíjejí pivo.",
+  "prislo": "2026-12-26T18:38:38Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T19:13:18Z",
+  "zacatek": "2026-12-26T18:39:01Z",
+  "kroky": [
+   {
+    "t": "Rozhýbat hosty",
+    "s": "hotovo"
+   },
+   {
+    "t": "Obsluha s pivem",
+    "s": "hotovo"
+   },
+   {
+    "t": "Hovor a cinkání",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Hosté si povídají, smějí se, přiťukávají si a popíjejí. Obsluha roznáší nové sklenice a hlasitost hovoru se mění.",
+  "nejiste": "ke dvěma stolům se obsluha nedostane, tam se sklenice doplní samy. Nevyzkoušeno na skutečném telefonu.",
+  "hotovo": "2026-12-26T19:13:18Z"
+ },
+ {
+  "nazev": "Dům čp. 159 s drogerií",
+  "komentar": "Uprav podobu tohoto domu podle aktuální fotografie",
+  "prislo": "2026-12-26T15:13:46.741Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T19:13:18Z",
+  "zacatek": "2026-12-26T18:39:01Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotku",
+    "s": "hotovo"
+   },
+   {
+    "t": "Dům podle fotky",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zkontrolovat starší roky",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Zelená fasáda s bílým pásem, tři výlohy, okna, balkonové dveře a valbová střecha.",
+  "nejiste": "podoba před rokem 1994 a zadní strany do dvora.",
+  "hotovo": "2026-12-26T19:13:18Z"
+ },
+ {
+  "nazev": "Dům čp. 4 na nároží Nádražní",
+  "komentar": "Uprav aktuální podobu domu podle fotografie",
+  "prislo": "2026-12-26T15:17:44.388Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T19:13:18Z",
+  "zacatek": "2026-12-26T18:39:01Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotku",
+    "s": "hotovo"
+   },
+   {
+    "t": "Dům podle fotky",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zkontrolovat starší roky",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Béžová fasáda s bosovaným přízemím, obchody, markýzy, květináče a šedobéžová střecha se střešními okny.",
+  "nejiste": "podoba před rokem 1994 a část průčelí do Nádražní.",
+  "hotovo": "2026-12-26T19:13:18Z"
+ },
+ {
+  "nazev": "Ohradní zeď u děkanství",
+  "komentar": "vedle děkanství doplň kamennou ohradní zeď podle aktuální fotografie",
+  "prislo": "2026-12-26T15:22:54.645Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T19:13:18Z",
+  "zacatek": "2026-12-26T18:39:01Z",
+  "kroky": [
+   {
+    "t": "Najít místo na leteckém snímku",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zeď, sloupky a vrata",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zkusit chůzi",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Kamenná zeď dlouhá 20 metrů se sloupky, tmavou výplní, plechovými vraty a cihlovým pilířkem. Drátěný plot na jejím místě zmizel.",
+  "nejiste": "rok postavení. V modelu stojí od roku 1933 jako dnešní děkanství.",
+  "hotovo": "2026-12-26T19:13:18Z"
+ },
+ {
+  "nazev": "Nárožní dům čp. 55",
+  "komentar": "Uprav aktuální podobu fasády nárožního domu č.p.55 podle fotografie",
+  "prislo": "2026-12-26T15:26:04.762Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T19:13:18Z",
+  "zacatek": "2026-12-26T18:39:01Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotku",
+    "s": "hotovo"
+   },
+   {
+    "t": "Fasáda a štíty",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zkontrolovat starší roky",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Lososové patro, krémové přízemí s oblouky, nápisy, římsy a dva volutové štíty. Doplněný je i nižší dům za ním v Palackého ulici.",
+  "nejiste": "barva před rokem 1992 a zadní část do dvora.",
+  "hotovo": "2026-12-26T19:13:18Z"
+ },
+ {
+  "nazev": "Střecha domu čp. 117",
+  "komentar": "Uprav podobu střechy domu podle aktuální fotografie",
+  "prislo": "2026-12-26T15:31:03.629Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T19:13:18Z",
+  "zacatek": "2026-12-26T18:39:01Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotku",
+    "s": "hotovo"
+   },
+   {
+    "t": "Nová střecha",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zkontrolovat starší roky",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Jednoduchá sedlová střecha s hřebenem podél náměstí, dvě střešní okna, komín a plechový kryt štítové zdi vpravo.",
+  "nejiste": "výška hřebene je odměřená z fotky.",
+  "hotovo": "2026-12-26T19:13:18Z"
+ },
+ {
+  "nazev": "Dům čp. 165 s lékárnou",
+  "komentar": "Úprav podobu fasády na aktuální podobu podle fotografie",
+  "prislo": "2026-12-26T17:58:51.695Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T19:13:18Z",
+  "zacatek": "2026-12-26T18:39:01Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotku",
+    "s": "hotovo"
+   },
+   {
+    "t": "Dům podle fotky",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zkontrolovat starší roky",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Modrošedá fasáda s arkýřem a balkonem, lékárna, vrata a střecha se dvěma trojúhelníkovými vikýři.",
+  "nejiste": "podoba před rokem 1994 a zadní trakt.",
+  "hotovo": "2026-12-26T19:13:18Z"
  }
 ]
