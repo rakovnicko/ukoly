@@ -2738,5 +2738,109 @@
   "vysledek": "Modrošedá fasáda s arkýřem a balkonem, lékárna, vrata a střecha se dvěma trojúhelníkovými vikýři.",
   "nejiste": "podoba před rokem 1994 a zadní trakt.",
   "hotovo": "2026-12-26T19:13:18Z"
+ },
+ {
+  "nazev": "Kruháč, chodci a auta",
+  "komentar": "Tady kolem kruháče by neměly chodit lidi. Chodci by měli chodit po chodníku, po cestách nebo po přechodu. Auta by do sebe neměla vjíždět, když narazí, dojde k nehodě a poškození. Zaveď herní mechanizmy u aut a lepší grafiku.",
+  "prislo": "2026-12-26T18:41:16Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T20:19:53Z",
+  "zacatek": "2026-12-26T19:14:54Z",
+  "kroky": [
+   {
+    "t": "Chodníky a přechody",
+    "s": "hotovo"
+   },
+   {
+    "t": "Rozestupy a přednosti",
+    "s": "hotovo"
+   },
+   {
+    "t": "Nehody a poškození",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vzhled aut",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Lidé chodí po chodnících, cestách a přechodech. Auta drží odstup, brzdí, blikají, dávají přednost a umí nabourat. Po nehodě se dá pomoct. Nové tvary aut s vnitřkem kabiny.",
+  "nejiste": "autobusy a náklaďáky kruháč objíždějí jinudy, protože se na něm zasekávaly.",
+  "hotovo": "2026-12-26T20:19:53Z"
+ },
+ {
+  "nazev": "Hradba u Vysoké brány",
+  "komentar": "Hradba chybně navazuje na Vysokou bránu ze západní strany. Musí se napojit na malou část s průchodem. Prověř umístění z historické mapy a oprav to.",
+  "prislo": "2026-12-26T18:07:56.790Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T20:19:53Z",
+  "zacatek": "2026-12-26T19:14:54Z",
+  "kroky": [
+   {
+    "t": "Porovnat s mapou 1841",
+    "s": "hotovo"
+   },
+   {
+    "t": "Přeložit hradbu",
+    "s": "hotovo"
+   },
+   {
+    "t": "Zkontrolovat starší roky",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Brána stojí správně, západní hradba vedla až o 20 metrů severněji. Teď běží podle mapy z roku 1841 a navazuje na část s průchodem.",
+  "nejiste": "výška hradby a krytý ochoz na ní jsou odhad.",
+  "hotovo": "2026-12-26T20:19:53Z"
+ },
+ {
+  "nazev": "Stříška nad ochozem Vysoké brány",
+  "komentar": "Vysoká brána měla až do rekonstrukce v roce 1905 horní ochoz chráněný stříškou. Najdi její podobu a umísti ji.",
+  "prislo": "2026-12-26T18:10:31.040Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T20:19:53Z",
+  "zacatek": "2026-12-26T19:14:54Z",
+  "kroky": [
+   {
+    "t": "Najít dobový obrázek",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vymodelovat stříšku",
+    "s": "hotovo"
+   },
+   {
+    "t": "Projít ochoz zevnitř",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Šikmá břidlicová stříška od okraje věže k jehlanu, podle kresby Karla Liebschera z roku 1900. Stojí do roku 1905 a ochozem se dá pod ní projít.",
+  "nejiste": "výška nad ochozem je odhad, rok 1905 je z připomínky.",
+  "hotovo": "2026-12-26T20:19:53Z"
+ },
+ {
+  "nazev": "Dřevěný dům z mapy 1841 u muzea",
+  "komentar": "Žádný takový dům tu podle mapy z roku 1841 nestojí. Odstraň ho.",
+  "prislo": "2026-12-26T20:05:53.974Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-26T20:19:53Z",
+  "zacatek": "2026-12-26T19:14:54Z",
+  "kroky": [
+   {
+    "t": "Ověřit na mapě",
+    "s": "hotovo"
+   },
+   {
+    "t": "Odstranit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Projít celou mapu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Dům je pryč. Vznikl ze skvrny na mapě. Stejných omylů bylo v modelu celkem 39 a zmizely všechny.",
+  "nejiste": "",
+  "hotovo": "2026-12-26T20:19:53Z"
  }
 ]
