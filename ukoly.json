@@ -2847,20 +2847,72 @@
   "nazev": "Avatar: třes a kostýmy",
   "komentar": "Avatar když stojí, tak se zvláštně třese. Vylepši lépe jeho fyziku a propracuj jeho kostýmy.",
   "prislo": "2026-12-26T18:43:28Z",
-  "stav": "novy",
-  "zmena": "2026-12-26T18:43:28Z",
-  "kroky": [],
+  "stav": "proces",
+  "zmena": "2026-12-26T20:22:16Z",
+  "kroky": [
+   {
+    "t": "Najít příčinu třesu",
+    "s": "ted"
+   },
+   {
+    "t": "Pohyb a stání",
+    "s": "ceka"
+   },
+   {
+    "t": "Kostýmy",
+    "s": "ceka"
+   }
+  ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-26T20:22:16Z"
  },
  {
   "nazev": "Dům čp. 17",
   "komentar": "Uprav aktuální podobu a fasádu domu podle fotografie",
   "prislo": "2026-12-26T20:18:15.803Z",
-  "stav": "novy",
-  "zmena": "2026-12-26T20:18:15.803Z",
-  "kroky": [],
+  "stav": "proces",
+  "zmena": "2026-12-26T20:22:16Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotku",
+    "s": "ted"
+   },
+   {
+    "t": "Dům podle fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkontrolovat starší roky",
+    "s": "ceka"
+   }
+  ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-26T20:22:16Z"
+ },
+ {
+  "nazev": "Náměstí a okolí 1840 až 1894",
+  "komentar": "1840 - 1894 by mohly být lépe propracované budovy na náměstí a v přilehlém okolí.",
+  "prislo": "2026-12-26T18:49:03Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T20:22:16Z",
+  "kroky": [
+   {
+    "t": "Najít dobové obrázky",
+    "s": "ted"
+   },
+   {
+    "t": "Domy na náměstí",
+    "s": "ceka"
+   },
+   {
+    "t": "Přilehlé ulice",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": "",
+  "zacatek": "2026-12-26T20:22:16Z"
  }
 ]
