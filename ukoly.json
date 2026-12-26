@@ -2971,15 +2971,15 @@
   "komentar": "V součastnosti jsou stromy před kostelem zvláštní a NPC kolem nich zvláštně chodí. Lépe tyto stromy propracuj.",
   "prislo": "2026-12-26T18:50:35Z",
   "stav": "proces",
-  "zmena": "2026-12-26T21:23:43Z",
+  "zmena": "2026-12-26T21:28:48Z",
   "kroky": [
    {
     "t": "Prohlédnout stromy a chodce",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Nové stromy",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Chodci kolem stromů",
@@ -2989,5 +2989,81 @@
   "vysledek": "",
   "nejiste": "",
   "zacatek": "2026-12-26T21:23:43Z"
+ },
+ {
+  "nazev": "Hrát za ženu nebo muže",
+  "komentar": "Při prvním spuštění Projít se dej na výběr, jestli chceš hrát za ženu nebo muže. Hratelnost za ženu stejně propracovaná jako u muže.",
+  "prislo": "2026-12-26T21:28:48Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T21:28:48Z",
+  "kroky": [
+   {
+    "t": "Výběr při prvním spuštění",
+    "s": "ted"
+   },
+   {
+    "t": "Pohyb a kostýmy ženy",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkouška na mobilu",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": "",
+  "zacatek": "2026-12-26T21:28:48Z"
+ },
+ {
+  "nazev": "Úpravy podle recenze",
+  "komentar": "Projít herní recenzi z 26. 12. a zapracovat, co je relevantní.",
+  "prislo": "2026-12-26T21:28:48Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T21:28:48Z",
+  "kroky": [
+   {
+    "t": "Projít recenzi",
+    "s": "ted"
+   },
+   {
+    "t": "Opravit roky a překryvy",
+    "s": "ceka"
+   },
+   {
+    "t": "Zpřehlednit první minuty",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkouška na mobilu",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": "",
+  "zacatek": "2026-12-26T21:28:48Z"
+ },
+ {
+  "nazev": "Odběr novinek e-mailem",
+  "komentar": "Dobrovolný odběr novinek přes e-mail bez registrace, s motivací k odběru.",
+  "prislo": "2026-12-26T21:28:48Z",
+  "stav": "proces",
+  "zmena": "2026-12-26T21:28:48Z",
+  "kroky": [
+   {
+    "t": "Nabídka ve hře",
+    "s": "ted"
+   },
+   {
+    "t": "Potvrzení a odhlášení",
+    "s": "ceka"
+   },
+   {
+    "t": "Zapnout po schválení",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": "",
+  "zacatek": "2026-12-26T21:28:48Z"
  }
 ]
