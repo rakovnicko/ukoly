@@ -2873,7 +2873,7 @@
   "komentar": "Uprav aktuální podobu a fasádu domu podle fotografie",
   "prislo": "2026-12-26T20:18:15.803Z",
   "stav": "hotovo",
-  "zmena": "2026-12-26T21:21:57Z",
+  "zmena": "2026-12-26T21:22:50Z",
   "kroky": [
    {
     "t": "Prohlédnout fotku",
@@ -2889,7 +2889,7 @@
    }
   ],
   "vysledek": "Dům čp. 17 má podobu podle fotky: tři široká okna, kamenné přízemí se třemi oblouky, banku, šedá vrata a tmavou střechu se střešními okny.",
-  "nejiste": "Starší podoba domu před rokem 1990 je odhad.",
+  "nejiste": "Starší podoba domu před rokem 1994 je odhad.",
   "zacatek": "2026-12-26T20:22:16Z",
   "hotovo": "2026-12-26T21:21:57Z"
  },
@@ -2917,5 +2917,51 @@
   "nejiste": "Vzhled jednotlivých domů a řemesla na štítech jsou odhad. Rok, kdy radnice dostala dnešní podobu, není doložený, model používá 1948.",
   "zacatek": "2026-12-26T20:22:16Z",
   "hotovo": "2026-12-26T21:21:57Z"
+ },
+ {
+  "nazev": "Zábradlí a rampa u kostela",
+  "komentar": "Uprav podobu obou zábradlí podle fotografie -  obě zábradlí budou při stěně kostela, z každé strany jedno. Ve schodech bude podle fotografie zabudován sklon umožňující jízdu vozíku pro postižené.",
+  "prislo": "2026-12-26T20:26:53.311Z",
+  "stav": "novy",
+  "zmena": "2026-12-26T21:22:50Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotku",
+    "s": "ceka"
+   },
+   {
+    "t": "Zábradlí při stěně",
+    "s": "ceka"
+   },
+   {
+    "t": "Schody se sklonem pro vozík",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Socha Klementa Gottwalda",
+  "komentar": "Na tomto místě vytvoř bronzovou sochu Klementa Gottwalda i s kamenným podstavcem podle staré fotografie. Socha tu stála mezi lety 1985 - 1989",
+  "prislo": "2026-12-26T20:57:53.908Z",
+  "stav": "novy",
+  "zmena": "2026-12-26T21:22:50Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout starou fotku",
+    "s": "ceka"
+   },
+   {
+    "t": "Socha a podstavec",
+    "s": "ceka"
+   },
+   {
+    "t": "Zobrazit jen v letech 1985 až 1989",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
