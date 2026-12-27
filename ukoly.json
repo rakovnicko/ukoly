@@ -3360,12 +3360,12 @@
   "nazev": "Radnice a okolní domy",
   "komentar": "Lépe vymodeluj budovu radnice a přilehlé domy v okolí, stejně jako sis poradil s poštou. Ať to není jenom krabice s nalepenou texturou.",
   "prislo": "2026-12-27T04:54:31Z",
-  "stav": "novy",
-  "zmena": "2026-12-27T04:55:30Z",
+  "stav": "proces",
+  "zmena": "2026-12-27T04:56:39Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Nová radnice",
@@ -3377,18 +3377,19 @@
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-27T04:56:39Z"
  },
  {
   "nazev": "Budova Slávia",
   "komentar": "Pohraj si více s budovou Slávia, vymodeluj více detailů.",
   "prislo": "2026-12-27T04:55:08Z",
-  "stav": "novy",
-  "zmena": "2026-12-27T04:55:58Z",
+  "stav": "proces",
+  "zmena": "2026-12-27T04:56:39Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Detaily domu",
@@ -3400,18 +3401,19 @@
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-27T04:56:39Z"
  },
  {
   "nazev": "Obchodní pasáž a policie",
   "komentar": "Vymodeluj lépe Obchodní pasáž na náměstí a budovu policie.",
   "prislo": "2026-12-27T04:55:51Z",
-  "stav": "novy",
-  "zmena": "2026-12-27T04:56:37Z",
+  "stav": "proces",
+  "zmena": "2026-12-27T04:56:39Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Obchodní pasáž",
@@ -3423,6 +3425,7 @@
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-27T04:56:39Z"
  }
 ]
