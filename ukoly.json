@@ -3430,5 +3430,28 @@
   "nejiste": "Vybavení pasáže a dvora je odhad.",
   "zacatek": "2026-12-27T04:56:39Z",
   "hotovo": "2026-12-27T05:54:07Z"
+ },
+ {
+  "nazev": "Ruční automyčka na Zátiší",
+  "komentar": "V ruční automyčce na Zátiší bych rád umýval auto.",
+  "prislo": "2026-12-27T05:00:11Z",
+  "stav": "novy",
+  "zmena": "2026-12-27T05:54:58Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit myčku",
+    "s": "ceka"
+   },
+   {
+    "t": "Mytí auta",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
