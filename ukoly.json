@@ -3355,5 +3355,28 @@
   "nejiste": "Velikost, natočení a barva plameňáků jsou odhad.",
   "zacatek": "2026-12-26T23:48:00Z",
   "hotovo": "2026-12-27T01:28:36Z"
+ },
+ {
+  "nazev": "Radnice a okolní domy",
+  "komentar": "Lépe vymodeluj budovu radnice a přilehlé domy v okolí, stejně jako sis poradil s poštou. Ať to není jenom krabice s nalepenou texturou.",
+  "prislo": "2026-12-27T04:54:31Z",
+  "stav": "novy",
+  "zmena": "2026-12-27T04:55:30Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Nová radnice",
+    "s": "ceka"
+   },
+   {
+    "t": "Domy kolem",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
