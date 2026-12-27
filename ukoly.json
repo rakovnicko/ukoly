@@ -3378,5 +3378,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Budova Slávia",
+  "komentar": "Pohraj si více s budovou Slávia, vymodeluj více detailů.",
+  "prislo": "2026-12-27T04:55:08Z",
+  "stav": "novy",
+  "zmena": "2026-12-27T04:55:58Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Detaily domu",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkouška",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
