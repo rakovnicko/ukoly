@@ -3453,5 +3453,32 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Lékárna Dr. Max a nehoda",
+  "komentar": "Vymodeluj lépe lékárnu Dr. Max. Kolem let 2025 a 2026 do ní narazil řidič autem. Zaznamenej nehodu, jak najel do výlohy, a umožni mi v lékárně nakoupit léky.",
+  "prislo": "2026-12-27T05:06:07Z",
+  "stav": "novy",
+  "zmena": "2026-12-27T05:55:24Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky a nehodu",
+    "s": "ceka"
+   },
+   {
+    "t": "Nová lékárna",
+    "s": "ceka"
+   },
+   {
+    "t": "Nehoda",
+    "s": "ceka"
+   },
+   {
+    "t": "Nákup v lékárně",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
