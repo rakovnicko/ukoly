@@ -3360,72 +3360,75 @@
   "nazev": "Radnice a okolní domy",
   "komentar": "Lépe vymodeluj budovu radnice a přilehlé domy v okolí, stejně jako sis poradil s poštou. Ať to není jenom krabice s nalepenou texturou.",
   "prislo": "2026-12-27T04:54:31Z",
-  "stav": "proces",
-  "zmena": "2026-12-27T04:56:39Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T05:54:07Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Nová radnice",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Domy kolem",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-27T04:56:39Z"
+  "vysledek": "Radnice a domy čp. 24 až 31 jsou vymodelované zblízka: římsy, okna v rámech, portály, výlohy a štíty.",
+  "nejiste": "Stáří čp. 28 až 30 je odhad, začínají rokem 1780.",
+  "zacatek": "2026-12-27T04:56:39Z",
+  "hotovo": "2026-12-27T05:54:07Z"
  },
  {
   "nazev": "Budova Slávia",
   "komentar": "Pohraj si více s budovou Slávia, vymodeluj více detailů.",
   "prislo": "2026-12-27T04:55:08Z",
-  "stav": "proces",
-  "zmena": "2026-12-27T04:56:39Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T05:54:07Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Detaily domu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zkouška",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-27T04:56:39Z"
+  "vysledek": "Slavia má novou fasádu s plastickými ozdobami, okny a vstupem a je v seznamu hospod.",
+  "nejiste": "Podoba vstupu ve starších letech je odhad.",
+  "zacatek": "2026-12-27T04:56:39Z",
+  "hotovo": "2026-12-27T05:54:07Z"
  },
  {
   "nazev": "Obchodní pasáž a policie",
   "komentar": "Vymodeluj lépe Obchodní pasáž na náměstí a budovu policie.",
   "prislo": "2026-12-27T04:55:51Z",
-  "stav": "proces",
-  "zmena": "2026-12-27T04:56:39Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T05:54:07Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Obchodní pasáž",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Budova policie",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-27T04:56:39Z"
+  "vysledek": "Pasáží Korzo se dá projít až do dvora, má prosklený dvorek, kavárnu a výlohy. Policie má fasádu s reliéfy, balkon a před domem služební auto.",
+  "nejiste": "Vybavení pasáže a dvora je odhad.",
+  "zacatek": "2026-12-27T04:56:39Z",
+  "hotovo": "2026-12-27T05:54:07Z"
  }
 ]
