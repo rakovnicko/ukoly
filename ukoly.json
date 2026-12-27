@@ -3075,49 +3075,51 @@
   "nazev": "Blikání domů po kliknutí",
   "komentar": "Některé budovy když na ně kliknu, tak zvláštně problikávají, oprav to.",
   "prislo": "2026-12-26T18:52:12Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Najít příčinu",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Opravit",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zkouška",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Vybraný dům už nebliká. Zlatá barva po chvíli zeslábne, ať je vidět skutečný vzhled stavby.",
   "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Pošta a spořitelna",
   "komentar": "Lépe vypracuj budovu pošty a budovu spořitelny na náměstí, lépe vymodeluj a použij lepší strukturu a texturu.",
   "prislo": "2026-12-26T18:57:08Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Nová pošta",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nová spořitelna",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "vysledek": "Pošta i spořitelna jsou celé nově vymodelované podle fotek, s vlastními okny, římsami, střechami a materiály.",
+  "nejiste": "Nápis spořitelny do roku 1991 a dva starší domy na jejím místě do roku 1933 jsou odhad.",
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Namluvené všechny hlášky",
@@ -3144,204 +3146,214 @@
   "nazev": "Mapa jako svět",
   "komentar": "Když odzoomuju mapu, tak je to pořád obdélník. Ať to působí jako svět a ne jako kousek dlaždice. Klidně čím dále od centra, tím menší kvalita.",
   "prislo": "2026-12-26T19:05:45Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Krajina za okrajem",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Přechod a obzor",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zkouška na mobilu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Mapa nekončí hranou, za okrajem pokračuje skutečná krajina až k obzoru a směrem ven je hrubší.",
   "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Místa z průvodce podle skutečnosti",
   "komentar": "Když už máš u něčeho popisek, tak to místo vymodeluj co nejvíce podle skutečnosti. Všechna místa v průvodci a významná místa v okolí Rakovnicka vymodeluj lépe.",
   "prislo": "2026-12-26T19:46:58Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Projít místa a fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Místa ve městě",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Místa v okolí",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "vysledek": "Všechna místa z průvodce v okolí a Beránkova vila jsou postavené znovu podle fotek a leteckých snímků, s ostrou zemí kolem.",
+  "nejiste": "Podoba celých hradů Týřov a Pravda, výšky zřícenin, zadní strany a roky některých budov jsou odhad.",
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "JYSK a okolí",
   "komentar": "Jysk vůbec nevypadá podle skutečnosti. Zaměř se na obchod a okolí něj.",
   "prislo": "2026-12-26T19:49:58Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Obchod",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Okolí",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "vysledek": "Obchod je nově podle fotek, kolem je parkoviště, výdejní box, zahradní nábytek, vlajky, cedule a kamiony.",
+  "nejiste": "Barvy kamionů jsou odhad.",
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Tanec v Dělnickém domě",
   "komentar": "V Dělnickém domě mi umožni si s někým zatančit.",
   "prislo": "2026-12-26T19:51:09Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Vyzvání k tanci",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Tanec v páru",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zkouška",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "V roce 1984 si v Dělnickém domě jde zatančit s někým u parketu, skokem se dělá otočka.",
   "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Hrázděný dům u hradeb",
   "komentar": "Tento dům z mapy 1841 má být podle té mapy položen o trochu severněji. Vymodeluj jeho podobu podle obrázku. Zděné přízemí a hrázděné patro. Stál tu až do roku 1869.",
   "prislo": "2026-12-26T21:40:17Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Poloha podle mapy",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Podoba domu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "vysledek": "Dům stojí podle mapy z roku 1841 severněji, má zděné přízemí, hrázděné patro a stojí do roku 1869.",
+  "nejiste": "Zadní strana domu je odhad.",
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Mayerův dům od roku 1869",
   "komentar": "Tento Mayerův dům, který dnes slouží jako mateřská škola, tu stojí od roku 1869. Uprav jeho dobu vzniku.",
   "prislo": "2026-12-26T21:42:51Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Opravit rok",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Mayerův dům stojí od roku 1869.",
   "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Předbraní Vysoké brány",
   "komentar": "Při bourání hradeb u Vysoké brány dochází chybně i k odstranění všech kamenných prvků kolem brány. Předbraní a části hradeb jsou dochované dodnes a musí tam zůstat.",
   "prislo": "2026-12-26T21:56:11Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Prohlédnout fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Předbraní a zdi",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Předbraní a kus hradeb u Vysoké brány zůstávají i po zbourání hradeb.",
   "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Krajní dům s obloukem u kostela",
   "komentar": "Podle mapy z roku 1841 má krajní dům stranu směrem ke kostelu do mírného oblouku (číslo 192).",
   "prislo": "2026-12-26T22:05:27Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Tvar podle mapy",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "vysledek": "Krajní dům číslo 192 má stranu ke kostelu do mírného oblouku podle mapy z roku 1841.",
+  "nejiste": "Výška a okna domu jsou odhad.",
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Knihovna od roku 1860",
   "komentar": "Tento dům tu bude stát od roku 1860. Uprav tento údaj v časové ose.",
   "prislo": "2026-12-26T22:08:39Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Opravit rok",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Dům knihovny stojí od roku 1860.",
   "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  },
  {
   "nazev": "Fontána s plameňáky",
   "komentar": "Na tomto místě stála v letech 1969 až 1990 nízká kamenná fontána s umělohmotnými plameňáky. Vymodeluj ji podle dostupných fotografií.",
   "prislo": "2026-12-26T22:15:52Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:48:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-27T01:28:36Z",
   "kroky": [
    {
     "t": "Prohlédnout fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat fontánu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-26T23:48:00Z"
+  "vysledek": "V parku stojí v letech 1969 až 1990 nízká kamenná fontána s plameňáky podle fotek.",
+  "nejiste": "Velikost, natočení a barva plameňáků jsou odhad.",
+  "zacatek": "2026-12-26T23:48:00Z",
+  "hotovo": "2026-12-27T01:28:36Z"
  }
 ]
