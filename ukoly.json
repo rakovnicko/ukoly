@@ -3401,5 +3401,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Obchodní pasáž a policie",
+  "komentar": "Vymodeluj lépe Obchodní pasáž na náměstí a budovu policie.",
+  "prislo": "2026-12-27T04:55:51Z",
+  "stav": "novy",
+  "zmena": "2026-12-27T04:56:37Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Obchodní pasáž",
+    "s": "ceka"
+   },
+   {
+    "t": "Budova policie",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
