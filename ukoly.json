@@ -3507,5 +3507,32 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Boty postavy kolem roku 1977",
+  "komentar": "Moje postava kolem roku 1977 má zvláštně vykreslené boty. Zapracuj na tom.",
+  "prislo": "2026-12-29T07:30:08Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T07:30:44Z",
+  "kroky": [
+   {
+    "t": "Najít, co je na botách kolem roku 1977 špatně",
+    "s": "ceka"
+   },
+   {
+    "t": "Opravit boty u muže i ženy",
+    "s": "ceka"
+   },
+   {
+    "t": "Projít i ostatní období",
+    "s": "ceka"
+   },
+   {
+    "t": "Aktualizovat stránku i GitHub",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
