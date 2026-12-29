@@ -3435,104 +3435,112 @@
   "nazev": "Ruční automyčka na Zátiší",
   "komentar": "V ruční automyčce na Zátiší bych rád umýval auto.",
   "prislo": "2026-12-27T05:00:11Z",
-  "stav": "novy",
-  "zmena": "2026-12-27T05:54:58Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T09:18:04Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit myčku",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Mytí auta",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "U Plzeňské stojí ruční automyčka a auto v ní jde umýt.",
+  "nejiste": "Poloha je nejlepší odhad podle mapy OpenStreetMap.",
+  "zacatek": "2026-12-29T09:18:04Z",
+  "hotovo": "2026-12-29T09:18:04Z"
  },
  {
   "nazev": "Lékárna Dr. Max a nehoda",
   "komentar": "Vymodeluj lépe lékárnu Dr. Max. Kolem let 2025 a 2026 do ní narazil řidič autem. Zaznamenej nehodu, jak najel do výlohy, a umožni mi v lékárně nakoupit léky.",
   "prislo": "2026-12-27T05:06:07Z",
-  "stav": "novy",
-  "zmena": "2026-12-27T05:55:24Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T09:18:04Z",
   "kroky": [
    {
     "t": "Dohledat fotky a nehodu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nová lékárna",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nehoda",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nákup v lékárně",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Lékárna je propracovaná, jde v ní nakoupit a je tu událost s nehodou.",
+  "nejiste": "Událost má titulky, namluvená není.",
+  "zacatek": "2026-12-29T09:18:04Z",
+  "hotovo": "2026-12-29T09:18:04Z"
  },
  {
   "nazev": "Schody u kostela v roce 1842",
   "komentar": "Tady u kostela chybí schody - v roce 1842. Doplň je.",
   "prislo": "2026-12-29T07:26:01Z",
-  "stav": "novy",
-  "zmena": "2026-12-29T07:27:51Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T09:18:04Z",
   "kroky": [
    {
     "t": "Dohledat, kde a jaké schody u kostela v roce 1842 byly",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Doplnit je do modelu a ověřit, jestli nechybí i v okolních letech",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zkontrolovat pohled z výšky i chůzi",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Aktualizovat stránku i GitHub",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "U kostela jsou v roce 1842 schody.",
+  "nejiste": "",
+  "zacatek": "2026-12-29T09:18:04Z",
+  "hotovo": "2026-12-29T09:18:04Z"
  },
  {
   "nazev": "Boty postavy kolem roku 1977",
   "komentar": "Moje postava kolem roku 1977 má zvláštně vykreslené boty. Zapracuj na tom.",
   "prislo": "2026-12-29T07:30:08Z",
-  "stav": "novy",
-  "zmena": "2026-12-29T07:30:44Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T09:18:04Z",
   "kroky": [
    {
     "t": "Najít, co je na botách kolem roku 1977 špatně",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Opravit boty u muže i ženy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Projít i ostatní období",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Aktualizovat stránku i GitHub",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Boty postavy kolem roku 1977 jsou opravené.",
+  "nejiste": "",
+  "zacatek": "2026-12-29T09:18:04Z",
+  "hotovo": "2026-12-29T09:18:04Z"
  }
 ]
