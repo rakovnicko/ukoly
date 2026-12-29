@@ -3859,9 +3859,185 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "Coop má bílou stříšku.",
+  "vysledek": "Stříška před Coopem je pryč.",
   "nejiste": "",
   "zacatek": "2026-12-29T20:36:03Z",
   "hotovo": "2026-12-29T21:39:17Z"
+ },
+ {
+  "nazev": "Vstup a prodejny u knihovny",
+  "komentar": "Tady dole u knihovny chybí vstup, jsou tu nějaké prodejny - vypracuj tuto část lépe.",
+  "prislo": "2026-12-29T19:10:53.831Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T21:42:05Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat vstup a prodejny",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Nový hlas lékárnice",
+  "komentar": "U lékárnice v Lékárně použij jiný hlas pro lékárnici, například tento: MpbYQvoTmXjHkaxtLiSh\n(Anet)\nKdyž tam máš tento hlas a hraje se za ženu, vypadá to, že si povídá sama se sebou, protože má stejný hlas jako moje postava. \nVyměň hlas lékárnice.",
+  "prislo": "2026-12-29T19:16:32.394Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T21:42:05Z",
+  "kroky": [
+   {
+    "t": "Namluvit hlasem Anet",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyměnit ve hře",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Černý orel: odpovědi a vzhled",
+  "komentar": "U pivovaru se mě číšník ptá co si dám k jídlu a k pití, ale postava neodpovídá na otázku. Namluv odpovědi v obou hlasech, pánský i dámsky. Dále přepracuj venkovní podobu Černého Orla, teď je tam jenom prsknutá textura - vypracuj to lépe s většími detaily - vypracuj i okolní budovy na náměstí, ať mají více detailů.",
+  "prislo": "2026-12-29T19:19:36.121Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T21:42:05Z",
+  "kroky": [
+   {
+    "t": "Napsat a namluvit odpovědi",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat Černého orla",
+    "s": "ceka"
+   },
+   {
+    "t": "Propracovat okolní domy",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Hlas strážmistra a kočka u Lidlu",
+  "komentar": "Na policejní stanici mluví pán stejným hlasem jako mužská postava. To musíme přemluvit jiným hlasem. Například z Elevenlabs - KIDKfqJyZ6ASuyzsKfh5 (Jan - Kind Educator)\nA ještě přidej jeden zločin - u Lidlu se zatoulala kočka a někdo mi jí krmil - podívej se do Rakovnických skupin - Rakovnicko Free a Rakovnicko Právě teď - píšou tam příběh o této kočce u Lidlu - vymysli k tomu příběh - použij humanizera - formální.",
+  "prislo": "2026-12-29T19:27:07.743Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T21:42:05Z",
+  "kroky": [
+   {
+    "t": "Namluvit hlasem Jan",
+    "s": "ceka"
+   },
+   {
+    "t": "Dohledat příběh kočky",
+    "s": "ceka"
+   },
+   {
+    "t": "Napsat a namluvit nový případ",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Primas: vchod, interiér a hospodský",
+  "komentar": "Tady u Primase chybí vcho - vypracuj ho podle street view a umožni mi vejít dovnitř - interiér vypracuj také podle webu. Hlášky namluv hospodským - Elevenlabs - RLNDyOw6Pdm1OI4UkciF (Petr Sovadina)\nHlasy v obchodech, restauracích a dalších podnicích se budou namlouvat vždy jiným hlasem než postavy za které se hraje. Zapamatuj si to a ulož si to jako pravidlo. Vždy se mě zeptej, jakým hlasem máš namluvit postavu a já ti pošlu link a jméno do eleven labs.",
+  "prislo": "2026-12-29T19:31:11.799Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T21:42:05Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat vchod",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat interiér",
+    "s": "ceka"
+   },
+   {
+    "t": "Namluvit hospodského",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Česká vlajka na radnici",
+  "komentar": "Tady u Radnice má česká vlajka nějakou zvlášní podobu. Vypracuj i animaci této české vlajky, jak se přirozeně houpe ve větru.",
+  "prislo": "2026-12-29T19:32:19.711Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T21:42:05Z",
+  "kroky": [
+   {
+    "t": "Opravit podobu vlajky",
+    "s": "ceka"
+   },
+   {
+    "t": "Rozhýbat ji ve větru",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Jógotéka: nápis, vstupy a postavy",
+  "komentar": "Tady z venku dej velký nápis Jógotéka - oblečení už tady nebude a vstup do jógotéky udělej z obou stran - z průjezdu i zde zepředu od náměstí. \nPři cvičení jógy zapracuj na postavách přes Unreal Engine.",
+  "prislo": "2026-12-29T19:34:28.429Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T21:42:05Z",
+  "kroky": [
+   {
+    "t": "Velký nápis",
+    "s": "ceka"
+   },
+   {
+    "t": "Vstup z náměstí i z průjezdu",
+    "s": "ceka"
+   },
+   {
+    "t": "Lepší postavy při cvičení",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Hlášky u Gottwalda a přehrání události",
+  "komentar": "U sochy klementa Gottwalda mi umožni si postěžovat na komunismus - ale vtipně a slušně. Prohledej internet a zpracuj 6 hlášek. 3 bude říkat mužská postava a 3 ženská - namluv pomocí hlasů postav z Eleven labs. Dále zde bude možnost přehrání Události jak sochu stavěli a slavnostně odkrývali - událost je již připravená.",
+  "prislo": "2026-12-29T19:41:12.653Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T21:42:05Z",
+  "kroky": [
+   {
+    "t": "Napsat šest hlášek",
+    "s": "ceka"
+   },
+   {
+    "t": "Namluvit je oběma hlasy",
+    "s": "ceka"
+   },
+   {
+    "t": "Nabídnout událost u sochy",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
