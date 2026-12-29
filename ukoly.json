@@ -3573,5 +3573,32 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Hlasy v lékárně, hospodě a na policii",
+  "komentar": "Nahraj i komentáře v lékárně, hospodě a na policejní stanici, rozlišuj ženský a mužský hlas.",
+  "prislo": "2026-12-29T11:42:32Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T11:42:34Z",
+  "kroky": [
+   {
+    "t": "Najít texty na těch třech místech",
+    "s": "ceka"
+   },
+   {
+    "t": "Namluvit je mužským a ženským hlasem",
+    "s": "ceka"
+   },
+   {
+    "t": "Zapojit nahrávky do hry",
+    "s": "ceka"
+   },
+   {
+    "t": "Aktualizovat stránku i GitHub",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
