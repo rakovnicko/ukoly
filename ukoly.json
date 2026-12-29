@@ -3542,5 +3542,36 @@
   "nejiste": "",
   "zacatek": "2026-12-29T09:18:04Z",
   "hotovo": "2026-12-29T09:18:04Z"
+ },
+ {
+  "nazev": "Stížnosti u dětských hřišť",
+  "komentar": "U každého dětského hřiště si chci postěžovat: 12 hlášek podle toho, co lidi trápí na Facebooku, u hřiště vždy 3 k přehrání, mužský i ženský hlas z ElevenLabs.",
+  "prislo": "2026-12-29T11:42:32Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T11:42:32Z",
+  "kroky": [
+   {
+    "t": "Projít stížnosti ve dvou skupinách na Facebooku",
+    "s": "ceka"
+   },
+   {
+    "t": "Napsat 12 hlášek",
+    "s": "ceka"
+   },
+   {
+    "t": "Namluvit mužským a ženským hlasem",
+    "s": "ceka"
+   },
+   {
+    "t": "Přidat přehrávání ke hřištím",
+    "s": "ceka"
+   },
+   {
+    "t": "Aktualizovat stránku i GitHub",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
