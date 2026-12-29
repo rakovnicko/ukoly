@@ -3609,248 +3609,259 @@
   "nazev": "Lampička na zdi kostela",
   "komentar": "Zvážil bych odstranění té zvláštní lampičky na zdi kostela mezi hlavním vstupem a tou informační červenou cedulkou. V reálu zde nic takového není",
   "prislo": "2026-12-29T11:11:46.021Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Prohlédnout místo",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Odstranit lampičku",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Lampička na zdi kostela je pryč.",
   "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Hlášky u Alegorie času",
   "komentar": "Navrhuji možnost vtipných komentářů i této sochy během procházení stejně jako je to u Čtenáře u knihovny",
   "prislo": "2026-12-29T11:14:47.567Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Napsat hlášky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Namluvit je",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Přidat k soše",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "U Alegorie času si jde zanadávat, hlášky zní mužským i ženským hlasem.",
   "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Železný most v Nádražní ulici",
   "komentar": "Původní železný most byl vyroben podle údajů již v roce 1882 a stál tu zhruba do 60.let 20.stoleti. Poté byl nahrazen jednodušším mostem a v roce 2010 byl postaven současný betonový most. Vymodeluj tedy podobu původního železného mostu podle fotografií a dejvho do modelu do příslušného období",
   "prislo": "2026-12-29T11:28:21.447Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Prohlédnout fotky a dohledat roky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat železný most",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Rozdělit podoby mostu podle let",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "vysledek": "V Nádražní stojí 1882 až 1965 železný obloukový most, pak jednodušší a od 2010 dnešní.",
+  "nejiste": "Podoba mostu z let 1965 až 2010 je odhad, fotka se nenašla.",
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Keře podél cesty u Palackého",
   "komentar": "Do této zelené plochy přidej po celé délce cesty vzrostlé keře, momentálně je to tu v modelu prázdné což neodpovídá realitě",
   "prislo": "2026-12-29T11:40:00.899Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Prohlédnout místo",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Přidat vzrostlé keře",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "U Palackého rostou vzrostlé keře.",
   "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Rakovník v roce 1422",
   "komentar": "Rakovník - rok 1422. Pojďme vyladit budovy v tomto období. - Hlavně budovy na náměstí, ať mají lepší textury a nepůsobí jen jako krabice. Povrchy na náměstí vylepši - cesty - prašné, občas bahenité. Zapracuj i na kostele a opevnění kolem něj. Projeď internet a zmínky o Rakovníku z tohoto období a podle toho zapracuj na detailech.",
   "prislo": "2026-12-29T12:16:44.342Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Dohledat prameny",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vylepšit domy na náměstí",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Upravit povrch náměstí a cest",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Propracovat kostel a opevnění",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "vysledek": "Domy, náměstí, vypálený kostel i opevnění Zákostelí v roce 1422 jsou nově vymodelované.",
+  "nejiste": "Vzhled jednotlivých domů, krámů a dřevěných částí hradby je odhad podle dobových zvyklostí.",
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Přelézání plotu, ovál a fotbal",
   "komentar": "Zapracuj na přelézání plotu. Ať je to přirozené a zároveň možné tam, kde to dává smysl, například tady u sokolovny chci přelézt plot na hřiště - ovál. Dále zapracuj na tom běžeckém oválu na sokolovně a na pískovišti - před pískovištěm má být rozběhová dráha s doskočným odrazovým prknem.  A na fotbalovém hřišti na sokolovně a 3. základní škole a na SK a Tatranu mi umožni si zahrát fotbal. Rád bych si zakopal na bránu.",
   "prislo": "2026-12-29T19:01:16.332Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Přelézání plotů",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Ovál, rozběh a doskočiště",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Kopání na bránu na čtyřech hřištích",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Na sokolovně jde kopat na bránu, skákat do dálky a přelézt plot.",
   "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Plot a branka u sokolovny od parku",
   "komentar": "A tady ze strany od parku - Čermákových sadů by měl být u sokolovny taky plot. Udělej zde i branku, abych mohl vejít do areálu sokolovny.",
   "prislo": "2026-12-29T19:02:33.370Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Postavit plot od parku",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Přidat branku",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Plot a branka od Čermákových sadů stojí podle skutečnosti.",
   "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Ulička u sokolovny a volejbal",
   "komentar": "Tady ta ulička mezi sokolovnou a volejbalovými kurty je nějak zvláštně zpracovaná a chybí tu branka na sokolovnu a plot. Dále mi umožni si zahrát na volejbalových hřištích volejbal. Tady to hřiště má například špatně síť - tato síť je na nohejbal, ale zde se hraje volejbal. A umožni mi si zahrát volejbal na těchto volejbalových hřištích.",
   "prislo": "2026-12-29T19:04:46.132Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Upravit uličku",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Přidat plot a branku",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Správné sítě",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Hra volejbalu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Za sokolovnou se hraje volejbal do sedmi bodů.",
   "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Pět hlášek na každém hřišti",
   "komentar": "Tady na tom hřišti u ekonomky ani pískoviště neni, takže tady hláška k pískovišti nedává smysl. Použij zde jiné a hlášek u každého hřiště bude 5, ne jen 3. Uprav to a zamysli se, aby dávaly smysl na daném hřišti.",
   "prislo": "2026-12-29T19:07:01.874Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Vyřadit nesmyslné",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Napsat a namluvit nové",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Přiřadit podle vybavení",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Pískoviště u ekonomky je pryč a každé hřiště má pět vlastních hlášek.",
   "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Spodní vchod Ekonomky",
   "komentar": "Tady v tom místě u Ekonomky dole má být vchod - ale teď tu není - vypracuj spodní vchod. Podívej se na internetu na fotky, jestli to najdeš.",
   "prislo": "2026-12-29T19:08:31.822Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Najít fotky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat vchod",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Ekonomka má spodní vchod s terasou a stříškou podle fotky.",
   "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  },
  {
   "nazev": "Stříška před Coopem",
   "komentar": "Tady nevím, co před coopem dělá tato stříška - nic takového tady není.",
   "prislo": "2026-12-29T19:09:46.334Z",
-  "stav": "proces",
-  "zmena": "2026-12-29T20:36:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T21:39:17Z",
   "kroky": [
    {
     "t": "Odstranit stříšku",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Coop má bílou stříšku.",
   "nejiste": "",
-  "zacatek": "2026-12-29T20:36:03Z"
+  "zacatek": "2026-12-29T20:36:03Z",
+  "hotovo": "2026-12-29T21:39:17Z"
  }
 ]
