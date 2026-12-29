@@ -3571,7 +3571,7 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "U všech 18 dětských hřišť si jde postěžovat, na každém zazní tři hlášky z dvanácti.",
   "nejiste": "",
   "zacatek": "2026-12-29T12:14:26Z",
   "hotovo": "2026-12-29T12:14:26Z"
@@ -3600,9 +3600,120 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Strážmistr, lékárnice i výčepní mluví a postava odpovídá mužským, nebo ženským hlasem.",
   "nejiste": "",
   "zacatek": "2026-12-29T12:14:26Z",
   "hotovo": "2026-12-29T12:14:26Z"
+ },
+ {
+  "nazev": "Lampička na zdi kostela",
+  "komentar": "Zvážil bych odstranění té zvláštní lampičky na zdi kostela mezi hlavním vstupem a tou informační červenou cedulkou. V reálu zde nic takového není",
+  "prislo": "2026-12-29T11:11:46.021Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T13:16:58Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout místo",
+    "s": "ceka"
+   },
+   {
+    "t": "Odstranit lampičku",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Hlášky u Alegorie času",
+  "komentar": "Navrhuji možnost vtipných komentářů i této sochy během procházení stejně jako je to u Čtenáře u knihovny",
+  "prislo": "2026-12-29T11:14:47.567Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T13:16:58Z",
+  "kroky": [
+   {
+    "t": "Napsat hlášky",
+    "s": "ceka"
+   },
+   {
+    "t": "Namluvit je",
+    "s": "ceka"
+   },
+   {
+    "t": "Přidat k soše",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Železný most v Nádražní ulici",
+  "komentar": "Původní železný most byl vyroben podle údajů již v roce 1882 a stál tu zhruba do 60.let 20.stoleti. Poté byl nahrazen jednodušším mostem a v roce 2010 byl postaven současný betonový most. Vymodeluj tedy podobu původního železného mostu podle fotografií a dejvho do modelu do příslušného období",
+  "prislo": "2026-12-29T11:28:21.447Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T13:16:58Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotky a dohledat roky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat železný most",
+    "s": "ceka"
+   },
+   {
+    "t": "Rozdělit podoby mostu podle let",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Keře podél cesty u Palackého",
+  "komentar": "Do této zelené plochy přidej po celé délce cesty vzrostlé keře, momentálně je to tu v modelu prázdné což neodpovídá realitě",
+  "prislo": "2026-12-29T11:40:00.899Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T13:16:58Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout místo",
+    "s": "ceka"
+   },
+   {
+    "t": "Přidat vzrostlé keře",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Rakovník v roce 1422",
+  "komentar": "Rakovník - rok 1422. Pojďme vyladit budovy v tomto období. - Hlavně budovy na náměstí, ať mají lepší textury a nepůsobí jen jako krabice. Povrchy na náměstí vylepši - cesty - prašné, občas bahenité. Zapracuj i na kostele a opevnění kolem něj. Projeď internet a zmínky o Rakovníku z tohoto období a podle toho zapracuj na detailech.",
+  "prislo": "2026-12-29T12:16:44.342Z",
+  "stav": "novy",
+  "zmena": "2026-12-29T13:16:58Z",
+  "kroky": [
+   {
+    "t": "Dohledat prameny",
+    "s": "ceka"
+   },
+   {
+    "t": "Vylepšit domy na náměstí",
+    "s": "ceka"
+   },
+   {
+    "t": "Upravit povrch náměstí a cest",
+    "s": "ceka"
+   },
+   {
+    "t": "Propracovat kostel a opevnění",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
