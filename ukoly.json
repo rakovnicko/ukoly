@@ -3547,58 +3547,62 @@
   "nazev": "Stížnosti u dětských hřišť",
   "komentar": "U každého dětského hřiště si chci postěžovat: 12 hlášek podle toho, co lidi trápí na Facebooku, u hřiště vždy 3 k přehrání, mužský i ženský hlas z ElevenLabs.",
   "prislo": "2026-12-29T11:42:32Z",
-  "stav": "novy",
-  "zmena": "2026-12-29T11:42:32Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T12:14:26Z",
   "kroky": [
    {
     "t": "Projít stížnosti ve dvou skupinách na Facebooku",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Napsat 12 hlášek",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Namluvit mužským a ženským hlasem",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Přidat přehrávání ke hřištím",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Aktualizovat stránku i GitHub",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-29T12:14:26Z",
+  "hotovo": "2026-12-29T12:14:26Z"
  },
  {
   "nazev": "Hlasy v lékárně, hospodě a na policii",
   "komentar": "Nahraj i komentáře v lékárně, hospodě a na policejní stanici, rozlišuj ženský a mužský hlas.",
   "prislo": "2026-12-29T11:42:32Z",
-  "stav": "novy",
-  "zmena": "2026-12-29T11:42:34Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-29T12:14:26Z",
   "kroky": [
    {
     "t": "Najít texty na těch třech místech",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Namluvit je mužským a ženským hlasem",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zapojit nahrávky do hry",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Aktualizovat stránku i GitHub",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-29T12:14:26Z",
+  "hotovo": "2026-12-29T12:14:26Z"
  }
 ]
