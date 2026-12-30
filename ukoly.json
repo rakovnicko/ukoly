@@ -4221,5 +4221,24 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Rohová hradba s věžičkou u muzea",
+  "komentar": "Tady v rohu před budovou ta rohová hradba s tou věžičkou být nemá. Oba ty dva rohové domy ( dřív ten se dvěma štíty a pak dnešní muzeum ) byly součástí rohu opevnění ( proto jsou tam dodnes zachované ty části kamenných opěráků )",
+  "prislo": "2026-12-30T08:20:58.342Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T18:15:30Z",
+  "kroky": [
+   {
+    "t": "Upravit roh opevnění",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
