@@ -4134,5 +4134,32 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Mariánský sloup do roku 1829",
+  "komentar": "Současná podoba sloupu je až od roku 1829. Do té doby stály čtyři sochy světců dole na kamenném zábradlí a na konzolách byly ozdobné vázy. Uprav podobu sloupu podle přiloženého návrhu.",
+  "prislo": "2026-12-30T07:08:23Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T09:17:16Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout přiložený návrh",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat vázy, zábradlí a sochy dole",
+    "s": "ceka"
+   },
+   {
+    "t": "Od roku 1829 dnešní podoba",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
