@@ -4368,96 +4368,100 @@
   "nazev": "Sisyfos bez plotů",
   "komentar": "Tady nemají být ty ploty, odstraň je a přepracuj okolí podle skutečnosti.",
   "prislo": "2026-12-30T18:41:34.007Z",
-  "stav": "proces",
-  "zmena": "2026-12-30T19:26:59Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:55:53Z",
   "kroky": [
    {
     "t": "Odebrat ploty",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Upravit okolí",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-30T19:26:59Z"
+  "vysledek": "Ploty jsou pryč. Kolem sochy jsou dlážděné terasy s pískovcovými obrubami a schody, zídka s rámy u zahrady, keře a trávník.",
+  "nejiste": "Výšky teras a stupňů jsou odhad podle fotky.",
+  "zacatek": "2026-12-30T19:26:59Z",
+  "hotovo": "2026-12-30T19:55:53Z"
  },
  {
   "nazev": "Rybníky Brodidlo a Bididlo",
   "komentar": "Na celkové mapě k roku 1841 chybí rybníky \"Brodidlo\" a \"Bididlo\" které na skutečné mapě z roku 1841 jsou zakreslené. Doplň do plochy modelu tyto vodní plochy. Pravděpodobně již od roku 1500 do roku 1870 ale informace raději prověř",
   "prislo": "2026-12-30T16:39:49.637Z",
-  "stav": "proces",
-  "zmena": "2026-12-30T19:26:59Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:55:53Z",
   "kroky": [
    {
     "t": "Ověřit na mapách, kdy byly",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Doplnit rybníky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-30T19:26:59Z"
+  "vysledek": "Bididlo a Brodidlo jsou na mapě i v terénu, obrys mají podle mapy z roku 1841. Dají se obejít i přebrodit a najdeš je v Zmizelých místech.",
+  "nejiste": "Rok, kdy bylo Bididlo po vysušení v roce 1543 obnovené, neznáme. V modelu je to rok 1600. Zánik kolem roku 1874 vychází z článků o rakovnických rybnících.",
+  "zacatek": "2026-12-30T19:26:59Z",
+  "hotovo": "2026-12-30T19:55:53Z"
  },
  {
   "nazev": "Domky v Trávnické ulici u potoka",
   "komentar": "Domky v Trávnické ulici posuň blíž k té cestě u potoka - ty malé zahrádky přesuň až k plotu Sokolovny, budou tedy od domků oddělené. Současně zkus upravit podobu té řady domků podle archivní fotografie ( foceno z východní strany )",
   "prislo": "2026-12-30T15:01:04.434Z",
-  "stav": "proces",
-  "zmena": "2026-12-30T19:26:59Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:55:53Z",
   "kroky": [
    {
     "t": "Posunout domky a zahrádky",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Podoba podle archivní fotky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-30T19:26:59Z"
+  "vysledek": "Domky stojí u cesty podél potoka jako jedna dlouhá řada, zahrádky jsou za uličkou u plotu Sokolovny. Polohu určil letecký snímek z roku 1953, východní štít stará fotografie.",
+  "nejiste": "Okna, dveře a barvy ostatních domků jsou odhad. Západní část zmizela někdy mezi lety 1953 a 2001, v modelu je to rok 1985.",
+  "zacatek": "2026-12-30T19:26:59Z",
+  "hotovo": "2026-12-30T19:55:53Z"
  },
  {
   "nazev": "Skleněný tubus a zeď u muzea",
   "komentar": "Na konci roku 2026 byla ukončena rekonstrukce Muzea. Na západní stranu Muzea přidej ten nový prosklený tubus a uprav podobu ohradní zdi kolem Muzea podle aktuálních fotografií",
   "prislo": "2026-12-30T14:54:59.672Z",
-  "stav": "proces",
-  "zmena": "2026-12-30T19:26:59Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:55:53Z",
   "kroky": [
    {
     "t": "Skleněný tubus",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Ohradní zeď podle fotek",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-30T19:26:59Z"
+  "vysledek": "Od roku 2026 stojí u západní stěny prosklený tubus. Ohradní zeď má kamennou část s betonovými sloupky a pásem oken, barokní brána je otočená správně na náměstí a u branky jsou vitríny.",
+  "nejiste": "Výšky a šířky jsou odečtené z fotek. Kdy vznikla přístavba za kamennou zdí, nevíme, v modelu je od roku 1975.",
+  "zacatek": "2026-12-30T19:26:59Z",
+  "hotovo": "2026-12-30T19:55:53Z"
  }
 ]
