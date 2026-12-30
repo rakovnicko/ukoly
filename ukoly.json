@@ -4240,5 +4240,24 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Tři záložky pryč z herního režimu",
+  "komentar": "Tato připomínka se netýká místa, ale mám zadání. první tři záložky - Celé město, Rakovnicko a Náměstí v herním režimu nefungují a ani nedávají smysl. Odeber je.",
+  "prislo": "2026-12-30T08:21:36.123Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T18:15:32Z",
+  "kroky": [
+   {
+    "t": "Odebrat záložky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
