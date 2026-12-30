@@ -4278,5 +4278,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Vchod a prosklená budova nové knihovny",
+  "komentar": "Tady taky - u nové knihovny je špatně zpracovaný vchod - více si vyhraj s novou budovou knihovny - Je celá prosklená, tak ať to působí dobře.",
+  "prislo": "2026-12-30T09:07:23.263Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T18:16:02Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat vchod a prosklení",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
