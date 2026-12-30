@@ -4050,5 +4050,24 @@
   "vysledek": "U pomníku přibylo šest stížností na komunismus, tři mužským a tři ženským hlasem. Tlačítkem se tu dá přehrát, jak sochu stavěli a odhalili. Funguje v letech 1985 až 1989.",
   "zacatek": "2026-12-30T06:57:20Z",
   "hotovo": "2026-12-30T06:57:20Z"
+ },
+ {
+  "nazev": "Školní jídelna čp. 270",
+  "komentar": "Uprav podobu tohoto domu - je moc nízký a má nesprávný tvar - vymodeluj tuto budovu školní jídelny podle fotek z Google maps",
+  "prislo": "2026-12-30T04:39:52.576Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T06:58:53Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat jídelnu",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
