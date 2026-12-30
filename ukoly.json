@@ -4463,5 +4463,270 @@
   "nejiste": "Výšky a šířky jsou odečtené z fotek. Kdy vznikla přístavba za kamennou zdí, nevíme, v modelu je od roku 1975.",
   "zacatek": "2026-12-30T19:26:59Z",
   "hotovo": "2026-12-30T19:55:53Z"
+ },
+ {
+  "nazev": "Skok do písku: správný běh a skok",
+  "komentar": "Skok do písku nefunguje správně. Když se rozebíhá, tak jakoby létá. Zaměř se na správný běh a správný skok.",
+  "prislo": "2026-12-30T21:06:32.183Z",
+  "stav": "proces",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Opravit rozběh",
+    "s": "ted"
+   },
+   {
+    "t": "Opravit odraz a let",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": "",
+  "zacatek": "2026-12-30T22:49:43Z"
+ },
+ {
+  "nazev": "Coop, AlzaBox a Z-BOX v ulici",
+  "komentar": "Tady v těch místech v současnosti má být Coop, Alza Box a Zbox. Oprav tuto ulici.",
+  "prislo": "2026-12-30T21:09:28.370Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky a polohu",
+    "s": "ceka"
+   },
+   {
+    "t": "Přemodelovat ulici",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkontrolovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Pivovar podle aktuálních fotek",
+  "komentar": "Pivovar je nějak zvláštně zapuštěný do země. Okna divně vykukují ze země. Oprav celu budovu podle aktuálních fotek a posled street view.",
+  "prislo": "2026-12-30T21:15:50.861Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Srovnat budovu s terénem",
+    "s": "ceka"
+   },
+   {
+    "t": "Doplnit detaily",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Palackého ulice a paneláky",
+  "komentar": "Tady jsou paneláky - tohle vypadá spíš jako dům. Celkově vymodeluj líp Palackého ulici - Fotek této ulice je na internetu plno. Pořádně to propracuj do detailů.",
+  "prislo": "2026-12-30T21:17:24.332Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Přemodelovat paneláky",
+    "s": "ceka"
+   },
+   {
+    "t": "Doplnit detaily ulice",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Průchod k letnímu kinu",
+  "komentar": "Tady má být průchod k letnímu kinu. Přemodeluj toto místo a vytvoř průchod a ulici. Dej si záležet.",
+  "prislo": "2026-12-30T21:20:03.841Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Dohledat podobu průchodu",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat průchod a uličku",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkontrolovat průchodnost",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Ulice a domy u čp. 130",
+  "komentar": "Tady ta ulice a okolní budovy taky nesedí. Je potřeba to přemodelovat.",
+  "prislo": "2026-12-30T21:20:40.231Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Přemodelovat domy a ulici",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkontrolovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Ulice a domky u čp. 159",
+  "komentar": "Tady ta ulice a domky taky nesedí - přemodeluj ulici a pohraj si s detaily domků.",
+  "prislo": "2026-12-30T21:21:21.884Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Přemodelovat domky a ulici",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkontrolovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Hotel Družba: schody, banka a fitko",
+  "komentar": "Tady mají být schody a vstup do banky a do fitka. Vymodeluj lépe vchod a okolí tohoto místa.",
+  "prislo": "2026-12-30T21:22:18.211Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat schody a vchody",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkontrolovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Pozůstatky hradeb ve Smetanově ulici",
+  "komentar": "Toto místo uprav. Jsou tu pozůstatky hradeb z minulosti.",
+  "prislo": "2026-12-30T21:52:06.356Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Projít přiloženou fotku a prameny",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat zbytky hradeb",
+    "s": "ceka"
+   },
+   {
+    "t": "Zkontrolovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "My Café: dort, vchod a interiér",
+  "komentar": "V My café ještě přepracuj jak jí dort - je to nepřirozené. A vchod/východ je na opačné straně. Zaměř se ještě na detaily interiéru.",
+  "prislo": "2026-12-30T21:59:17.469Z",
+  "stav": "proces",
+  "zmena": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Opravit pohyb při jídle",
+    "s": "ted"
+   },
+   {
+    "t": "Přesunout vchod",
+    "s": "ceka"
+   },
+   {
+    "t": "Doladit interiér",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": "",
+  "zacatek": "2026-12-30T22:49:43Z"
+ },
+ {
+  "nazev": "Příběh hry: Kronika pozpátku",
+  "komentar": "Zapracujeme na questech a celkovém příběhu hry. Úvodní stránka s časovou osou, příchod v roce 1119, hudba a ruchy města, okruh památkami a questy od současnosti do minulosti.",
+  "prislo": "2026-12-30T20:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T22:49:43Z",
+  "zacatek": "2026-12-30T21:44:10Z",
+  "hotovo": "2026-12-30T22:49:43Z",
+  "kroky": [
+   {
+    "t": "Scénář a ověření faktů",
+    "s": "hotovo"
+   },
+   {
+    "t": "Úvodní stránka a příchod",
+    "s": "hotovo"
+   },
+   {
+    "t": "Sedm kapitol s filmy",
+    "s": "hotovo"
+   },
+   {
+    "t": "Hudba, ruchy a hlasy",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Sedm kapitol od roku 2026 do roku 1119, každá s filmem a úkolem. Nová úvodní stránka, třicetivteřinový příchod a zvuky města.",
+  "nejiste": "Část dialogů je zatím jen jako text. Podrobnosti roku 1422 se v pramenech liší, hra to říká."
  }
 ]
