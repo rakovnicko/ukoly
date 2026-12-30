@@ -4088,5 +4088,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Příkop u kostela v roce 1422",
+  "komentar": "Tady u toho zeleného příkopu se zasekávají lidi - oprav to, ať nechodí v příkopu, ale jen po cestách nebo mostech a tak.\nA to zelené kolem příkopu mají být asi keře - lépe to propracuj, ať je to více kvalitní. Do příkopu dej alespoň trochu vody.",
+  "prislo": "2026-12-30T06:30:57.601Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T06:58:57Z",
+  "kroky": [
+   {
+    "t": "Lidé jen po cestách a mostech",
+    "s": "ceka"
+   },
+   {
+    "t": "Propracovat keře",
+    "s": "ceka"
+   },
+   {
+    "t": "Přidat vodu",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
