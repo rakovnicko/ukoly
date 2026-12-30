@@ -4171,5 +4171,28 @@
   "nejiste": "Tvar váz a zábradlí vychází z přiloženého návrhu.",
   "zacatek": "2026-12-30T18:15:25Z",
   "hotovo": "2026-12-30T18:15:25Z"
+ },
+ {
+  "nazev": "Postavy při řeči hýbou pusou",
+  "komentar": "V hospodách, na policii a v obchodech, když postavy mluví dialogy, tak propracuj, ať hýbou pusou, jako když mluví. Zamysli se nad tím, jak toto udělat, aby to dobře vypadalo a naimplementuj to.",
+  "prislo": "2026-12-30T08:14:30.536Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T18:15:26Z",
+  "kroky": [
+   {
+    "t": "Vymyslet pohyb pusy",
+    "s": "ceka"
+   },
+   {
+    "t": "Hospody, policie a obchody",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
