@@ -4176,176 +4176,192 @@
   "nazev": "Postavy při řeči hýbou pusou",
   "komentar": "V hospodách, na policii a v obchodech, když postavy mluví dialogy, tak propracuj, ať hýbou pusou, jako když mluví. Zamysli se nad tím, jak toto udělat, aby to dobře vypadalo a naimplementuj to.",
   "prislo": "2026-12-30T08:14:30.536Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T18:15:26Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:25:33Z",
   "kroky": [
    {
     "t": "Vymyslet pohyb pusy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Hospody, policie a obchody",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:25:33Z",
+  "hotovo": "2026-12-30T19:25:33Z"
  },
  {
   "nazev": "Krátké rozhovory s lidmi na ulici",
   "komentar": "Promakej i interakce s lidmi. Ať jsou to jen jednoduché small talky nebo se třeba zeptej na cestu k Pražské bráně či jiným památkám. Řekni jaké je hezké počasí, to máme ale krásný den, jak se máte, atd. Adpovědi od NPCs nahraj různými hlasy z elevenlabs. Ať to přibližně sedí, že ženské NPCs budou mít ženský hlas a mužské mužský. Taky podle věku, když odpovídá starší pán, tak přidej hlas staršího člověka, atd.. Pořádně to promakej, ale ať to není nic složitého, jen malé small talky, které zlepší dojem ze hry. Při mluvení, ať se jim pohybuje pusa a různě gestikulují rukama. Ať to působí dobře.",
   "prislo": "2026-12-30T08:18:58.889Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T18:15:28Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:25:33Z",
   "kroky": [
    {
     "t": "Napsat rozhovory",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nahrát hlasy podle pohlaví a věku",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Pohyb pusy a gesta",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:25:33Z",
+  "hotovo": "2026-12-30T19:25:33Z"
  },
  {
   "nazev": "Rohová hradba s věžičkou u muzea",
   "komentar": "Tady v rohu před budovou ta rohová hradba s tou věžičkou být nemá. Oba ty dva rohové domy ( dřív ten se dvěma štíty a pak dnešní muzeum ) byly součástí rohu opevnění ( proto jsou tam dodnes zachované ty části kamenných opěráků )",
   "prislo": "2026-12-30T08:20:58.342Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T18:15:30Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:25:33Z",
   "kroky": [
    {
     "t": "Upravit roh opevnění",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:25:33Z",
+  "hotovo": "2026-12-30T19:25:33Z"
  },
  {
   "nazev": "Tři záložky pryč z herního režimu",
   "komentar": "Tato připomínka se netýká místa, ale mám zadání. první tři záložky - Celé město, Rakovnicko a Náměstí v herním režimu nefungují a ani nedávají smysl. Odeber je.",
   "prislo": "2026-12-30T08:21:36.123Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T18:15:32Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:25:33Z",
   "kroky": [
    {
     "t": "Odebrat záložky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:25:33Z",
+  "hotovo": "2026-12-30T19:25:33Z"
  },
  {
   "nazev": "Schody u knihovny v úrovni ulice",
   "komentar": "Tady vidím, že ty schody a dveře nejsou v úrovni ulice. Každé schody musí končit na úrovni ulice. Přepracuj to.",
   "prislo": "2026-12-30T09:06:29.131Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T18:15:33Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:25:33Z",
   "kroky": [
    {
     "t": "Srovnat schody a dveře s ulicí",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:25:33Z",
+  "hotovo": "2026-12-30T19:25:33Z"
  },
  {
   "nazev": "Vchod a prosklená budova nové knihovny",
   "komentar": "Tady taky - u nové knihovny je špatně zpracovaný vchod - více si vyhraj s novou budovou knihovny - Je celá prosklená, tak ať to působí dobře.",
   "prislo": "2026-12-30T09:07:23.263Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T18:16:02Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:25:33Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat vchod a prosklení",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:25:33Z",
+  "hotovo": "2026-12-30T19:25:33Z"
  },
  {
   "nazev": "My café: káva, zákusky a pochvala",
   "komentar": "V kavárně My café lépe propracuj mechanismus objednávání kafe. A přidej i objednávání zákusků. Po tom, co ho dojíš, nebo dopiješ kafe pochval, že je to výborný. Nejlepší kafe co sem kdy pil. Nebo nejlepší zákusky a že příště zajdeš znovu. Zamysli si nad hláškami a dialogy. U dialogů propracuj pohyby pusy. Namluv vše v Eleven labs za ženský i mužský hlas.",
   "prislo": "2026-12-30T09:10:56.207Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T18:16:03Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:25:33Z",
   "kroky": [
    {
     "t": "Objednávání a zákusky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Napsat a nahrát dialogy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:25:33Z",
+  "hotovo": "2026-12-30T19:25:33Z"
  },
  {
   "nazev": "Lidé se nezasekávají o předměty a domy",
   "komentar": "Tady se NPCčko zaseklo v koši. Propracuj to, ať jsou pohyby NPCs přirozené a nenaráží do budov a nezasekávají se v nich. Zapracuj na tom.",
   "prislo": "2026-12-30T09:11:37.855Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T18:16:05Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T19:25:33Z",
   "kroky": [
    {
     "t": "Najít místa, kde se zasekávají",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Upravit chůzi",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:25:33Z",
+  "hotovo": "2026-12-30T19:25:33Z"
  }
 ]
