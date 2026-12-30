@@ -4259,5 +4259,24 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Schody u knihovny v úrovni ulice",
+  "komentar": "Tady vidím, že ty schody a dveře nejsou v úrovni ulice. Každé schody musí končit na úrovni ulice. Přepracuj to.",
+  "prislo": "2026-12-30T09:06:29.131Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T18:15:33Z",
+  "kroky": [
+   {
+    "t": "Srovnat schody a dveře s ulicí",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
