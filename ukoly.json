@@ -4055,111 +4055,121 @@
   "nazev": "Školní jídelna čp. 270",
   "komentar": "Uprav podobu tohoto domu - je moc nízký a má nesprávný tvar - vymodeluj tuto budovu školní jídelny podle fotek z Google maps",
   "prislo": "2026-12-30T04:39:52.576Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T06:58:53Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T18:15:25Z",
   "kroky": [
    {
     "t": "Prohlédnout fotky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat jídelnu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Čp. 270 má nový tvar podle dnešní podoby: vyšší šedou budovu s úzkými okny a průjezdem, sál s červenou valbovou střechou a prosklenými střešními okny, nízké oblé křídlo s dřevěnými lamelami a venkovní schodiště.",
+  "nejiste": "Rozměry jsou odhadnuté ze snímků.",
+  "zacatek": "2026-12-30T18:15:25Z",
+  "hotovo": "2026-12-30T18:15:25Z"
  },
  {
   "nazev": "Dům čp. 170",
   "komentar": "Uprav podobu tohoto domu podle fotky z Google maps",
   "prislo": "2026-12-30T04:44:56.401Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T06:58:55Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T18:15:25Z",
   "kroky": [
    {
     "t": "Prohlédnout fotky",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat dům",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Čp. 170 má bílé přízemí, žlutou cihlovou plochu v patře, štuková okna, červená dvoukřídlá vrata, taškovou střechu se střešními okny a dvorní křídlo.",
+  "nejiste": "Rozměry jsou odhadnuté ze snímků, dvorní část podle leteckého pohledu.",
+  "zacatek": "2026-12-30T18:15:25Z",
+  "hotovo": "2026-12-30T18:15:25Z"
  },
  {
   "nazev": "Příkop u kostela v roce 1422",
   "komentar": "Tady u toho zeleného příkopu se zasekávají lidi - oprav to, ať nechodí v příkopu, ale jen po cestách nebo mostech a tak.\nA to zelené kolem příkopu mají být asi keře - lépe to propracuj, ať je to více kvalitní. Do příkopu dej alespoň trochu vody.",
   "prislo": "2026-12-30T06:30:57.601Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T06:58:57Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T18:15:25Z",
   "kroky": [
    {
     "t": "Lidé jen po cestách a mostech",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Propracovat keře",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Přidat vodu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Lidé chodí přes příkop jen po mostech a cestách, do příkopu už nevstupují. Místo zeleného pásu rostou kolem něj listnaté keře a na dně stojí mělká voda.",
+  "nejiste": "Vzhled příkopu a keřů je domyšlený.",
+  "zacatek": "2026-12-30T18:15:25Z",
+  "hotovo": "2026-12-30T18:15:25Z"
  },
  {
   "nazev": "Skok do dálky ve skateparku",
   "komentar": "Tady chci mít možnost se odrazit a skočit do písku. Podle přesnosti zmáčknutí klávesy u prkna se určí doskočená vzdálenost. Nějak si s tím pohraj, ať to funguje hezky.",
   "prislo": "2026-12-30T06:43:00.952Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T06:58:58Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T18:15:25Z",
   "kroky": [
    {
     "t": "Rozběh a odraz u prkna",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Měření skoku",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet na mobilu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Na rozběžišti u doskočiště se objeví nabídka Skočit do dálky. Postava se rozběhne sama a ty se odrážíš klávesou F, mezerníkem nebo tlačítkem Odraz. Čím blíž k prknu se odrazíš, tím delší je skok. Za prknem je přešlap. Nejlepší skok se uloží a označí ho praporek.",
+  "nejiste": "Doskočiště funguje od roku 2004, kdy v modelu stojí.",
+  "zacatek": "2026-12-30T18:15:25Z",
+  "hotovo": "2026-12-30T18:15:25Z"
  },
  {
   "nazev": "Mariánský sloup do roku 1829",
   "komentar": "Současná podoba sloupu je až od roku 1829. Do té doby stály čtyři sochy světců dole na kamenném zábradlí a na konzolách byly ozdobné vázy. Uprav podobu sloupu podle přiloženého návrhu.",
   "prislo": "2026-12-30T07:08:23Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T09:17:16Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-30T18:15:25Z",
   "kroky": [
    {
     "t": "Prohlédnout přiložený návrh",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat vázy, zábradlí a sochy dole",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Od roku 1829 dnešní podoba",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet a aktualizovat",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Do roku 1829 stojí čtyři světci dole na nárožích kamenného zábradlí a na konzolách jsou ozdobné vázy. Od roku 1829 má sloup dnešní podobu se sochami nahoře. Doplnil se i text na kartě sloupu.",
+  "nejiste": "Tvar váz a zábradlí vychází z přiloženého návrhu.",
+  "zacatek": "2026-12-30T18:15:25Z",
+  "hotovo": "2026-12-30T18:15:25Z"
  }
 ]
