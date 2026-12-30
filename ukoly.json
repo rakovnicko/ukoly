@@ -4069,5 +4069,24 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Dům čp. 170",
+  "komentar": "Uprav podobu tohoto domu podle fotky z Google maps",
+  "prislo": "2026-12-30T04:44:56.401Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T06:58:55Z",
+  "kroky": [
+   {
+    "t": "Prohlédnout fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat dům",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
