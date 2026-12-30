@@ -4432,5 +4432,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Skleněný tubus a zeď u muzea",
+  "komentar": "Na konci roku 2026 byla ukončena rekonstrukce Muzea. Na západní stranu Muzea přidej ten nový prosklený tubus a uprav podobu ohradní zdi kolem Muzea podle aktuálních fotografií",
+  "prislo": "2026-12-30T14:54:59.672Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T19:26:57Z",
+  "kroky": [
+   {
+    "t": "Skleněný tubus",
+    "s": "ceka"
+   },
+   {
+    "t": "Ohradní zeď podle fotek",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
