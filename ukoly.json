@@ -4368,12 +4368,12 @@
   "nazev": "Sisyfos bez plotů",
   "komentar": "Tady nemají být ty ploty, odstraň je a přepracuj okolí podle skutečnosti.",
   "prislo": "2026-12-30T18:41:34.007Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T19:26:53Z",
+  "stav": "proces",
+  "zmena": "2026-12-30T19:26:59Z",
   "kroky": [
    {
     "t": "Odebrat ploty",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Upravit okolí",
@@ -4385,18 +4385,19 @@
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:26:59Z"
  },
  {
   "nazev": "Rybníky Brodidlo a Bididlo",
   "komentar": "Na celkové mapě k roku 1841 chybí rybníky \"Brodidlo\" a \"Bididlo\" které na skutečné mapě z roku 1841 jsou zakreslené. Doplň do plochy modelu tyto vodní plochy. Pravděpodobně již od roku 1500 do roku 1870 ale informace raději prověř",
   "prislo": "2026-12-30T16:39:49.637Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T19:26:54Z",
+  "stav": "proces",
+  "zmena": "2026-12-30T19:26:59Z",
   "kroky": [
    {
     "t": "Ověřit na mapách, kdy byly",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Doplnit rybníky",
@@ -4408,18 +4409,19 @@
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:26:59Z"
  },
  {
   "nazev": "Domky v Trávnické ulici u potoka",
   "komentar": "Domky v Trávnické ulici posuň blíž k té cestě u potoka - ty malé zahrádky přesuň až k plotu Sokolovny, budou tedy od domků oddělené. Současně zkus upravit podobu té řady domků podle archivní fotografie ( foceno z východní strany )",
   "prislo": "2026-12-30T15:01:04.434Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T19:26:56Z",
+  "stav": "proces",
+  "zmena": "2026-12-30T19:26:59Z",
   "kroky": [
    {
     "t": "Posunout domky a zahrádky",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Podoba podle archivní fotky",
@@ -4431,18 +4433,19 @@
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:26:59Z"
  },
  {
   "nazev": "Skleněný tubus a zeď u muzea",
   "komentar": "Na konci roku 2026 byla ukončena rekonstrukce Muzea. Na západní stranu Muzea přidej ten nový prosklený tubus a uprav podobu ohradní zdi kolem Muzea podle aktuálních fotografií",
   "prislo": "2026-12-30T14:54:59.672Z",
-  "stav": "novy",
-  "zmena": "2026-12-30T19:26:57Z",
+  "stav": "proces",
+  "zmena": "2026-12-30T19:26:59Z",
   "kroky": [
    {
     "t": "Skleněný tubus",
-    "s": "ceka"
+    "s": "ted"
    },
    {
     "t": "Ohradní zeď podle fotek",
@@ -4454,6 +4457,7 @@
    }
   ],
   "vysledek": "",
-  "nejiste": ""
+  "nejiste": "",
+  "zacatek": "2026-12-30T19:26:59Z"
  }
 ]
