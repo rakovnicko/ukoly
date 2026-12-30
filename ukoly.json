@@ -4386,5 +4386,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Rybníky Brodidlo a Bididlo",
+  "komentar": "Na celkové mapě k roku 1841 chybí rybníky \"Brodidlo\" a \"Bididlo\" které na skutečné mapě z roku 1841 jsou zakreslené. Doplň do plochy modelu tyto vodní plochy. Pravděpodobně již od roku 1500 do roku 1870 ale informace raději prověř",
+  "prislo": "2026-12-30T16:39:49.637Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T19:26:54Z",
+  "kroky": [
+   {
+    "t": "Ověřit na mapách, kdy byly",
+    "s": "ceka"
+   },
+   {
+    "t": "Doplnit rybníky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
