@@ -4324,5 +4324,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Lidé se nezasekávají o předměty a domy",
+  "komentar": "Tady se NPCčko zaseklo v koši. Propracuj to, ať jsou pohyby NPCs přirozené a nenaráží do budov a nezasekávají se v nich. Zapracuj na tom.",
+  "prislo": "2026-12-30T09:11:37.855Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T18:16:05Z",
+  "kroky": [
+   {
+    "t": "Najít místa, kde se zasekávají",
+    "s": "ceka"
+   },
+   {
+    "t": "Upravit chůzi",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
