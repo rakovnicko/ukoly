@@ -4301,5 +4301,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "My café: káva, zákusky a pochvala",
+  "komentar": "V kavárně My café lépe propracuj mechanismus objednávání kafe. A přidej i objednávání zákusků. Po tom, co ho dojíš, nebo dopiješ kafe pochval, že je to výborný. Nejlepší kafe co sem kdy pil. Nebo nejlepší zákusky a že příště zajdeš znovu. Zamysli si nad hláškami a dialogy. U dialogů propracuj pohyby pusy. Namluv vše v Eleven labs za ženský i mužský hlas.",
+  "prislo": "2026-12-30T09:10:56.207Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T18:16:03Z",
+  "kroky": [
+   {
+    "t": "Objednávání a zákusky",
+    "s": "ceka"
+   },
+   {
+    "t": "Napsat a nahrát dialogy",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
