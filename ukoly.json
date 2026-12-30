@@ -4363,5 +4363,28 @@
   "nejiste": "",
   "zacatek": "2026-12-30T19:25:33Z",
   "hotovo": "2026-12-30T19:25:58Z"
+ },
+ {
+  "nazev": "Sisyfos bez plotů",
+  "komentar": "Tady nemají být ty ploty, odstraň je a přepracuj okolí podle skutečnosti.",
+  "prislo": "2026-12-30T18:41:34.007Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T19:26:53Z",
+  "kroky": [
+   {
+    "t": "Odebrat ploty",
+    "s": "ceka"
+   },
+   {
+    "t": "Upravit okolí",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
