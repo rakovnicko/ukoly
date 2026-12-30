@@ -4409,5 +4409,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Domky v Trávnické ulici u potoka",
+  "komentar": "Domky v Trávnické ulici posuň blíž k té cestě u potoka - ty malé zahrádky přesuň až k plotu Sokolovny, budou tedy od domků oddělené. Současně zkus upravit podobu té řady domků podle archivní fotografie ( foceno z východní strany )",
+  "prislo": "2026-12-30T15:01:04.434Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T19:26:56Z",
+  "kroky": [
+   {
+    "t": "Posunout domky a zahrádky",
+    "s": "ceka"
+   },
+   {
+    "t": "Podoba podle archivní fotky",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
