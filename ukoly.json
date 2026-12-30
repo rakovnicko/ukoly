@@ -4177,7 +4177,7 @@
   "komentar": "V hospodách, na policii a v obchodech, když postavy mluví dialogy, tak propracuj, ať hýbou pusou, jako když mluví. Zamysli se nad tím, jak toto udělat, aby to dobře vypadalo a naimplementuj to.",
   "prislo": "2026-12-30T08:14:30.536Z",
   "stav": "hotovo",
-  "zmena": "2026-12-30T19:25:33Z",
+  "zmena": "2026-12-30T19:25:58Z",
   "kroky": [
    {
     "t": "Vymyslet pohyb pusy",
@@ -4192,17 +4192,17 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
+  "vysledek": "Postavě se při řeči otevírá čelist a rty podle hlasitosti právě přehrávané nahrávky, vidět jsou i zuby. K tomu gestikuluje a hýbe hlavou. Platí to pro obsluhu, hosty u nejbližšího stolu i tvou postavu. S vypnutým zvukem se pusa hýbe podle délky textu. U pultů je kamera blíž.",
+  "nejiste": "Pusa sleduje hlasitost, ne jednotlivé hlásky.",
   "zacatek": "2026-12-30T19:25:33Z",
-  "hotovo": "2026-12-30T19:25:33Z"
+  "hotovo": "2026-12-30T19:25:58Z"
  },
  {
   "nazev": "Krátké rozhovory s lidmi na ulici",
   "komentar": "Promakej i interakce s lidmi. Ať jsou to jen jednoduché small talky nebo se třeba zeptej na cestu k Pražské bráně či jiným památkám. Řekni jaké je hezké počasí, to máme ale krásný den, jak se máte, atd. Adpovědi od NPCs nahraj různými hlasy z elevenlabs. Ať to přibližně sedí, že ženské NPCs budou mít ženský hlas a mužské mužský. Taky podle věku, když odpovídá starší pán, tak přidej hlas staršího člověka, atd.. Pořádně to promakej, ale ať to není nic složitého, jen malé small talky, které zlepší dojem ze hry. Při mluvení, ať se jim pohybuje pusa a různě gestikulují rukama. Ať to působí dobře.",
   "prislo": "2026-12-30T08:18:58.889Z",
   "stav": "hotovo",
-  "zmena": "2026-12-30T19:25:33Z",
+  "zmena": "2026-12-30T19:25:58Z",
   "kroky": [
    {
     "t": "Napsat rozhovory",
@@ -4221,17 +4221,17 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
+  "vysledek": "K lidem na ulici se dá přijít a dát se s nimi do řeči: počasí, jak se mají, cesta k Pražské bráně, Vysoké bráně, kostelu nebo do kavárny. Ukážou skutečný směr a řeknou vzdálenost. Hlasů je šest podle pohlaví a věku. Večer a v dešti se nabídka mění.",
+  "nejiste": "Věk se pozná jen podle šedivých vlasů. Odpovědi jsou vymyšlené.",
   "zacatek": "2026-12-30T19:25:33Z",
-  "hotovo": "2026-12-30T19:25:33Z"
+  "hotovo": "2026-12-30T19:25:58Z"
  },
  {
   "nazev": "Rohová hradba s věžičkou u muzea",
   "komentar": "Tady v rohu před budovou ta rohová hradba s tou věžičkou být nemá. Oba ty dva rohové domy ( dřív ten se dvěma štíty a pak dnešní muzeum ) byly součástí rohu opevnění ( proto jsou tam dodnes zachované ty části kamenných opěráků )",
   "prislo": "2026-12-30T08:20:58.342Z",
   "stav": "hotovo",
-  "zmena": "2026-12-30T19:25:33Z",
+  "zmena": "2026-12-30T19:25:58Z",
   "kroky": [
    {
     "t": "Upravit roh opevnění",
@@ -4242,17 +4242,17 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Rohová zeď s věžičkou je pryč. Nároží opevnění tvoří oba rohové domy.",
   "nejiste": "",
   "zacatek": "2026-12-30T19:25:33Z",
-  "hotovo": "2026-12-30T19:25:33Z"
+  "hotovo": "2026-12-30T19:25:58Z"
  },
  {
   "nazev": "Tři záložky pryč z herního režimu",
   "komentar": "Tato připomínka se netýká místa, ale mám zadání. první tři záložky - Celé město, Rakovnicko a Náměstí v herním režimu nefungují a ani nedávají smysl. Odeber je.",
   "prislo": "2026-12-30T08:21:36.123Z",
   "stav": "hotovo",
-  "zmena": "2026-12-30T19:25:33Z",
+  "zmena": "2026-12-30T19:25:58Z",
   "kroky": [
    {
     "t": "Odebrat záložky",
@@ -4263,17 +4263,17 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "V herním režimu jsou první tři záložky schované. Na mapě zůstaly.",
   "nejiste": "",
   "zacatek": "2026-12-30T19:25:33Z",
-  "hotovo": "2026-12-30T19:25:33Z"
+  "hotovo": "2026-12-30T19:25:58Z"
  },
  {
   "nazev": "Schody u knihovny v úrovni ulice",
   "komentar": "Tady vidím, že ty schody a dveře nejsou v úrovni ulice. Každé schody musí končit na úrovni ulice. Přepracuj to.",
   "prislo": "2026-12-30T09:06:29.131Z",
   "stav": "hotovo",
-  "zmena": "2026-12-30T19:25:33Z",
+  "zmena": "2026-12-30T19:25:58Z",
   "kroky": [
    {
     "t": "Srovnat schody a dveře s ulicí",
@@ -4284,17 +4284,17 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Schody i dveře knihovny jsou v úrovni ulice a dá se k nim dojít.",
   "nejiste": "",
   "zacatek": "2026-12-30T19:25:33Z",
-  "hotovo": "2026-12-30T19:25:33Z"
+  "hotovo": "2026-12-30T19:25:58Z"
  },
  {
   "nazev": "Vchod a prosklená budova nové knihovny",
   "komentar": "Tady taky - u nové knihovny je špatně zpracovaný vchod - více si vyhraj s novou budovou knihovny - Je celá prosklená, tak ať to působí dobře.",
   "prislo": "2026-12-30T09:07:23.263Z",
   "stav": "hotovo",
-  "zmena": "2026-12-30T19:25:33Z",
+  "zmena": "2026-12-30T19:25:58Z",
   "kroky": [
    {
     "t": "Dohledat fotky",
@@ -4309,17 +4309,17 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
+  "vysledek": "Vstup knihovny je celoskleněný, vevnitř jsou vidět regály, pult a křesla. Sklem se nedá projít.",
+  "nejiste": "Vnitřek je domyšlený, výšky jsou odhad podle fotek.",
   "zacatek": "2026-12-30T19:25:33Z",
-  "hotovo": "2026-12-30T19:25:33Z"
+  "hotovo": "2026-12-30T19:25:58Z"
  },
  {
   "nazev": "My café: káva, zákusky a pochvala",
   "komentar": "V kavárně My café lépe propracuj mechanismus objednávání kafe. A přidej i objednávání zákusků. Po tom, co ho dojíš, nebo dopiješ kafe pochval, že je to výborný. Nejlepší kafe co sem kdy pil. Nebo nejlepší zákusky a že příště zajdeš znovu. Zamysli si nad hláškami a dialogy. U dialogů propracuj pohyby pusy. Namluv vše v Eleven labs za ženský i mužský hlas.",
   "prislo": "2026-12-30T09:10:56.207Z",
   "stav": "hotovo",
-  "zmena": "2026-12-30T19:25:33Z",
+  "zmena": "2026-12-30T19:25:58Z",
   "kroky": [
    {
     "t": "Objednávání a zákusky",
@@ -4334,17 +4334,17 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
+  "vysledek": "U pultu si vybereš ze čtyř káv a tří zákusků, nebo si necháš poradit. Obsluha to donese ke stolu, doušky a sousta se střídají a na konci postava pochválí kafe i zákusek. Všechno je namluvené mužským i ženským hlasem.",
+  "nejiste": "Zákusky a hlášky jsou vymyšlené, neodpovídají skutečné nabídce kavárny.",
   "zacatek": "2026-12-30T19:25:33Z",
-  "hotovo": "2026-12-30T19:25:33Z"
+  "hotovo": "2026-12-30T19:25:58Z"
  },
  {
   "nazev": "Lidé se nezasekávají o předměty a domy",
   "komentar": "Tady se NPCčko zaseklo v koši. Propracuj to, ať jsou pohyby NPCs přirozené a nenaráží do budov a nezasekávají se v nich. Zapracuj na tom.",
   "prislo": "2026-12-30T09:11:37.855Z",
   "stav": "hotovo",
-  "zmena": "2026-12-30T19:25:33Z",
+  "zmena": "2026-12-30T19:25:58Z",
   "kroky": [
    {
     "t": "Najít místa, kde se zasekávají",
@@ -4359,9 +4359,9 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Lidé se dívají dopředu a překážkám, stojanům i sobě navzájem se vyhnou. Když se někdo přesto zastaví na místě, najde si jinou cestu. Ke kontejnerům u náměstí už nechodí.",
   "nejiste": "",
   "zacatek": "2026-12-30T19:25:33Z",
-  "hotovo": "2026-12-30T19:25:33Z"
+  "hotovo": "2026-12-30T19:25:58Z"
  }
 ]
