@@ -4111,5 +4111,28 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Skok do dálky ve skateparku",
+  "komentar": "Tady chci mít možnost se odrazit a skočit do písku. Podle přesnosti zmáčknutí klávesy u prkna se určí doskočená vzdálenost. Nějak si s tím pohraj, ať to funguje hezky.",
+  "prislo": "2026-12-30T06:43:00.952Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T06:58:58Z",
+  "kroky": [
+   {
+    "t": "Rozběh a odraz u prkna",
+    "s": "ceka"
+   },
+   {
+    "t": "Měření skoku",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet na mobilu",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
