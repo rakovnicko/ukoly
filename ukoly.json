@@ -4194,5 +4194,32 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Krátké rozhovory s lidmi na ulici",
+  "komentar": "Promakej i interakce s lidmi. Ať jsou to jen jednoduché small talky nebo se třeba zeptej na cestu k Pražské bráně či jiným památkám. Řekni jaké je hezké počasí, to máme ale krásný den, jak se máte, atd. Adpovědi od NPCs nahraj různými hlasy z elevenlabs. Ať to přibližně sedí, že ženské NPCs budou mít ženský hlas a mužské mužský. Taky podle věku, když odpovídá starší pán, tak přidej hlas staršího člověka, atd.. Pořádně to promakej, ale ať to není nic složitého, jen malé small talky, které zlepší dojem ze hry. Při mluvení, ať se jim pohybuje pusa a různě gestikulují rukama. Ať to působí dobře.",
+  "prislo": "2026-12-30T08:18:58.889Z",
+  "stav": "novy",
+  "zmena": "2026-12-30T18:15:28Z",
+  "kroky": [
+   {
+    "t": "Napsat rozhovory",
+    "s": "ceka"
+   },
+   {
+    "t": "Nahrát hlasy podle pohlaví a věku",
+    "s": "ceka"
+   },
+   {
+    "t": "Pohyb pusy a gesta",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet a aktualizovat",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
