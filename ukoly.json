@@ -5375,7 +5375,7 @@
   "komentar": "Tady v této době nemohla být takováto optika. Budovu lépe propracuj, ať vypadá jako z dané doby, zapracuj na detailech a nepoužívej texturu, která je na street view. Budovu dolaď ve všech dobách. Soustřeď se na detaily.",
   "prislo": "2026-12-31T07:19:01.470Z",
   "stav": "hotovo",
-  "zmena": "2026-12-31T09:43:52Z",
+  "zmena": "2026-12-31T09:44:05Z",
   "kroky": [
    {
     "t": "Bez optiky v 19. století",
@@ -5390,9 +5390,9 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "Čp. 54 je vymodelovaný v pěti dobách: krám se smíšeným zbožím, koloniál, galanterie a dnešní optika.",
+  "vysledek": "Čp. 54 je vymodelovaný ve čtyřech dobách: krám se smíšeným zbožím, koloniál, galanterie a dnešní optika.",
   "nejiste": "Nápisy obchodů před rokem 1990 jsou domyšlené.",
   "zacatek": "2026-12-31T09:43:52Z",
-  "hotovo": "2026-12-31T09:43:52Z"
+  "hotovo": "2026-12-31T09:44:05Z"
  }
 ]
