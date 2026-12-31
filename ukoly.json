@@ -5436,5 +5436,143 @@
   ],
   "vysledek": "",
   "nejiste": ""
+ },
+ {
+  "nazev": "Povodeň 1872: dialogy a lidé",
+  "komentar": "Tady se dialogy překrývají - viz screenshot. A NPCčka se chovají něja divně a problikávají. Je tam trochu panika, ale postavy se musí chovat přirozeně a neblikat.",
+  "prislo": "2026-12-31T10:21:33Z",
+  "stav": "novy",
+  "zmena": "2026-12-31T11:34:16Z",
+  "kroky": [
+   {
+    "t": "Rozložit dialogy, ať se nepřekrývají",
+    "s": "ceka"
+   },
+   {
+    "t": "Opravit problikávání lidí",
+    "s": "ceka"
+   },
+   {
+    "t": "Přirozený pohyb v panice",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Zrušit ovládání myší",
+  "komentar": "Možnost ovládat myší dej pryč.",
+  "prislo": "2026-12-31T10:51:42Z",
+  "stav": "novy",
+  "zmena": "2026-12-31T11:34:16Z",
+  "kroky": [
+   {
+    "t": "Najít volbu myši",
+    "s": "ceka"
+   },
+   {
+    "t": "Odebrat ji",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Dvě nenásilné výzvy při hraní",
+  "komentar": "Možnost po čase hraní - Baví vás poznávat starý rakovník? Ještě uprav, ať je to nenásilné a ať zdůrazníš i výhody. Že budeš dostávat newslettery ze hry a můžeš přispívat podněty ke hře a k místům. Použij na to humanizer. A ať to působí nenásilně. A taky zde bude možnost sdílet na sociálních sítích a podpořit projekt. To už jsme probírali v jiné session, dohledej si to. A nebo ty výzvy nech 2 - jedna bude dříve s tím e-mailem a druhá bude s tou podporou. Ať to logicky dává smysl.",
+  "prislo": "2026-12-31T10:56:10Z",
+  "stav": "novy",
+  "zmena": "2026-12-31T11:34:16Z",
+  "kroky": [
+   {
+    "t": "Dohledat dřívější domluvu",
+    "s": "ceka"
+   },
+   {
+    "t": "První výzva: e-mail a výhody novinek",
+    "s": "ceka"
+   },
+   {
+    "t": "Druhá výzva: podpora a sdílení",
+    "s": "ceka"
+   },
+   {
+    "t": "Texty zlidštit",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Dům osvěty podrobně",
+  "komentar": "Dům osvěty je potřeba přepracovat. Zaměř se na detaily a ať okna nevykukují ze země. Zaměř se i na vstup do domu osvěty.",
+  "prislo": "2026-12-31T10:59:46Z",
+  "stav": "novy",
+  "zmena": "2026-12-31T11:34:16Z",
+  "kroky": [
+   {
+    "t": "Dohledat podobu",
+    "s": "ceka"
+   },
+   {
+    "t": "Okna a vstup",
+    "s": "ceka"
+   },
+   {
+    "t": "Přemodelovat dům",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Coop: nová fasáda a provoz 24/7",
+  "komentar": "Coop má teď nově jinou fasádu - myslím, že šedo modrou. Dohledej na internetu, jestli najdeš fotku nové prodejny. A nově je prodejna 24/7 otevřená. Ještě na tomhle zapracuj.",
+  "prislo": "2026-12-31T11:01:08Z",
+  "stav": "novy",
+  "zmena": "2026-12-31T11:34:16Z",
+  "kroky": [
+   {
+    "t": "Dohledat fotku prodejny",
+    "s": "ceka"
+   },
+   {
+    "t": "Upravit fasádu",
+    "s": "ceka"
+   },
+   {
+    "t": "Doplnit provoz 24/7",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Tři věžáky u čp. 1804",
+  "komentar": "Tenhle věžák má být modrý. V této oblasti jsou 3 takové věžáky. Podívej se na internet jak vypadají a všechny 3 vymodeluj i s detaily.",
+  "prislo": "2026-12-31T11:02:04Z",
+  "stav": "novy",
+  "zmena": "2026-12-31T11:34:16Z",
+  "kroky": [
+   {
+    "t": "Dohledat podobu",
+    "s": "ceka"
+   },
+   {
+    "t": "Vymodelovat všechny tři",
+    "s": "ceka"
+   },
+   {
+    "t": "Barvy a detaily",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
