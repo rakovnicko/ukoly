@@ -5394,5 +5394,47 @@
   "nejiste": "Nápisy obchodů před rokem 1990 jsou domyšlené.",
   "zacatek": "2026-12-31T09:43:52Z",
   "hotovo": "2026-12-31T09:44:05Z"
+ },
+ {
+  "nazev": "Zvonice podle fotografií",
+  "komentar": "Uprav podobu zvonice podle fotografií, aby víc odpovídala současnému stavu i v detailech. Tak vypadá od poslední rekonstrukce někdy v 70. letech 20. století.",
+  "prislo": "2026-12-31T08:39:26Z",
+  "stav": "novy",
+  "zmena": "2026-12-31T09:46:46Z",
+  "kroky": [
+   {
+    "t": "Porovnat s fotkami",
+    "s": "ceka"
+   },
+   {
+    "t": "Upravit zvonici",
+    "s": "ceka"
+   },
+   {
+    "t": "Podoba před rekonstrukcí",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Branka v opevnění kostela",
+  "komentar": "Branku v opevnění kostela je potřeba přemístit na východní část hradby, blíž k Pražské bráně. Na současném místě nebyla.",
+  "prislo": "2026-12-31T09:09:49Z",
+  "stav": "novy",
+  "zmena": "2026-12-31T09:46:46Z",
+  "kroky": [
+   {
+    "t": "Najít místo podle obrázku",
+    "s": "ceka"
+   },
+   {
+    "t": "Přesunout branku",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
  }
 ]
