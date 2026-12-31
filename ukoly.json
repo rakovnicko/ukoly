@@ -5696,7 +5696,7 @@
   "komentar": "Na tabuli v uličce mají být informace o Židovské čtvrti.",
   "prislo": "2026-12-31T12:02:02Z",
   "stav": "hotovo",
-  "zmena": "2026-12-31T15:09:53Z",
+  "zmena": "2026-12-31T16:19:35Z",
   "kroky": [
    {
     "t": "Dohledat fakta",
@@ -5711,10 +5711,10 @@
     "s": "hotovo"
    }
   ],
-  "vysledek": "Tabule o židovském ghettu stojí v uličce, jde přečíst zblízka i poslechnout.",
-  "nejiste": "Přesné znění přišlo na fotkách až potom, doplní se v další aktualizaci.",
+  "vysledek": "Tabule Ghetto stojí na skutečném místě u parčíku a má celý přesný text podle fotek, plánek domů I až VII a vlastní kresby. Jde přečíst zblízka, v kartě i poslechnout.",
+  "nejiste": "Historické snímky z tabule jsou nahrazené vlastními kresbami, protože patří muzeu.",
   "zacatek": "2026-12-31T12:37:04Z",
-  "hotovo": "2026-12-31T15:09:53Z"
+  "hotovo": "2026-12-31T16:19:35Z"
  },
  {
   "nazev": "Mise 1989 začíná u spadlého koně",
