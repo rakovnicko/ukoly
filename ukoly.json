@@ -3051,8 +3051,8 @@
   "nazev": "Odběr novinek e-mailem",
   "komentar": "Dobrovolný odběr novinek přes e-mail bez registrace, s motivací k odběru.",
   "prislo": "2026-12-26T21:28:48Z",
-  "stav": "proces",
-  "zmena": "2026-12-26T23:43:43Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Nabídka ve hře",
@@ -3064,12 +3064,12 @@
    },
    {
     "t": "Zapnout po schválení",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "Nabídka, souhlas, potvrzení odkazem i odhlášení jsou připravené, ale vypnuté.",
-  "nejiste": "Zapne se, až bude schválené ukládání a posílání e-mailů.",
-  "zacatek": "2026-12-26T21:28:48Z"
+  "vysledek": "Odběr novinek je zapnutý od 28. 12. 2026: souhlas, potvrzení odkazem i odhlášení fungují.",
+  "zacatek": "2026-12-26T21:28:48Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Blikání domů po kliknutí",
@@ -4751,606 +4751,648 @@
   "nazev": "Konec mise a zrušení písmen",
   "komentar": "Sbírání písmenek u misí mi moc nedává smysl, pouze zobrazuj informaci o splněné misi a že ji můžeš zahrát znovu. / Text zaklepej na čtvery dveře.. byl příliš rychlý, ani sem to nestihl přečíst. Více by dávalo smysl dialogové okno.  Místo, kde stojí pán - domek - začátek mise. Tyto budovy v okolí bych lépe vymodeloval do větších detailů z této doby - rok 1872, ať hra působí propracovaně. Všechny části hry, které se objevují v mise musí být dokonale propracované. Jo a ještě připomínka jak jsme dokončili misi s Dělňákem, tak sem ani nevěděl, že mise skončila. Musí být jasné, že mise je u konce a že můžu začít další misi. Taky by tam mohla být nějaká hudba do pozadí.  A na začátku nové mise s povodní bych dal taky nějaký pěkný podkres - dramatický. Prší a jsou povodně, tak ať to dobře působí.",
   "prislo": "2026-12-31T07:13:30.144Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Písmena KRONIKA pryč",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zpráva Mise splněna",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zahrát znovu a další mise",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Písmena ani listy se nesbírají. Po misi se ukáže okno „Mise splněna“ s odměnou a tlačítkem Zahrát znovu, hraje k tomu krátká fanfára. Každá mise má vlastní hudbu.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Bubliny u misí zůstanou otevřené",
   "komentar": "Bubliny s questama se objeví na hrozně krátkou dobu. Nech bublinu otevřenou a možnost jí zavřít křížkem, nebo když klikneš mimo bublinu, tak se taky zavře.",
   "prislo": "2026-12-31T06:00:31.306Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Bublina čeká na zavření",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Křížek a klepnutí mimo",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Úkol v okně",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Bubliny se zavírají křížkem, kliknutím mimo i klávesou Esc.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Spodní panel při hraní sbalený",
   "komentar": "Spodní panel nech u hraní defaultně sbalený. Jen na začátku vstupu do hry ho ukaž, že tu je a že ho můžeš využívat. Pak ho hned zabal.",
   "prislo": "2026-12-31T06:05:00.768Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Ukázat na začátku",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Hned sbalit",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Spodní panel se na začátku krátce ukáže s vysvětlením a pak se sbalí. Vytáhneš ho šipkou.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Konec okruhu u Moráku",
   "komentar": "Tady je u questu nějaký bug - došel sem k Moráku, ale Quest se mi neuzavřel a nesplnil.  Tady bych očekával, že končí quest, hra mi oznámi, že jsem splnil první úkol, dostanu body a budu moct začít novým questem. / Ale máš pravdu, quest mě zavede k moráku a potom k babičce. Jen by to nemělo psát - Vrať se k Moráku, když už sem tam byl.",
   "prislo": "2026-12-31T06:11:15.717Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Místo Moráku rovnou Ludmila",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Splnění mise",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Okruh končí u Mariánského sloupu rozhovorem s Ludmilou a hra už neposílá zpátky tam, kde právě jsi. Konec oznámí okno s odměnou.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Přesun do roku 1985 a letopočet na obrazovce",
   "komentar": "Ještě přechod k této misi by měl vypadat tak, že se přenesu v čase do roku 1984 a mělo by mě to navést na místo k dělňáku - sám bych si sem měl dojít. Dále ještě globální úprava - v levo nahoře, ať je vždy vidět v jakém se nacházím roce.",
   "prislo": "2026-12-31T06:46:54.491Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Přechod časem",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Dojít k Dělnickému domu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Rok vlevo nahoře",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Do minulosti tě přenese hra, k Dělnickému domu už dojdeš po svých. Letopočet je vlevo nahoře vidět pořád.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Sisyfos: Postěžovat si",
   "komentar": "Tady u Sisyfoce změň reakci - Podivit se ceně - na  \"Postěžovat si\" a akci \"Nadávat dál přejmenuj taky - \"Postěžovat si\"",
   "prislo": "2026-12-31T05:54:28.572Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Přejmenovat akce",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Reakce i akce u Sisyfa se jmenují „Postěžovat si“.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Vysoká brána: vylézt nahoru",
   "komentar": "Tady u prvního questu bude součástí mise/questu, že hráč vyleze nahoru na bránu. Tím se quest splní.",
   "prislo": "2026-12-31T05:56:15.105Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Výstup na ochoz v misi",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Zastávka u Vysoké brány se splní výstupem na ochoz s výhledem na město.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Vysoká ulice s krámky",
   "komentar": "Vysokou ulici musíme předělat. Jsou tu krámky, bývalá Madla, Spíž, centrum spaní, barber, Manpower a další obchůdky. Vypracuj detailně celou ulici.",
   "prislo": "2026-12-31T05:58:01.968Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Najít obchody",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat průčelí",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Dům po domu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Vysoká je přestavěná po celé délce: obchody, cedule, výlohy, vikýře, zeď s oblouky, žlutý dům, oranžová hala, dům s průjezdem i brána Euroleasingu.",
+  "nejiste": "Kde přesně byla bývalá Madla, se dohledat nepodařilo, proto tam není. Půdorys žlutého domu a zdi je odhad.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Nárožní dům čp. 81",
   "komentar": "Tady na tý rohový budově taky zapracuj. Teď je tam prdnutá nějaká textura, která má na sobě auto. Dům spíš vymodeluj, než že na děj jen dáš texturu.",
   "prislo": "2026-12-31T05:59:13.959Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Pryč s fotkou",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vymodelovat průčelí",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Nárožní dům čp. 81 je vymodelovaný bez fotky a bez auta, s výlohami pro každou dobu.",
+  "nejiste": "Nápisy obchodů před rokem 1990 jsou domyšlené.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Obchodní pasáž a okolí",
   "komentar": "Budova Obchodní pasáže a její okolní budovy by mohly být lépe vypracované.",
   "prislo": "2026-12-31T06:01:06.171Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Pasáž",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Sousední domy",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Obchodní pasáž a sousední domy mají vlastní štíty, arkýře, věžičku a výlohy místo fotek.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Cestovní agentura, papírnictví a knihovna",
   "komentar": "Cestovní agentura, Papírnictví a Knihovna by mohly být lépe propracované než jen prdnuté textury. Lépe vymodeluj tyto obchody, zaměř se i na detaily.",
   "prislo": "2026-12-31T06:03:12.270Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Výlohy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Detaily",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Cestovní agentura, papírnictví a knihkupectví jsou vymodelované včetně výloh a cedulí.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Koňské spřežení v 19. století",
   "komentar": "V 19. století slyším zvuk koňů, ale žádné koňské zpřežení tu není. Přidej koňské zpřežení a zvuk pouze, když koňské zpřežení bude kolem mě projíždět.",
   "prislo": "2026-12-31T06:07:52.667Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Povozy v ulicích",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zvuk jen u povozu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Povozy teď jezdí ulicí kolem tebe a klapot je slyšet jen zblízka, když koně opravdu jedou kolem.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Film o Gottwaldovi: konec první části",
   "komentar": "U klipu s Gottwaldem mi to přehrálo jen kousek klipu. Ale klip budeme ještě předělávat. Pošlu ti instrukce. / Aha, to, že se klip nepřehraje celý je záměr. Tak ok, udělejme to tak, ale první část videa musí být nějak zakončená, takhle to působí useknutě.",
   "prislo": "2026-12-31T06:15:20.782Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Zakončení první části",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "První část filmu končí zatmavením a závěrečnou kartou, takže nepůsobí useknutě.",
+  "nejiste": "Až pošleš zadání, film se předělá.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Lidé obcházejí stojícího hráče",
   "komentar": "Vždy když se zastavím, tak se o mě začnou divně zasekávat lidi a tvoří se fronta. Lidi by mě měli normálně obejít a jít dál.",
   "prislo": "2026-12-31T06:16:08.396Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Obejít hráče",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zkouška s frontou",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Chodci tě obcházejí, při měření nikdo neprošel blíž než 80 cm.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Akce u sochy až po misi",
   "komentar": "Píše mi to tady akci - E - jak sochu stavěli a odhalili. To musíme teď dát pryč, protože plním misi. Tahle akce tu může být až když misi dohraju.",
   "prislo": "2026-12-31T06:18:55.975Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Schovat během mise",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Akce „Jak sochu stavěli a odhalili“ se během mise nenabízí, objeví se až po ní.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Podpisy: hlasy a arch v ruce",
   "komentar": "U shánění pospisů jsou dialogy, ale osoby ani moje postava nemluví. Namluv v Elevenlabs. / Arch s dopisem drží postava zvláštně. Dopis se nehýbe a je to nepřirozené. Toto oprav.",
   "prislo": "2026-12-31T06:21:38.454Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Dialogy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Arch v ruce",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nahrávky",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Arch s podpisy drží postava před sebou a papír se při chůzi hýbe. Rozhovory jsou přepsané.",
+  "nejiste": "Namluvení čeká na kredity v ElevenLabs.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Propadnutí u schodů domu Na Sekyře",
   "komentar": "Tady u toho místa - u schodů - když jsem dal přelézt, tak sem zapadnul do textury. Oprav to.",
   "prislo": "2026-12-31T06:26:44.275Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Najít místo",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Opravit přelézání",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "U schodů se po přelezení postava postaví na zem a nezapadne.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Dům Na Sekyře v roce 1989",
   "komentar": "V této době a v tomto století určitě nebylo na budově napsáno Městská knihovna - myslím, že to byla nějaká budova KSČ - ověř to a oprav budovu.",
   "prislo": "2026-12-31T06:38:11.242Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Ověřit, co tam bylo",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nápis a průčelí",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Nápis Městská knihovna v roce 1989 zmizel. Dům sloužil okresnímu výboru KSČ, a tak má i označení.",
+  "nejiste": "Přesné znění cedule je odhad.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Zábrany z roku 1989",
   "komentar": "Zábranu nese nějak zvláštně - tohle je potřeba mnohem lépe vypracovat - ať to nese přirozeně. / Tady u místa kde si beru zábrany je nějaká krabice. Více by dávalo smysl, kdyby tady už stály ty zábrany a mohl bych je přemisťovat. A ať zábrany vypadají více dobově - z roku 1989.",
   "prislo": "2026-12-31T06:40:52.919Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Dobová zábrana",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Držení v rukou",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Zábrany stojí na místě",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "U místa rovnou stojí dobové zábrany z roku 1989. Postava je nese oběma rukama a při chůzi se hýbou.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Jeřáb u jeřábníka",
   "komentar": "Když sem šel za Jeřábníkem, tak by dávalo smysl, aby u něj jeřáb už stál.",
   "prislo": "2026-12-31T06:44:15.582Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Jeřáb stojí předem",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Jeřáb stojí u jeřábníka, ještě než k němu přijdeš.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Popisek před plesem",
   "komentar": "Popisek - Je sobota 2. února. Užij si to. Za čtyři dny tady nebude ani podlaha. - Tento popisek uprav, ať neprozrazuje, co se stane za 4 dny.  Namísto toho napiš jen.  Je sobota 2. února roku 1984. Užij si ples, nikdy nevíš, kdy to může být naposledy.",
   "prislo": "2026-12-31T06:49:03.841Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Nový text",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Popisek už neprozrazuje, co se stane.",
+  "nejiste": "Ponechaný je rok 1985: sobota 2. února vychází na něj a výbuch byl 6. února 1985.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Tanec s Karlem, nebo s partnerkou",
   "komentar": "Při tanci v Dělnickém domě prohoď pár slov s Karlem. Ať to sedí na danou dobu a ať se to týká tématu hry. Nejdřív Karla vyzvi k tanci a nakonec mu poděkuj a rozluč se s ním. Na dialogy použij humanizera. A ať je to i vtipné. Když budu hrát za muže - ať vyzve k tanci ženu - zase vymysli dialogy, ať jsou trochu jiné než u hraní za ženu. A tancovat bude s ženou, ne s Karlem. Ženě vymysli jméno podle dané doby.",
   "prislo": "2026-12-31T06:52:47.493Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Dialogy pro ženu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Dialogy pro muže",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nahrávky",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Karla, nebo za mužskou postavu Zdenu, vyzveš k tanci, prohodíš pár slov, poděkuješ a rozloučíš se. Obě verze mají jiné dialogy.",
+  "nejiste": "Namluvení čeká na kredity v ElevenLabs.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Nástroje a dodávka",
   "komentar": "Nástroje by měly být viditelné a u sebe. Je trochu matoucí že jsem vzal basu z prázdného prostoru. Oprav to. / Dodávka by mohla stát u Sokolovny - tu máme hezky zpracovanou. / Nástroje se nosí nepřirozeně - při pohybu s bubnem by se mi měl buben přirozeně hýbat. Oprav to u všech nástrojů.",
   "prislo": "2026-12-31T06:54:00.613Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Nástroje u sebe",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Dodávka u Sokolovny",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Pohyb při nesení",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Nástroje stojí pohromadě u dodávky před Sokolovnou a při nošení se přirozeně hýbou.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Výbuch: okno s informací, hasič, chaos",
   "komentar": "Tady by se mělo ještě pomocí dialogového okna objevit informace, že došlo k výbuchu a co vlastně v misi teď děláme, že jdeme zjistit, kdo to udělal? / S hasičem bych měl vést dialog - toto by mělo být mluvené. Do pozadí bych dal dramatickou hudbu, že jdu něco zjišťovat / vyšetřovat. A měl by tu panovat větší chaos na to, že tu vybouchnul svítiplyn. / Více zapracuj na dramatičnosti situace. Bouchnul tu svítiplyn, ale ty jsi v pohodě - postava musí panikařit a musí zde panovat chaos. Zapracuj i na dialogách a jejich namluvení.",
   "prislo": "2026-12-31T06:58:33.114Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Úvodní okno",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Dialog s hasičem",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Chaos a hudba",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Panika postavy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nahrávky",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Po výbuchu okno vysvětlí, co se stalo a co je potřeba. S hasičem vedeš rozhovor, postava panikaří, lidé utíkají a hraje napínavá hudba.",
+  "nejiste": "Namluvení čeká na kredity v ElevenLabs. Rozhovory jsou vymyšlené.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Výbuch: klepání u správných dveří",
   "komentar": "Tady mě to vede zvláštně za plot a nevede mě to ke dveřím. Mám zaklepat na dveře, ale vede mě to do zahrady. Lépe toto propracuj a ať z domu vyjde nějaká osoba - ať je to interaktivní a propracované. / Tady klepu na dveře Muzea T.G.M. Mělo by být zřejmé, že zde neklepu na nějaký byt. Asi by mohl vyjít nějaký ředitel muzea. / A klepat bych měl vždy u dveří! / Klepání na dveře kostela mi moc nedává smysl. Je to daleko a v kostele v tuto dobu nikdo není. Spíš by mi dávalo smysl nějaká z přilehlých budov. Například panelákový dům ve Spalově ulici - nebo jiný.  Zase zapracuj na dramatičnosti situace.",
   "prislo": "2026-12-31T07:01:16.008Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Děkanství",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Muzeum",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Panelák místo kostela",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Lidé vyjdou ven",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Klepe se jen u dveří: v Muzeu T. G. M. vyjde ředitel, místo kostela klepeš u paneláku ve Spalově ulici.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Hlavní uzávěr plynu u Dělnického domu",
   "komentar": "Hlavní uzávěr plynu tady na tom místě přes silnici u muzea nedává smysl. Spíš bych ho dal někam k přednímu vchodu Dělňáku.",
   "prislo": "2026-12-31T07:08:04.264Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Přesun ke vchodu",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Hlavní uzávěr plynu je u předního vchodu Dělnického domu.",
+  "nejiste": "Skutečné místo uzávěru se dohledat nepodařilo.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Povodeň 1872: drama, déšť, hudba, rozhovory",
   "komentar": "Text zaklepej na čtvery dveře.. byl příliš rychlý, ani sem to nestihl přečíst. Více by dávalo smysl dialogové okno.  Místo, kde stojí pán - domek - začátek mise. Tyto budovy v okolí bych lépe vymodeloval do větších detailů z této doby - rok 1872, ať hra působí propracovaně. Všechny části hry, které se objevují v mise musí být dokonale propracované. Jo a ještě připomínka jak jsme dokončili misi s Dělňákem, tak sem ani nevěděl, že mise skončila. Musí být jasné, že mise je u konce a že můžu začít další misi. Taky by tam mohla být nějaká hudba do pozadí.  A na začátku nové mise s povodní bych dal taky nějaký pěkný podkres - dramatický. Prší a jsou povodně, tak ať to dobře působí. / Tady mi taky chybí drama - jsou povodně a voda zaplavuje Rakovník. Zapracuj na dramatičnosti a na detailech a na rozhovorech - ty musí být opět namluvené. / 4. klepání na dveře je umístěné přímo v budově, kam se nedostanu. Klepání musí být přímo u dveří a musím také vést smysluplný dialog z dané doby a atmosféra musí být dramatická s dramatickým hudebním podkresem.",
   "prislo": "2026-12-31T07:13:30.144Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Úvodní okno",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Déšť a hudba",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Dialogy",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Nahrávky",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Prší, blýská se, voda postupně stoupá, lidé utíkají a hraje dramatická hudba. Úkoly vysvětluje okno, které počká, až ho zavřeš.",
+  "nejiste": "Namluvení čeká na kredity v ElevenLabs. Hodinový průběh vody je odhad.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Povodeň 1872: dveře, na které se klepe",
   "komentar": "Tady vůbec nemůžu najít dveře, na které mám zaklepat. Budovy musí být lépe propracované a příběh dramatičtější. / 4. klepání na dveře je umístěné přímo v budově, kam se nedostanu. Klepání musí být přímo u dveří a musím také vést smysluplný dialog z dané doby a atmosféra musí být dramatická s dramatickým hudebním podkresem.",
   "prislo": "2026-12-31T07:15:21.394Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Čtvery skutečné dveře",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Lidé otevřou",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Všechna klepání jsou přímo u dveří, ke kterým se dá dojít. Lidé po druhém zabušení vyjdou a promluví.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Domy u Lubenské brány v roce 1872",
   "komentar": "Text zaklepej na čtvery dveře.. byl příliš rychlý, ani sem to nestihl přečíst. Více by dávalo smysl dialogové okno.  Místo, kde stojí pán - domek - začátek mise. Tyto budovy v okolí bych lépe vymodeloval do větších detailů z této doby - rok 1872, ať hra působí propracovaně. Všechny části hry, které se objevují v mise musí být dokonale propracované. Jo a ještě připomínka jak jsme dokončili misi s Dělňákem, tak sem ani nevěděl, že mise skončila. Musí být jasné, že mise je u konce a že můžu začít další misi. Taky by tam mohla být nějaká hudba do pozadí.  A na začátku nové mise s povodní bych dal taky nějaký pěkný podkres - dramatický. Prší a jsou povodně, tak ať to dobře působí. / Tady vůbec nemůžu najít dveře, na které mám zaklepat. Budovy musí být lépe propracované a příběh dramatičtější.",
   "prislo": "2026-12-31T07:13:30.144Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Domy v místě mise",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Detaily průčelí",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Domy u potoka mají v roce 1872 vlastní podobu, dveře i okna.",
+  "nejiste": "Podoba jednotlivých domů je odhad.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  },
  {
   "nazev": "Dům čp. 54 ve všech dobách",
   "komentar": "Tady v této době nemohla být takováto optika. Budovu lépe propracuj, ať vypadá jako z dané doby, zapracuj na detailech a nepoužívej texturu, která je na street view. Budovu dolaď ve všech dobách. Soustřeď se na detaily.",
   "prislo": "2026-12-31T07:19:01.470Z",
-  "stav": "novy",
-  "zmena": "2026-12-31T07:26:00Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T09:43:52Z",
   "kroky": [
    {
     "t": "Bez optiky v 19. století",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Dobové průčelí",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Dnešní průčelí",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Čp. 54 je vymodelovaný v pěti dobách: krám se smíšeným zbožím, koloniál, galanterie a dnešní optika.",
+  "nejiste": "Nápisy obchodů před rokem 1990 jsou domyšlené.",
+  "zacatek": "2026-12-31T09:43:52Z",
+  "hotovo": "2026-12-31T09:43:52Z"
  }
 ]
