@@ -5399,8 +5399,8 @@
   "nazev": "Zvonice podle fotografií",
   "komentar": "Uprav podobu zvonice podle fotografií, aby víc odpovídala současnému stavu i v detailech. Tak vypadá od poslední rekonstrukce někdy v 70. letech 20. století.",
   "prislo": "2026-12-31T08:39:26Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Porovnat s fotkami",
@@ -5412,19 +5412,20 @@
    },
    {
     "t": "Podoba před rekonstrukcí",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-31T12:37:04Z"
+  "vysledek": "Zvonice odpovídá fotkám včetně měděné střechy.",
+  "nejiste": "Rok opravy (1975) a jižní dveře jsou odhad.",
+  "zacatek": "2026-12-31T12:37:04Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Branka v opevnění kostela",
   "komentar": "Branku v opevnění kostela je potřeba přemístit na východní část hradby, blíž k Pražské bráně. Na současném místě nebyla.",
   "prislo": "2026-12-31T09:09:49Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Najít místo podle obrázku",
@@ -5432,19 +5433,20 @@
    },
    {
     "t": "Přesunout branku",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-31T12:37:04Z"
+  "vysledek": "Branka v opevnění kostela je na místě podle obrázku a lidé jí chodí.",
+  "nejiste": "Přesné místo branky je odhad podle obrázku.",
+  "zacatek": "2026-12-31T12:37:04Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Povodeň 1872: dialogy a lidé",
   "komentar": "Tady se dialogy překrývají - viz screenshot. A NPCčka se chovají něja divně a problikávají. Je tam trochu panika, ale postavy se musí chovat přirozeně a neblikat.",
   "prislo": "2026-12-31T10:21:33Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Rozložit dialogy, ať se nepřekrývají",
@@ -5456,19 +5458,20 @@
    },
    {
     "t": "Přirozený pohyb v panice",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "V povodňové misi se bubliny nepřekrývají a hlasy na sebe čekají.",
   "nejiste": "",
-  "zacatek": "2026-12-31T13:05:25Z"
+  "zacatek": "2026-12-31T13:05:25Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Zrušit ovládání myší",
   "komentar": "Možnost ovládat myší dej pryč.",
   "prislo": "2026-12-31T10:51:42Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Najít volbu myši",
@@ -5476,19 +5479,20 @@
    },
    {
     "t": "Odebrat ji",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Volba ovládání myší je pryč.",
   "nejiste": "",
-  "zacatek": "2026-12-31T13:05:25Z"
+  "zacatek": "2026-12-31T13:05:25Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Dvě nenásilné výzvy při hraní",
   "komentar": "Možnost po čase hraní - Baví vás poznávat starý rakovník? Ještě uprav, ať je to nenásilné a ať zdůrazníš i výhody. Že budeš dostávat newslettery ze hry a můžeš přispívat podněty ke hře a k místům. Použij na to humanizer. A ať to působí nenásilně. A taky zde bude možnost sdílet na sociálních sítích a podpořit projekt. To už jsme probírali v jiné session, dohledej si to. A nebo ty výzvy nech 2 - jedna bude dříve s tím e-mailem a druhá bude s tou podporou. Ať to logicky dává smysl.",
   "prislo": "2026-12-31T10:56:10Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Dohledat dřívější domluvu",
@@ -5504,19 +5508,20 @@
    },
    {
     "t": "Texty zlidštit",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Během hraní se ukážou dvě krátké výzvy a obě jdou jedním klepnutím zavřít.",
   "nejiste": "",
-  "zacatek": "2026-12-31T13:05:25Z"
+  "zacatek": "2026-12-31T13:05:25Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Dům osvěty podrobně",
   "komentar": "Dům osvěty je potřeba přepracovat. Zaměř se na detaily a ať okna nevykukují ze země. Zaměř se i na vstup do domu osvěty.",
   "prislo": "2026-12-31T10:59:46Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Dohledat podobu",
@@ -5528,19 +5533,20 @@
    },
    {
     "t": "Přemodelovat dům",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-31T13:05:25Z"
+  "vysledek": "Dům osvěty má správná okna, vstup, sál a letní kino vedle.",
+  "nejiste": "Rok přístavby sálu (1935) je odhad.",
+  "zacatek": "2026-12-31T13:05:25Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Coop: nová fasáda a provoz 24/7",
   "komentar": "Coop má teď nově jinou fasádu - myslím, že šedo modrou. Dohledej na internetu, jestli najdeš fotku nové prodejny. A nově je prodejna 24/7 otevřená. Ještě na tomhle zapracuj.",
   "prislo": "2026-12-31T11:01:08Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Dohledat fotku prodejny",
@@ -5552,19 +5558,20 @@
    },
    {
     "t": "Doplnit provoz 24/7",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-31T13:05:25Z"
+  "vysledek": "Coop U Gaiera má novou fasádu, výdejní boxy a nepřetržitý provoz.",
+  "nejiste": "Web družstva píše, že začátek provozu 24/7 se mírně opozdí. Místa boxů jsou odhad.",
+  "zacatek": "2026-12-31T13:05:25Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Tři věžáky u čp. 1804",
   "komentar": "Tenhle věžák má být modrý. V této oblasti jsou 3 takové věžáky. Podívej se na internet jak vypadají a všechny 3 vymodeluj i s detaily.",
   "prislo": "2026-12-31T11:02:04Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Dohledat podobu",
@@ -5576,19 +5583,20 @@
    },
    {
     "t": "Barvy a detaily",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-31T13:05:25Z"
+  "vysledek": "Všechny tři věžáky mají lodžie, barvy, vstupy a karty.",
+  "nejiste": "Barvy ve starších desetiletích jsou odhad.",
+  "zacatek": "2026-12-31T13:05:25Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Modlitba v úvodní misi",
   "komentar": "Když v úvodní misi dojdu ke kostelu, vyzvi mě, ať vejdu dovnitř a pomodlím se. Vtipně a trefně, s namluvenou krátkou modlitbou.",
   "prislo": "2026-12-31T11:57:00Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Napsat modlitbu",
@@ -5600,19 +5608,20 @@
    },
    {
     "t": "Namluvit a vyzkoušet",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-31T12:37:04Z"
+  "vysledek": "V první misi se po příchodu do kostela modlíš. Modlitba má čtyři věty a čte ji hlas postavy, pak se ozve Ludmila.",
+  "nejiste": "Nahrávku jsem kontroloval jen měřením, ne poslechem.",
+  "zacatek": "2026-12-31T12:37:04Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Díra ve Vysoké ulici",
   "komentar": "Ve Vysoké je díra, ve skutečnosti tu stojí budova. Propracuj budovy v téhle ulici.",
   "prislo": "2026-12-31T11:59:43Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Najít předlohu",
@@ -5624,19 +5633,20 @@
    },
    {
     "t": "Dlažba a detaily ulice",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-31T12:37:04Z"
+  "vysledek": "V prázdném místě ve Vysoké stojí opravna, dá se rozkliknout.",
+  "nejiste": "Vnitřek a stáří opravny jsou odhad.",
+  "zacatek": "2026-12-31T12:37:04Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Průchod domem U Samsona",
   "komentar": "Tady ještě musí být průchod dolů k Letnímu kinu a na náměstí.",
   "prislo": "2026-12-31T12:00:14Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Ověřit trasu průchodu",
@@ -5648,19 +5658,20 @@
    },
    {
     "t": "Cesta k letnímu kinu",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Pod domem U Samsona se dá projít z Vysoké do uličky V Brance, funguje i na mobilu.",
   "nejiste": "",
-  "zacatek": "2026-12-31T12:37:04Z"
+  "zacatek": "2026-12-31T12:37:04Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Domky v uličkách pod Vysokou",
   "komentar": "Domky v uličkách kolem čp. 140 jsou zvláštně udělané. Lépe je propracuj.",
   "prislo": "2026-12-31T12:01:14Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Porovnat s dnešními snímky",
@@ -5672,19 +5683,20 @@
    },
    {
     "t": "Dlažba, zdi a ploty",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-31T12:37:04Z"
+  "vysledek": "Domky v uličkách pod Vysokou jsou přestavěné podle dnešních snímků.",
+  "nejiste": "Dvory a roky přestaveb jsou odhad.",
+  "zacatek": "2026-12-31T12:37:04Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Tabule o Židovské čtvrti",
   "komentar": "Na tabuli v uličce mají být informace o Židovské čtvrti.",
   "prislo": "2026-12-31T12:02:02Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Dohledat fakta",
@@ -5696,19 +5708,20 @@
    },
    {
     "t": "Čtení tabule s hlasem",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": "",
-  "zacatek": "2026-12-31T12:37:04Z"
+  "vysledek": "Tabule o židovském ghettu stojí v uličce, jde přečíst zblízka i poslechnout.",
+  "nejiste": "Přesné znění přišlo na fotkách až potom, doplní se v další aktualizaci.",
+  "zacatek": "2026-12-31T12:37:04Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  },
  {
   "nazev": "Mise 1989 začíná u spadlého koně",
   "komentar": "Před misí Socha z roku 1989 mě nech dojít na to místo v současnosti. Dojdu ke spadlému koni a tam mise začne.",
   "prislo": "2026-12-31T12:06:03Z",
-  "stav": "proces",
-  "zmena": "2026-12-31T13:05:25Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T15:09:53Z",
   "kroky": [
    {
     "t": "Přidat cestu v současnosti",
@@ -5720,11 +5733,12 @@
    },
    {
     "t": "Vyzkoušet",
-    "s": "ted"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
+  "vysledek": "Mise z roku 1989 začíná v současnosti u spadlého koně a odtud tě vrátí v čase.",
   "nejiste": "",
-  "zacatek": "2026-12-31T12:37:04Z"
+  "zacatek": "2026-12-31T12:37:04Z",
+  "hotovo": "2026-12-31T15:09:53Z"
  }
 ]
