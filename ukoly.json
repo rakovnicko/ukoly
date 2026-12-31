@@ -5740,5 +5740,331 @@
   "nejiste": "",
   "zacatek": "2026-12-31T12:37:04Z",
   "hotovo": "2026-12-31T15:09:53Z"
+ },
+ {
+  "nazev": "Finanční úřad podle fotek",
+  "komentar": "Finanční úřad stále není dobře vypracovaný - posílal sem ti fotky. Dolaď to.",
+  "prislo": "2026-12-31T18:27:06Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Projít fotky budovy",
+    "s": "hotovo"
+   },
+   {
+    "t": "Přestavět věž, vchod a okna",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet ze všech stran",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Finanční úřad má vyšší věž s tmavým žebrovaným zastřešením, žlutě rámovaná okna, prosklený vchod pod převislým válcem a nápis po oblouku.",
+  "nejiste": "Výšky jsou odečtené z fotek.",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Česká chalupa a její střecha",
+  "komentar": "Česká chalupa má zvláštně napojenou střechu - posílal sem ti její fotky - vypracuj to hezky a s detaily.",
+  "prislo": "2026-12-31T18:27:51Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Projít fotky chalupy",
+    "s": "hotovo"
+   },
+   {
+    "t": "Přestavět střechu a detaily",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Střecha České chalupy je jeden celek s vikýři, přibyla okna s květinami a lucerny. Vzhled se mění i ve starších letech.",
+  "nejiste": "",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Dům čp. 224",
+  "komentar": "Tuto budovu uprav - ať tu není jen nalepená textura. Vyhraj si s detaily budovy.",
+  "prislo": "2026-12-31T18:30:26Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Projít průčelí",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vymodelovat okna, římsy a výklady",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Dům čp. 224 má skutečné průčelí s okny, římsami a výklady místo nalepeného obrázku.",
+  "nejiste": "",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Čp. 18 a další domy na náměstí",
+  "komentar": "Tuhle budovu taky vypracuj více do detailů. Ať to není jen nalepená textura. Pokud je na náměstí ještě nějaká takováto budova, kde je jen nalepená textura a budova není vypracovaná, tak jí vyšperkuj do detaulu.",
+  "prislo": "2026-12-31T18:39:01Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Najít domy s nalepenou texturou",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vymodelovat průčelí",
+    "s": "hotovo"
+   },
+   {
+    "t": "Porovnat s dneškem",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Čp. 18 a dalších sedmnáct domů na náměstí a v okolí má vymodelovaná průčelí.",
+  "nejiste": "Drobné nápisy a barvy se mohou mezitím změnit.",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Klenoty, Hela a Hračky",
+  "komentar": "Klenoty, Hela, Hračky - tyhle budovy se musí líp vypracovat.",
+  "prislo": "2026-12-31T18:39:37Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Projít průčelí",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vymodelovat domy a obchody",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Domy s obchody Klenoty, Hela a Hračky mají vlastní průčelí, výklady a štíty.",
+  "nejiste": "",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "První mise končí rozhovorem s Ludmilou",
+  "komentar": "Příběh první Mise by měl skončit s rozhovorem s Ludmilou.",
+  "prislo": "2026-12-31T18:41:36Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Napsat rozhovor",
+    "s": "hotovo"
+   },
+   {
+    "t": "Namluvit hlasy",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Okruh městem končí rozhovorem s Ludmilou, vybíráš si odpovědi a ona na ně reaguje.",
+  "nejiste": "",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Každá mise má vlastní hudbu",
+  "komentar": "Ať při hraní 2. mise hraje na podkresu jiná hudba, ať se rozliší, že se hraje nová mise. Ke každé misi dej jiný podkres, ať mě to více vtáhne do hry.",
+  "prislo": "2026-12-31T18:42:44Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Složit podkresy",
+    "s": "hotovo"
+   },
+   {
+    "t": "Přiřadit je misím",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Hraje deset různých podkresů podle mise a doby, ve které se odehrává.",
+  "nejiste": "",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Poštovní ulice dům od domu",
+  "komentar": "Tady v Poštovní ulici chybí dům. Lépe vypracuj všechny domy v Poštovní ulici do detailů. Ať to vypadá dobře.",
+  "prislo": "2026-12-31T18:43:33Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Doplnit chybějící dům",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vymodelovat obě strany ulice",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "V Poštovní stojí i chybějící dům a obě strany ulice mají skutečná průčelí, výšky a obchody.",
+  "nejiste": "Dvorní strany domů jsou odhad.",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Auta v plotě u Dělnického domu",
+  "komentar": "Tady u toho plotu jsou auta v textuře. Oprav to.",
+  "prislo": "2026-12-31T19:03:48Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Přesunout auta",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet obě doby",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Auta v roce 1985 už nestojí v plotě ani v sutinách.",
+  "nejiste": "",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Nikdo nechodí po sutinách",
+  "komentar": "Do sutin lidi zapadají do textury. Ať se neprocházejí po sutinách, je to nebezpečné.",
+  "prislo": "2026-12-31T19:13:36Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Vymezit místo výbuchu",
+    "s": "hotovo"
+   },
+   {
+    "t": "Přesměrovat chodce",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Chodci místo výbuchu obcházejí.",
+  "nejiste": "",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Dům U Bílého lva",
+  "komentar": "Tento vchod končí ve vzduchu. A zde sídlí Pizzerie a burger Ellas. Je tu i malý průchod. Podívej se na web na tuto budovu a přepracuj jí do detailu.",
+  "prislo": "2026-12-31T19:17:42Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Projít fotky domu",
+    "s": "hotovo"
+   },
+   {
+    "t": "Přestavět průčelí a průchod",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Vchod stojí na zemi, vedle něj je tabule podniku Ella’s a průchodem se dá projít do dvora.",
+  "nejiste": "Podoba dvora je odhad.",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Méně chodců a aut",
+  "komentar": "Celkově po mapě chodí až moc NPC a jezdí moc aut. NPC uber o 25% a auta a další dopravní prostředky tak o 10%",
+  "prislo": "2026-12-31T19:19:02Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Ubrat chodce o 25 %",
+    "s": "hotovo"
+   },
+   {
+    "t": "Ubrat dopravu o 10 %",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Chodců je o čtvrtinu méně, aut a další dopravy o desetinu.",
+  "nejiste": "",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Hřiště a lavičky na sídlišti",
+  "komentar": "Tady ty lavičky u sebe nedávají smysl - jsou v sobě zvláštně zaklíněné. A toto hřiště taky vypadá ve skutečnosti jinak. Vypracuj lépe podle skutečnosti.",
+  "prislo": "2026-12-31T19:20:42Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Porovnat s leteckým snímkem",
+    "s": "hotovo"
+   },
+   {
+    "t": "Přestavět klec",
+    "s": "hotovo"
+   },
+   {
+    "t": "Rozmístit lavičky",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Klec má rozměry podle leteckého snímku a zaklíněné lavičky jsou pryč.",
+  "nejiste": "Barva mantinelů a místa branek v plotu jsou odhad z leteckého snímku.",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Kopání do míče v kleci",
+  "komentar": "Tady je lavička v plotě a ve hřišti. Dávej si pozor, kam umisťuješ lavičky. A na fotbalové hřiště musí jít vejít a umožni mi zakopat si do míče.",
+  "prislo": "2026-12-31T19:21:53Z",
+  "stav": "hotovo",
+  "zmena": "2026-12-31T22:41:44Z",
+  "kroky": [
+   {
+    "t": "Otevřít vstup",
+    "s": "hotovo"
+   },
+   {
+    "t": "Rozpohybovat míč",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Do klece se dá vejít, míč se kutálí a odráží a gól hra ohlásí. Lavičky stojí mimo plot i hřiště.",
+  "nejiste": "",
+  "zacatek": "2026-12-31T20:41:00Z",
+  "hotovo": "2026-12-31T22:41:44Z"
  }
 ]
