@@ -6585,5 +6585,38 @@
   "vysledek": "Film o pomníku je natočený znovu: nové postavy, přirozenější pohyby rukou a opona, která spadne celá.",
   "nejiste": "průběh jednání a podoba lidí, obojí je domyšlené.",
   "hotovo": "2027-01-01T10:09:10Z"
+ },
+ {
+  "nazev": "Dvanáct milníků města a nový mluvený úvod",
+  "komentar": "Odebrat pruh XP z mapy, přidat víc historických milníků na úvodní stránku i do hry a připravit nový mluvený úvod.",
+  "prislo": "2027-01-01T12:09:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T12:41:40Z",
+  "kroky": [
+   {
+    "t": "Ověřit letopočty",
+    "s": "hotovo"
+   },
+   {
+    "t": "Mluvený úvod",
+    "s": "hotovo"
+   },
+   {
+    "t": "Milníky na úvodní stránce",
+    "s": "hotovo"
+   },
+   {
+    "t": "Milníky ve hře",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Úvodní stránka projde dvanáct milníků s pečetěmi a novou hudbou. Hra začíná novým mluveným úvodem. Milníky jsou i na časové ose, na mapě, v nabídce Události a v pasu.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T12:09:00Z",
+  "hotovo": "2027-01-01T12:41:40Z"
  }
 ]
