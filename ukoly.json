@@ -6618,5 +6618,361 @@
   "nejiste": "",
   "zacatek": "2027-01-01T12:09:00Z",
   "hotovo": "2027-01-01T12:41:40Z"
+ },
+ {
+  "nazev": "Úvodní stránka bez mezikroku",
+  "komentar": "Hra má začít rovnou úvodní stránkou s hudbou, osa výš, popisky pevně u budov, karta milníku jde zavřít.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Mezikrok je pryč, osa je výš, popisky drží na tyčce u budovy a karta milníku má křížek. Hudba se rozezní prvním dotykem, dřív to prohlížeče nedovolí.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Hudba misí a ruchy ulic",
+  "komentar": "Každá mise má mít vlastní hudbu, ruchy ulic mají sedět k době.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Sedm misí má vlastní hudbu a ulice mají devět ruchů podle doby. V roce 1422 je slyšet požár kostela.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Označení místa u připomínky",
+  "komentar": "Před Morákem nešlo ťuknout na místo a okna se lepila na sebe.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Ťuknutí na místo funguje i během mise a okna se nepřekrývají.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Prezident na podstavci: podpisy a zábrany",
+  "komentar": "Pět podpisů ano, třetí člověk odmítne, podepisování má být vidět, lidé se nemají opakovat, zábrany blíž k soše, hudba z té doby.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Každý člověk je jiný a má vlastní hlas, arch i pero se předávají a podpisy přibývají. Odmítne třetí oslovený. Zábrany stojí těsně kolem sochy a mise má dobovou hudbu.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Film o pomníku: pohyby a pusy",
+  "komentar": "Postavy se mají hýbat přirozeně a při řeči otevírat pusu, pozadí ateliéru nemá šumět, transparenty nemají létat.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "proces",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Návaznost misí a pokračování",
+  "komentar": "Mise mají navazovat, pokračování má začít tam, kde hráč skončil, filmy jdou jen přeskočit.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Po soše hra pozve k Dělnickému domu a tam skočí do roku 1985. Pokračovat naváže i uprostřed mise. U každé mise je jen jedno tlačítko.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Postava jen na začátku hry",
+  "komentar": "Postava jde vybrat jen na začátku, jiná postava znamená jiný e-mail.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Postava se vybírá na začátku. V pasu jde začít novou hru pod jiným e-mailem a původní zůstane uložená.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Povodeň 1872: lidé a voda",
+  "komentar": "Babička má být babička, dítě dítě, lidé mají panikařit, pod vodou chybí efekt.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Lidé mají věk, oblečení i hlas podle role. Chlapec najde svého tátu, lidé utíkají do sucha a pod vodou je kalná mlha s bublinami.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Hořící dům 1620",
+  "komentar": "Studna stála v domě, voda se lila mimo oheň, prázdné vědro, málo detailů.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Nový dům se studnou na dvoře. Hasí se dveře, okno a střecha, sousedé si podávají vědra.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Kostel svatého Bartoloměje 1422",
+  "komentar": "Hořící a zničený kostel za husitů.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Kostel hoří, po požáru je vidět, co z něj zbylo.",
+  "nejiste": "Podoba zničených částí je odhad.",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Rabasova galerie a chodci",
+  "komentar": "Zaseknuté postavy a vzhled galerie.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Chodci se nezasekávají a galerie má vlastní vzhled v každé době.",
+  "nejiste": "Podoba kolem let 1900 a 1910 je odhad.",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Retro Čento",
+  "komentar": "Klub zvenku i uvnitř, tančící lidé a drum and bass, jen 2017 až 2027.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Do klubu se dá vejít a zatancovat si. Hraje v něm vlastní drum and bass.",
+  "nejiste": "Klub stojí na adrese Pražská 2327 podle mapy a potvrzení od vlastníka. Přesné místo dveří, vzhled klubu i schodiště za Coopem jsou odhad.",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Muzeum v osmdesátých letech",
+  "komentar": "Přístavba v roce 1985 ještě nestála.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Před rokem 1992 je na místě přístavby zeď s brankou a zahrada.",
+  "nejiste": "Rok přístavby je odhad podle leteckých snímků.",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Masarykovo místo",
+  "komentar": "Váza, Masaryk, písmeno V, fontána s plameňáky a nový Masaryk ve správných letech.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Místo se mění podle dohledaných dat: pomník 1930, odstraněn 1940, návrat 1946, odstraněn 1953, fontána 1969, dnešní socha 1997.",
+  "nejiste": "Vzhled vázy je odhad. Písmeno V stojí podle dobové fotografie, jeho výška a barva jsou odhad.",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Auto v lékárně",
+  "komentar": "Auto jelo z Nádražní rovně do Maxe a v kartě byl omylem Dělnický dům.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Auto jede z Nádražní ulice rovně do domu a popisek v kartě je opravený.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Basketbalisté u Ekonomky",
+  "komentar": "Dva hráči si házejí na koš a hráče s vtipem odmítnou.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "U koše hrají dva vymyšlení hráči, menší v bílém a dvoumetrový ve žlutém. Dá se s nimi mluvit, oba mají vlastní hlas.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Rozhovory podle doby",
+  "komentar": "Lidé na ulici mají mluvit tak, jak se v jejich době mluvilo.",
+  "prislo": "2027-01-01T14:45:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T20:49:03Z",
+  "zacatek": "2027-01-01T14:45:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Lidé z osmi období odpovídají dobovou mluvou a všechno je namluvené.",
+  "nejiste": "",
+  "hotovo": "2027-01-01T20:49:03Z"
  }
 ]
