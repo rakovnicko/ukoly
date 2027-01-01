@@ -6066,5 +6066,495 @@
   "nejiste": "",
   "zacatek": "2026-12-31T20:41:00Z",
   "hotovo": "2026-12-31T22:41:44Z"
+ },
+ {
+  "nazev": "Telefon s Ludmilou",
+  "komentar": "U teleonátu s Ludmilou lépe propracuj to telefonování - ať postava skutečně drží telefon a telefonuje při hovoru.",
+  "prislo": "2027-01-01T07:24:52.382Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Postava drží telefon u ucha a kamera se k ní natočí zepředu.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Kam dál po Pražské bráně",
+  "komentar": "Ať se mi po tom, co napříklda projdu pražskou bránou objeví informace - Dojdi teď ke čtenáři v křesle - místo najdeš na minimapě.",
+  "prislo": "2027-01-01T07:27:57.006Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Po každém kroku mise je vidět, kam jít dál a jak je to daleko.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Stěžování a informace odděleně",
+  "komentar": "Ať jsou akce u míst - například soch jasně rozlišené - Postěžovat si a vědět informace. Teď je to takový neintuitivní, někdy se objeví Postěžovat si a někdy Čtenář v křesle. Zamysli se nad tímto a uprav to u všech lokací, ať se dá dobře rozlišit akce tam, kde jich je víc.",
+  "prislo": "2027-01-01T07:30:27.422Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "F je akce, I informace. Tlačítka se odlišují i popisem.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Cesta k Sisyfovi",
+  "komentar": "Tady taky když dojdu ke čtenáři, tak lépe zdůrazni, že teď mám jít k Sysyfosovi, ať je to více návodné. To řeš ale obecně.",
+  "prislo": "2027-01-01T07:31:41.715Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Cíl je modře na mapce, šipka ve štítku ukazuje směr a vzdálenost.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Akce až u sochy",
+  "komentar": "Tady se mi objevila akce - Cesta, zvaná Sisyfos - tohle je hrozně matoucí akce musí být pouze u sochy a rozlišeno jestli si chci postěžovat nebo se dozvědět informace o soše.",
+  "prislo": "2027-01-01T07:33:12.366Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Akce se nabídne až zblízka.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Ochoz Vysoké brány",
+  "komentar": "Vyjít na ochoz ať se objeví u vchodu nebo když podcházím bránou.",
+  "prislo": "2027-01-01T07:34:09.950Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Ochoz je opravený.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Nehoda u lékárny 2025",
+  "komentar": "U výlohy lékárny mi umožni si přehrát Historickou událost z roku 2025 - jak auto narazilo do lékárny.",
+  "prislo": "2027-01-01T06:26:00.743Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "U výlohy je tlačítko, které událost přehraje.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Nápověda u sportů",
+  "komentar": "U házení na koš se mi překrývala nápověda s posuvníkem. Oprav to.",
+  "prislo": "2027-01-01T06:29:32.985Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Nápověda se nepřekrývá s posuvníkem u žádného sportu.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Návod u formuláře připomínek",
+  "komentar": "Lépe vypracuj připomínky ze hry. Informuj o tom, že je důležité, když nám posíláte podněty, budeme se jim věnovat v nejbližších updatech. A že u požadavků dochází ke schválení. A jakým způsobem požadavek zaevidovat. Je důležité popsat detaily místa. Například - Tato budova není detailně zpracovaná a neodpovídá realitě. Prosím o její detailnější zpracování.\nUprav to v Humanizeru a taky u ukládání požadavku ať se děje nějaká akce - točí kolečko nebo něco podobného, ať vím, že se to ukládá.",
+  "prislo": "2027-01-01T06:35:04.365Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Formulář vysvětluje, proč připomínka pomáhá, jak ji napsat a co se s ní stane.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Akce jen u památek, auta mimo zdi",
+  "komentar": "Akce - Oprava ve Vysoké - to už je moc, to nikoho nebude zajímat. Tyto akce by měly být hlavně u památek a zajímavých míst., sportovišť atd..\nA to auto v levo na obrázku je v baráku - zkontroluj auta na všech lokacích, jestli nejsou v budovách, ve sloupech, atd..",
+  "prislo": "2027-01-01T07:40:11.292Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Akce u běžných domů zmizely. Auta už nestojí v domech ani ve zdech.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Délka náměstí a radnice",
+  "komentar": "Ale informace jak je dlouhé Husovo náměstí je fajn - tu nech.",
+  "prislo": "2027-01-01T07:41:18.239Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Upravit",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet na počítači i mobilu",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Obě informace zůstaly.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Úvodní stránka a mluvený úvod",
+  "komentar": "Hudba, pět milníků, mluvený úvod, křížek u Nového úkolu, akce F až u vchodů, hlasy všude a ikonky na mapce.",
+  "prislo": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Úvodní stránka",
+    "s": "hotovo"
+   },
+   {
+    "t": "Mluvený úvod",
+    "s": "hotovo"
+   },
+   {
+    "t": "Hlasy",
+    "s": "hotovo"
+   },
+   {
+    "t": "Ikonky na mapce",
+    "s": "hotovo"
+   },
+   {
+    "t": "Akce u vchodů",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Úvod má hudbu a pět milníků, růst města doprovází vypravěč, mapka má ikonky a zápis do pasu je akce F u vchodu.",
+  "nejiste": "Prohlížeč nepustí zvuk před prvním klepnutím, proto je na začátku tlačítko Vstoupit.",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "XP a úrovně místo měny",
+  "komentar": "Zrušit měnu, sbírat jen XP, ukázat pruh do další úrovně a na začátku zvolit jméno.",
+  "prislo": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Vymyslet pravidla",
+    "s": "hotovo"
+   },
+   {
+    "t": "Pruh a úrovně",
+    "s": "hotovo"
+   },
+   {
+    "t": "Odměny",
+    "s": "hotovo"
+   },
+   {
+    "t": "Jméno postavy",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Měna je pryč. Pruh ukazuje, kolik XP chybí do další úrovně, a každá úroveň něco odemkne. Starší postup se přepočítal.",
+  "nejiste": "",
+  "zacatek": "2027-01-01T07:56:28Z",
+  "hotovo": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Zídka s plotem u zvonice",
+  "komentar": "Tady tu oblast okolo kostela lépe vypracuj. Má zde být taková zíďka s železným plotem. Zaměř se i na detaily řetězů na plotě.",
+  "prislo": "2027-01-01T07:20:34.354Z",
+  "stav": "proces",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat skutečnou podobu",
+    "s": "hotovo"
+   },
+   {
+    "t": "Postavit",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Garáž ve Vysoké",
+  "komentar": "Tady je to nějak zvláštně zpracované - má tu být budova.",
+  "prislo": "2027-01-01T07:35:04.038Z",
+  "stav": "proces",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat skutečnou podobu",
+    "s": "hotovo"
+   },
+   {
+    "t": "Postavit",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Neprůchozí dvůr u čp. 146",
+  "komentar": "Tady by to mělo být neprůchozí. Lépe vypracuj tuto část.",
+  "prislo": "2027-01-01T07:35:45.808Z",
+  "stav": "proces",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat skutečnou podobu",
+    "s": "hotovo"
+   },
+   {
+    "t": "Postavit",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2027-01-01T09:13:22Z"
+ },
+ {
+  "nazev": "Nárožní dům čp. 238",
+  "komentar": "Tento rohový dům a ten vedle něj lépe vykresli. Ať to zase není jen nalepená textura ze street view.",
+  "prislo": "2027-01-01T06:18:11.866Z",
+  "stav": "ceka",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat skutečnou podobu",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Dům Ludvík Cédl",
+  "komentar": "Budovu Ludvík Cédl lépe vykresli a pohraj si s detaily. Zaměř se i na boční stranu budovy z Nádražní.",
+  "prislo": "2027-01-01T06:19:19.084Z",
+  "stav": "ceka",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat skutečnou podobu",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Mlejnek",
+  "komentar": "Mlejnek není správně zpracovaný. Detailněji a reálněji vypracuj.",
+  "prislo": "2027-01-01T06:36:42.767Z",
+  "stav": "ceka",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat skutečnou podobu",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Dukelských hrdinů",
+  "komentar": "Tady je zvláštně zvlněnej chodník a ulice. Nad chodníkem má být taková zíďka a nad ní polot. Lépe vypracuj celou ulici Dukelských Hrdinů.",
+  "prislo": "2027-01-01T06:37:51.613Z",
+  "stav": "ceka",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat skutečnou podobu",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Jilská a ulice pod ní",
+  "komentar": "Tady chybí dům. Lépe vypracuj ulici Jilská a tu ulici pod ní. Zaměř se i na detaily a ať o odpovídá co nejvíc realitě.",
+  "prislo": "2027-01-01T06:38:43.681Z",
+  "stav": "ceka",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Dohledat skutečnou podobu",
+    "s": "ceka"
+   },
+   {
+    "t": "Postavit",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ]
+ },
+ {
+  "nazev": "Film o pomníku podruhé",
+  "komentar": "Jiní herci, přirozené ruce a opona, která spadne celá.",
+  "prislo": "2027-01-01T09:13:22Z",
+  "stav": "proces",
+  "zmena": "2027-01-01T09:13:22Z",
+  "kroky": [
+   {
+    "t": "Natočit záběry",
+    "s": "ted"
+   },
+   {
+    "t": "Sestříhat",
+    "s": "ceka"
+   },
+   {
+    "t": "Vyzkoušet ve hře",
+    "s": "ceka"
+   }
+  ],
+  "zacatek": "2027-01-01T09:13:22Z"
  }
 ]
