@@ -6368,8 +6368,8 @@
   "nazev": "Zídka s plotem u zvonice",
   "komentar": "Tady tu oblast okolo kostela lépe vypracuj. Má zde být taková zíďka s železným plotem. Zaměř se i na detaily řetězů na plotě.",
   "prislo": "2027-01-01T07:20:34.354Z",
-  "stav": "proces",
-  "zmena": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T10:08:57Z",
   "kroky": [
    {
     "t": "Dohledat skutečnou podobu",
@@ -6377,21 +6377,24 @@
    },
    {
     "t": "Postavit",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2027-01-01T09:13:22Z"
+  "zacatek": "2027-01-01T09:13:22Z",
+  "vysledek": "Kostelní zeď u zvonice má kovový plot a řetězy s opravdovými články.",
+  "nejiste": "Rok, od kdy zeď v této podobě stojí, je odhad.",
+  "hotovo": "2027-01-01T10:08:57Z"
  },
  {
   "nazev": "Garáž ve Vysoké",
   "komentar": "Tady je to nějak zvláštně zpracované - má tu být budova.",
   "prislo": "2027-01-01T07:35:04.038Z",
-  "stav": "proces",
-  "zmena": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T10:08:57Z",
   "kroky": [
    {
     "t": "Dohledat skutečnou podobu",
@@ -6399,21 +6402,24 @@
    },
    {
     "t": "Postavit",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2027-01-01T09:13:22Z"
+  "zacatek": "2027-01-01T09:13:22Z",
+  "vysledek": "Ve Vysoké je místo neurčitého domu garáž a vedle ní zahrada za zdí s břečťanem.",
+  "nejiste": "Podoba podle fotek z ulice z roku 2022.",
+  "hotovo": "2027-01-01T10:08:57Z"
  },
  {
   "nazev": "Neprůchozí dvůr u čp. 146",
   "komentar": "Tady by to mělo být neprůchozí. Lépe vypracuj tuto část.",
   "prislo": "2027-01-01T07:35:45.808Z",
-  "stav": "proces",
-  "zmena": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T10:08:57Z",
   "kroky": [
    {
     "t": "Dohledat skutečnou podobu",
@@ -6421,140 +6427,163 @@
    },
    {
     "t": "Postavit",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2027-01-01T09:13:22Z"
+  "zacatek": "2027-01-01T09:13:22Z",
+  "vysledek": "Průchod u čp. 146 zavírají vrata, dovnitř se už nedá projít.",
+  "hotovo": "2027-01-01T10:08:57Z"
  },
  {
   "nazev": "Nárožní dům čp. 238",
   "komentar": "Tento rohový dům a ten vedle něj lépe vykresli. Ať to zase není jen nalepená textura ze street view.",
   "prislo": "2027-01-01T06:18:11.866Z",
-  "stav": "ceka",
-  "zmena": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T10:08:57Z",
   "kroky": [
    {
     "t": "Dohledat skutečnou podobu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
-  ]
+  ],
+  "vysledek": "Nárožní dům čp. 238 i sousední dům čp. 437 mají fasády vymodelované podle skutečnosti.",
+  "zacatek": "2027-01-01T10:08:57Z",
+  "hotovo": "2027-01-01T10:08:57Z"
  },
  {
   "nazev": "Dům Ludvík Cédl",
   "komentar": "Budovu Ludvík Cédl lépe vykresli a pohraj si s detaily. Zaměř se i na boční stranu budovy z Nádražní.",
   "prislo": "2027-01-01T06:19:19.084Z",
-  "stav": "ceka",
-  "zmena": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T10:08:57Z",
   "kroky": [
    {
     "t": "Dohledat skutečnou podobu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
-  ]
+  ],
+  "vysledek": "Dům čp. 7 s obchodem Ludvíka Cédla má detailní průčelí i boční stranu z Nádražní.",
+  "zacatek": "2027-01-01T10:08:57Z",
+  "hotovo": "2027-01-01T10:08:57Z"
  },
  {
   "nazev": "Mlejnek",
   "komentar": "Mlejnek není správně zpracovaný. Detailněji a reálněji vypracuj.",
   "prislo": "2027-01-01T06:36:42.767Z",
-  "stav": "ceka",
-  "zmena": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T10:08:57Z",
   "kroky": [
    {
     "t": "Dohledat skutečnou podobu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
-  ]
+  ],
+  "vysledek": "Mlejnek má zahrádku, pavlač, komín, plot a fasády podle skutečnosti.",
+  "nejiste": "Podoba podle fotek z ulice z roku 2022.",
+  "zacatek": "2027-01-01T10:08:57Z",
+  "hotovo": "2027-01-01T10:08:57Z"
  },
  {
   "nazev": "Dukelských hrdinů",
   "komentar": "Tady je zvláštně zvlněnej chodník a ulice. Nad chodníkem má být taková zíďka a nad ní polot. Lépe vypracuj celou ulici Dukelských Hrdinů.",
   "prislo": "2027-01-01T06:37:51.613Z",
-  "stav": "ceka",
-  "zmena": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T10:08:57Z",
   "kroky": [
    {
     "t": "Dohledat skutečnou podobu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
-  ]
+  ],
+  "vysledek": "Dukelských hrdinů má rovný chodník, kamennou zídku s ploty a živým plotem, schodiště, zahrady a dům čp. 660.",
+  "nejiste": "Podoba podle fotek z ulice z roku 2022, rok postavení zídky je odhad.",
+  "zacatek": "2027-01-01T10:08:57Z",
+  "hotovo": "2027-01-01T10:08:57Z"
  },
  {
   "nazev": "Jilská a ulice pod ní",
   "komentar": "Tady chybí dům. Lépe vypracuj ulici Jilská a tu ulici pod ní. Zaměř se i na detaily a ať o odpovídá co nejvíc realitě.",
   "prislo": "2027-01-01T06:38:43.681Z",
-  "stav": "ceka",
-  "zmena": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T10:08:57Z",
   "kroky": [
    {
     "t": "Dohledat skutečnou podobu",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Postavit",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
-  ]
+  ],
+  "vysledek": "V Jilské přibyly garáže, dvory, vrata a zdi po obou stranách, pod ní bytový dům s balkony.",
+  "nejiste": "Roky postavení garáží jsou odhad.",
+  "zacatek": "2027-01-01T10:08:57Z",
+  "hotovo": "2027-01-01T10:08:57Z"
  },
  {
   "nazev": "Film o pomníku podruhé",
   "komentar": "Jiní herci, přirozené ruce a opona, která spadne celá.",
   "prislo": "2027-01-01T09:13:22Z",
-  "stav": "proces",
-  "zmena": "2027-01-01T09:13:22Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-01T10:08:57Z",
   "kroky": [
    {
     "t": "Natočit záběry",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Sestříhat",
-    "s": "ceka"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet ve hře",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "zacatek": "2027-01-01T09:13:22Z"
+  "zacatek": "2027-01-01T09:13:22Z",
+  "vysledek": "Film o pomníku je natočený znovu: nové postavy, přirozenější pohyby rukou a opona, která spadne celá.",
+  "nejiste": "Jednání na výboru a podoba lidí jsou domyšlené.",
+  "hotovo": "2027-01-01T10:08:57Z"
  }
 ]
