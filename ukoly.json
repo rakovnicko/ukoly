@@ -7022,21 +7022,22 @@
   "nazev": "Retro Čento: Jarda zvaný Labubu",
   "komentar": "Jarda všechno sežene: práskací kuličky, oprava bytu, zelená na talířku, přípitek a podání ruky.",
   "prislo": "2027-01-01T23:00:00Z",
-  "stav": "proces",
-  "zmena": "2027-01-02T04:24:11Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T05:52:14Z",
   "zacatek": "2027-01-01T23:00:00Z",
   "kroky": [
    {
     "t": "Zapracovat",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Jarda stojí u stolku v klubu a mluví vlastním hlasem. Dá kuličky, které jdou venku házet, přijme zelenou donesenou z baru a na rozloučenou podá ruku.",
+  "nejiste": "Postava je vymyšlená, podobu skutečného člověka nepřebírá.",
+  "hotovo": "2027-01-02T05:52:14Z"
  },
  {
   "nazev": "Zvuk na telefonu",
