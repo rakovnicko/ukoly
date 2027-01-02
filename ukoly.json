@@ -7185,5 +7185,152 @@
   "vysledek": "Ulice má skutečné domy, ploty, dvorky a čísla popisná.",
   "nejiste": "Zadní stěny a vybavení zahrad jsou odhad.",
   "hotovo": "2027-01-02T04:24:11Z"
+ },
+ {
+  "nazev": "Hudba se při řeči ztiší",
+  "komentar": "Při každém mluveném dialogu stáhnout hudbu na polovinu.",
+  "prislo": "2027-01-02T04:30:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T08:08:00Z",
+  "zacatek": "2027-01-02T04:30:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Hudba klesne na polovinu, jakmile někdo mluví, a po poslední větě se vrátí.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T08:08:00Z"
+ },
+ {
+  "nazev": "Retro: DJ a bar",
+  "komentar": "Říct DJ, že hraje hrozně, a vypnout mu hudbu. U baru si dát rum s kolou a zeptat se na pivo.",
+  "prislo": "2027-01-02T04:30:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T08:08:00Z",
+  "zacatek": "2027-01-02T04:30:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Klub po vypnutí hudby ztichne, lidé přestanou tancovat a bučí. Dá se omluvit, nebo odejít. Servírka má vlastní rozhovor.",
+  "nejiste": "Dialogy jsou vymyšlené.",
+  "hotovo": "2027-01-02T08:08:00Z"
+ },
+ {
+  "nazev": "Retro: vchod",
+  "komentar": "Vchod před klubem neseděl, má být z boku podle fotky.",
+  "prislo": "2027-01-02T04:30:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T08:08:00Z",
+  "zacatek": "2027-01-02T04:30:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Vchod je v závětří z boku domu, nad dveřmi je nápis. Předělaný je i hnědý obklad, okna haly, schodiště a rampa.",
+  "nejiste": "Výška haly nad dvorem a vybavení před klubem jsou odhad.",
+  "hotovo": "2027-01-02T08:08:00Z"
+ },
+ {
+  "nazev": "Práskací kuličky a batoh",
+  "komentar": "Vysvětlit, co kuličky jsou, umožnit je vzít z inventáře a spotřebovat. Lidé se mají leknout.",
+  "prislo": "2027-01-02T04:30:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T08:08:00Z",
+  "zacatek": "2027-01-02T04:30:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Po odchodu z klubu se ukáže, co máš u sebe. Kuličku si vezmeš z batohu a hodíš, každá jde použít jednou. Lidé se leknou a něco řeknou.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T08:08:00Z"
+ },
+ {
+  "nazev": "Mise o povodni: Lubenská brána a okolí",
+  "komentar": "Hráč uvízl v domě. Dovést ho k Lubenské bráně a propracovat okolí.",
+  "prislo": "2027-01-02T04:30:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T08:08:00Z",
+  "zacatek": "2027-01-02T04:30:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Mise začíná roku 1841 u stojící brány a vede skutečnou chůzí. Předměstí má cesty, dvorky, molo i zvířata, po povodni bahno a čáru na zdech. Uvíznout v domě už nejde.",
+  "nejiste": "Podoba dvorků a předměstí je odhad podle mapy.",
+  "hotovo": "2027-01-02T08:08:00Z"
+ },
+ {
+  "nazev": "Všechny mise: dosažitelné body",
+  "komentar": "Ke každému bodu mise se musí dát dojít.",
+  "prislo": "2027-01-02T04:30:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T08:08:00Z",
+  "zacatek": "2027-01-02T04:30:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Body všech sedmi misí jsou prověřené.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T08:08:00Z"
+ },
+ {
+  "nazev": "Hudba ve volném světě a v misích",
+  "komentar": "Po čtyřech minutách změnit skladbu, přidat aspoň deset nových, v misích hrát o deset procent hlasitěji.",
+  "prislo": "2027-01-02T04:30:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T08:08:00Z",
+  "zacatek": "2027-01-02T04:30:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Deset nových instrumentálních skladeb se střídá podle doby, přechod je plynulý.",
+  "nejiste": "Skladby jsou nové, ne dobové.",
+  "hotovo": "2027-01-02T08:08:00Z"
  }
 ]
