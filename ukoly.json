@@ -7332,5 +7332,194 @@
   "vysledek": "Deset nových instrumentálních skladeb se střídá podle doby, přechod je plynulý.",
   "nejiste": "Skladby jsou nové, ne dobové.",
   "hotovo": "2027-01-02T08:08:00Z"
+ },
+ {
+  "nazev": "Kapesní hodinky, lucerna a pamlsek",
+  "komentar": "Hodinky, lucerna, pamlsek.",
+  "prislo": "2027-01-02T08:08:57Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T12:49:05Z",
+  "zacatek": "2027-01-02T08:08:57Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Hodinky dá hodinář na náměstí u klenotnictví a na deset vteřin ukážou město před sto lety. Lucerna je odměna za misi o požáru kostela a v noci odkryje vzkazy na šesti zdech. Pamlsky prodává lékárna a láká se na ně šest koček.",
+  "nejiste": "znění vzkazů je vymyšlené, události jsou doložené",
+  "hotovo": "2027-01-02T12:49:05Z"
+ },
+ {
+  "nazev": "Texty při načítání",
+  "komentar": "Změnit texty během načítání, ať dávají smysl, jsou decentně vtipné a dají se stihnout přečíst.",
+  "prislo": "2027-01-02T10:16:49Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T12:49:05Z",
+  "zacatek": "2027-01-02T10:16:49Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Při načítání se střídají krátké věty s rokem od roku 1119 po dnešek. Každá zůstane dost dlouho na přečtení.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T12:49:05Z"
+ },
+ {
+  "nazev": "Zvuky podle místa a doby",
+  "komentar": "V dnešku nemají být slyšet koně ani moře. Ruch ulice, ptáci, lidé a voda jen tam, kde to dává smysl.",
+  "prislo": "2027-01-02T10:16:49Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T12:49:05Z",
+  "zacatek": "2027-01-02T10:16:49Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "U silnice jsou auta, u hospod lidé, v parku ptáci, u potoka voda a na Tyršově koupališti cákání a smích. V kostele je ulice ticho a hrají varhany.",
+  "nejiste": "zvuky nejsou ověřené poslechem",
+  "hotovo": "2027-01-02T12:49:05Z"
+ },
+ {
+  "nazev": "Přirozenější běh postavy",
+  "komentar": "Lépe vypracovat pohyby postavy, hlavně běh a ruce. Běh při joysticku hodně dopředu zachovat.",
+  "prislo": "2027-01-02T10:16:49Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T12:49:05Z",
+  "zacatek": "2027-01-02T10:16:49Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Koleno, pata i paže se při běhu a chůzi hýbou jako u člověka. Běh při joysticku hodně dopředu zůstal.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T12:49:05Z"
+ },
+ {
+  "nazev": "Basketbalisté u Ekonomky",
+  "komentar": "Basketbalisté problikávají a třesou se. Na telefonu po rozhovoru nejde hýbat kamerou.",
+  "prislo": "2027-01-02T10:16:49Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T12:49:05Z",
+  "zacatek": "2027-01-02T10:16:49Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Hráči se při rozhovoru netřesou ani neproblikávají a kamera na telefonu se po něm dál otáčí.",
+  "nejiste": "skutečný telefon jsem nezkoušel",
+  "hotovo": "2027-01-02T12:49:05Z"
+ },
+ {
+  "nazev": "Krtek na kole",
+  "komentar": "Postava Krtek jezdí dokola kolem potoka, zastaví a dá se s ní popovídat.",
+  "prislo": "2027-01-02T10:30:34Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T12:49:05Z",
+  "zacatek": "2027-01-02T10:30:34Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Krtek jezdí okruh 937 metrů od Billy kolem Aquaparku přes most do parku a podél potoka zpátky. Když k němu přijdeš, zastaví a odpoví na osm otázek. Mluví hlasem Chroust.",
+  "nejiste": "obličej je vymyšlený",
+  "hotovo": "2027-01-02T12:49:05Z"
+ },
+ {
+  "nazev": "Lasička u potoka",
+  "komentar": "Někam k potoku vymodelovat lasičku.",
+  "prislo": "2027-01-02T10:30:34Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T12:49:05Z",
+  "zacatek": "2027-01-02T10:30:34Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Lasička má noru na břehu pod stezkou v parku. Vykukuje, a když k ní jdeš rychle, schová se.",
+  "nejiste": "přesné místo nory je odhad",
+  "hotovo": "2027-01-02T12:49:05Z"
+ },
+ {
+  "nazev": "Dva drinky a dost",
+  "komentar": "Třetí rum s kolou už má barmanka odmítnout. V klubu neukazovat informace o Coopu.",
+  "prislo": "2027-01-02T11:03:44Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T12:49:05Z",
+  "zacatek": "2027-01-02T11:03:44Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Po dvou drincích servírka další nenalije. Uvnitř klubu se informace o Coopu neukazují.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T12:49:05Z"
+ },
+ {
+  "nazev": "Cesta k misi na mapce",
+  "komentar": "Po Hrát znovu ukázat na mapce cestu k misi.",
+  "prislo": "2027-01-02T11:15:40Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T12:49:05Z",
+  "zacatek": "2027-01-02T11:15:40Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Mapka kreslí modrou čáru po ulicích a cestách až k místu, kam mise posílá. Platí to u nové i opakované mise.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T12:49:05Z"
  }
 ]
