@@ -6707,21 +6707,22 @@
   "nazev": "Film o pomníku: pohyby a pusy",
   "komentar": "Postavy se mají hýbat přirozeně a při řeči otevírat pusu, pozadí ateliéru nemá šumět, transparenty nemají létat.",
   "prislo": "2027-01-01T14:45:00Z",
-  "stav": "proces",
-  "zmena": "2027-01-01T20:49:03Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
   "zacatek": "2027-01-01T14:45:00Z",
   "kroky": [
    {
     "t": "Zapracovat",
-    "s": "ted"
+    "s": "hotovo"
    },
    {
     "t": "Vyzkoušet",
-    "s": "ceka"
+    "s": "hotovo"
    }
   ],
-  "vysledek": "",
-  "nejiste": ""
+  "vysledek": "Film je natočený znovu. Postavy mají nové pohyby, při řeči hýbou pusou a transparenty vždycky někdo drží.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T04:24:11Z"
  },
  {
   "nazev": "Návaznost misí a pokračování",
@@ -6974,5 +6975,214 @@
   "vysledek": "Lidé z osmi období odpovídají dobovou mluvou a všechno je namluvené.",
   "nejiste": "",
   "hotovo": "2027-01-01T20:49:03Z"
+ },
+ {
+  "nazev": "Kamera v budovách",
+  "komentar": "Uvnitř přiblížit kameru, ať nevylétá ven. Tlačítko přejmenovat na Vyjít ven.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Kamera je uvnitř blíž a nevylétá za zdi. Tlačítko se jmenuje Vyjít ven.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T04:24:11Z"
+ },
+ {
+  "nazev": "Retro Čento: DJ a druhá skladba",
+  "komentar": "Zajít za DJem a přeladit na drum and bass, změnit světla a tanec, DJ má mluvit víc slangem.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "DJ přeladí na vlastní drum and bass Oběžná dráha, klub přepne světla a lidé tančí jinak. DJ má vlastní hlas.",
+  "nejiste": "Skladba Solar System nejde použít bez licence, hraje proto vlastní hudba.",
+  "hotovo": "2027-01-02T04:24:11Z"
+ },
+ {
+  "nazev": "Retro Čento: Jarda zvaný Labubu",
+  "komentar": "Jarda všechno sežene: práskací kuličky, oprava bytu, zelená na talířku, přípitek a podání ruky.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "proces",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "ted"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "ceka"
+   }
+  ],
+  "vysledek": "",
+  "nejiste": ""
+ },
+ {
+  "nazev": "Zvuk na telefonu",
+  "komentar": "Zvuk po chvíli zmizí a nejde zapnout.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Zvuk se po výpadku sám vzpamatuje a klepnutí na ikonku ho pokaždé rozjede.",
+  "nejiste": "Vyzkoušeno jen napodobenou chybou v prohlížeči.",
+  "hotovo": "2027-01-02T04:24:11Z"
+ },
+ {
+  "nazev": "Ikony na minimapě a mapa na telefonu",
+  "komentar": "Ukazovat jen místa, kam se dá jít. Ikony na telefonu v jedné řadě.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Minimapa ukazuje dostupná místa, památky a sochy. Na telefonu je vpravo jedna řada ikon.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T04:24:11Z"
+ },
+ {
+  "nazev": "Načítání hry, běh a výzva k podpoře",
+  "komentar": "Hezčí načítání, rychlejší běh na telefonu, výzva k podpoře po 10, 30 a 60 minutách.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Při načítání roste silueta města. Postava na telefonu běhá a výzva se ukáže třikrát, potom už ne.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T04:24:11Z"
+ },
+ {
+  "nazev": "Pokračovat ve stejném období",
+  "komentar": "Pokračování vrátilo hráče do zimy, přestože skončil v létě.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Hra si pamatuje i roční období a vrátí hráče přesně tam, kde skončil.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T04:24:11Z"
+ },
+ {
+  "nazev": "Auto v lékárně: komentář",
+  "komentar": "Události chyběl hlas vypravěče.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Událost má komentář vypravěče a děj je podle něj načasovaný.",
+  "nejiste": "",
+  "hotovo": "2027-01-02T04:24:11Z"
+ },
+ {
+  "nazev": "Tyršovo koupaliště",
+  "komentar": "Přesná dnešní podoba, proměny v čase, plavání, tobogán, stánek a lidé v plavkách.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Areál je postavený podle plánku a fotek. Dá se tu plavat, skákat z můstku, sjet tobogán a koupit párek v rohlíku nebo hranolky. V čase jde projít od rybníka přes plovárnu z roku 1932 a halu Kongo až po dnešek.",
+  "nejiste": "Výška tobogánu, hloubka vody, podoba stánku, skokanská věž a barvy staré plovárny jsou odhad.",
+  "hotovo": "2027-01-02T04:24:11Z"
+ },
+ {
+  "nazev": "Domky Na Spravedlnosti",
+  "komentar": "Přesnější podoba domků u koupaliště.",
+  "prislo": "2027-01-01T23:00:00Z",
+  "stav": "hotovo",
+  "zmena": "2027-01-02T04:24:11Z",
+  "zacatek": "2027-01-01T23:00:00Z",
+  "kroky": [
+   {
+    "t": "Zapracovat",
+    "s": "hotovo"
+   },
+   {
+    "t": "Vyzkoušet",
+    "s": "hotovo"
+   }
+  ],
+  "vysledek": "Ulice má skutečné domy, ploty, dvorky a čísla popisná.",
+  "nejiste": "Zadní stěny a vybavení zahrad jsou odhad.",
+  "hotovo": "2027-01-02T04:24:11Z"
  }
 ]
